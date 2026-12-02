@@ -91,6 +91,53 @@
   "planBy": null
  },
  {
+  "driveMin": 90,
+  "addedOn": "2026-12-02",
+  "verifiedOn": "2026-12-02",
+  "city": "Brussels",
+  "country": "BE",
+  "region": "Brussels",
+  "lat": 50.899,
+  "lng": 4.338,
+  "venue": "Brussels Expo (Heysel)",
+  "parking": "Brussels Expo pay car parks (more than 12,000 spaces); Car Park C is the largest",
+  "train": "Metro line 6 to Heysel or tram 7 to Heysel from Brussels stations",
+  "lez": "Brussels LEZ: register a foreign car before the visit",
+  "id": "harry-potter-exhibition-brussels-2026",
+  "name": "Harry Potter: The Exhibition (Brussels)",
+  "short": "Harry Potter Expo BXL",
+  "kind": "museum",
+  "start": "2026-07-16",
+  "end": "2027-01-03",
+  "times": null,
+  "startTime": null,
+  "tier": 2,
+  "for": [
+   "alma",
+   "family"
+  ],
+  "confidence": "confirmed",
+  "source": "https://www.brussels-expo.com/en/agenda",
+  "status": "onsale",
+  "annual": false,
+  "onSale": null,
+  "sellOutRisk": "medium",
+  "ticketUrl": "https://www.harrypotterexhibition.com/",
+  "priceFrom": null,
+  "ticketNote": "Timed tickets online; holiday slots fill first",
+  "highlights": "The touring Harry Potter exhibition with film costumes, props and interactive set pieces from the Wizarding World.",
+  "tip": "Book a weekday slot in the Christmas holidays; the run closes on 03 Jan 2027.",
+  "tags": [
+   "indoor",
+   "ticketed",
+   "teens",
+   "film"
+  ],
+  "why": "A last chance over the Christmas break to walk through the Wizarding World sets as a family.",
+  "dateNote": "Brussels Expo lists the run as 16 Jul 2026 to 03 Jan 2027.",
+  "planBy": null
+ },
+ {
   "id": "kunstpalast-niki-de-saint-phalle-2026",
   "name": "Niki de Saint Phalle: Dream Machine (Kunstpalast)",
   "short": "Niki Kunstpalast",
@@ -1080,51 +1127,6 @@
   "startTime": "16:30"
  },
  {
-  "country": "BE",
-  "lat": 50.8584,
-  "lng": 4.3489,
-  "tier": 1,
-  "confidence": "confirmed",
-  "annual": false,
-  "onSale": null,
-  "priceFrom": null,
-  "driveMin": 90,
-  "addedOn": "2026-11-05",
-  "verifiedOn": "2026-11-25",
-  "startTime": null,
-  "sellOutRisk": "medium",
-  "id": "kanal-centre-pompidou-opening-2026",
-  "name": "Kanal-Centre Pompidou opening weekend",
-  "short": "Kanal opening",
-  "kind": "museum",
-  "city": "Brussels",
-  "region": "Brussels",
-  "start": "2026-11-28",
-  "end": "2026-11-29",
-  "times": null,
-  "venue": "Kanal, Place Sainctelette",
-  "for": [
-   "nick",
-   "family"
-  ],
-  "source": "https://kanal.brussels/en",
-  "status": "announced",
-  "ticketUrl": "https://kanal.brussels/en",
-  "ticketNote": "Opening hours and prices were not published on the page when checked.",
-  "highlights": "Brussels' new museum of modern and contemporary art and architecture opens with a festival weekend and ten opening exhibitions.",
-  "tip": "Check kanal.brussels/en/opening-exhibitions for the ten opening shows before choosing a day.",
-  "train": "Brussels-North, about 20 minutes on foot or one tram",
-  "lez": "Brussels LEZ: diesel Euro 5 and older and petrol Euro 2 and older banned",
-  "tags": [
-   "art",
-   "indoor",
-   "ticketed"
-  ],
-  "why": "The opening of Brussels' new Centre Pompidou partner museum, with ten exhibitions on art and architecture.",
-  "planBy": null,
-  "dateNote": "Dates confirmed on 5 Nov"
- },
- {
   "days": [
    "2026-11-28",
    "2026-11-29",
@@ -1271,7 +1273,7 @@
   "driveMin": 80,
   "planBy": null,
   "addedOn": "2026-11-04",
-  "verifiedOn": "2026-11-25",
+  "verifiedOn": "2026-12-02",
   "startTime": "10:00"
  },
  {
@@ -1317,7 +1319,7 @@
   "dateNote": null,
   "driveMin": 110,
   "addedOn": "2026-11-11",
-  "verifiedOn": "2026-11-25",
+  "verifiedOn": "2026-12-02",
   "planBy": null
  },
  {
@@ -1364,9 +1366,9 @@
   "why": "A real look inside a top design school for a 14-year-old who draws, an hour from home.",
   "cityNote": "Eindhoven, about 1 hour by car",
   "addedOn": "2026-11-04",
-  "verifiedOn": "2026-11-25",
+  "verifiedOn": "2026-12-02",
   "driveMin": 75,
-  "planBy": "2026-11-27"
+  "planBy": null
  },
  {
   "times": "Museum sites 09:30-18:00; town programme Saturday",
@@ -1409,9 +1411,9 @@
   ],
   "why": "The biggest Battle of the Bulge commemoration in the Ardennes, with American veterans' units, convoys and re-enactors filling Bastogne.",
   "driveMin": 105,
-  "planBy": "2026-11-27",
+  "planBy": null,
   "addedOn": "2026-11-04",
-  "verifiedOn": "2026-11-25",
+  "verifiedOn": "2026-12-02",
   "startTime": null
  },
  {
@@ -1426,7 +1428,7 @@
   "priceFrom": null,
   "ticketNote": "Free for the opening weekend with a reserved ticket; from 14 Dec 2026 adults €14, ages 12 to 24 €7, under 12 free",
   "addedOn": "2026-11-18",
-  "verifiedOn": "2026-11-25",
+  "verifiedOn": "2026-12-02",
   "id": "havenwereld-opening-weekend-2026",
   "name": "Havenwereld port experience centre: opening weekend",
   "short": "Havenwereld opening",
@@ -1498,7 +1500,7 @@
   "driveMin": 95,
   "planBy": "2026-12-05",
   "addedOn": "2026-11-04",
-  "verifiedOn": "2026-11-25",
+  "verifiedOn": "2026-12-02",
   "startTime": "13:40",
   "prevStatus": "announced",
   "changedOn": "2026-11-18",
@@ -1543,7 +1545,7 @@
   "driveMin": 180,
   "planBy": "2026-12-06",
   "addedOn": "2026-11-04",
-  "verifiedOn": "2026-11-25",
+  "verifiedOn": "2026-12-02",
   "startTime": "13:40",
   "prevStatus": "announced",
   "changedOn": "2026-11-18",
@@ -1591,7 +1593,7 @@
   "planBy": "2026-12-11",
   "addedOn": "2026-11-04",
   "startTime": null,
-  "verifiedOn": "2026-11-25",
+  "verifiedOn": "2026-12-02",
   "prevStatus": "tbd",
   "changedOn": "2026-11-25"
  },
@@ -1635,7 +1637,7 @@
   "planBy": "2026-12-05",
   "addedOn": "2026-11-04",
   "startTime": null,
-  "verifiedOn": "2026-11-25",
+  "verifiedOn": "2026-12-02",
   "prevStatus": "tbd",
   "changedOn": "2026-11-25",
   "times": "Day and evening sessions daily at the Nekkerhal; first session Sat 26 Dec 09:00, last evening session Wed 30 Dec 18:30"
@@ -1681,7 +1683,7 @@
   "driveMin": 85,
   "planBy": "2026-12-13",
   "addedOn": "2026-11-04",
-  "verifiedOn": "2026-11-25",
+  "verifiedOn": "2026-12-02",
   "startTime": "13:40"
  },
  {
@@ -1728,7 +1730,7 @@
   "addedOn": "2026-11-04",
   "cityNote": "Machelen",
   "startTime": null,
-  "verifiedOn": "2026-11-25",
+  "verifiedOn": "2026-12-02",
   "prevStatus": "tbd",
   "changedOn": "2026-11-25"
  },
@@ -1744,7 +1746,7 @@
   "priceFrom": null,
   "ticketNote": "Free",
   "addedOn": "2026-11-18",
-  "verifiedOn": "2026-11-18",
+  "verifiedOn": "2026-12-02",
   "id": "antwerp-new-year-fireworks-2026",
   "name": "Antwerp New Year's Eve fireworks over the Scheldt",
   "short": "NYE fireworks Antwerp",
@@ -1776,8 +1778,7 @@
   "why": "Anne gets a free midnight fireworks show fired from the Scheldt, watched by about 120,000 people in the previous edition.",
   "dateNote": "Projected from the annual city tradition: the city press release cited covers the 31 Dec 2025 show and no official page for 31 Dec 2026 could be read (visit.antwerpen.be and antwerpen.be block automated access). Viewing zones and tram advice are from that edition.",
   "driveMin": 85,
-  "planBy": "2026-12-17",
-  "unreachableOn": "2026-11-25"
+  "planBy": "2026-12-17"
  },
  {
   "id": "nationale-vuurwerk-rotterdam-2026",
@@ -1826,7 +1827,7 @@
   "planBy": "2026-12-17",
   "addedOn": "2026-11-04",
   "startTime": "22:30",
-  "verifiedOn": "2026-11-25",
+  "verifiedOn": "2026-12-02",
   "prevStatus": "tbd",
   "changedOn": "2026-11-25"
  },
@@ -1870,7 +1871,7 @@
   "driveMin": 35,
   "planBy": "2026-12-20",
   "addedOn": "2026-11-04",
-  "verifiedOn": "2026-11-25",
+  "verifiedOn": "2026-12-02",
   "startTime": "13:40",
   "prevStatus": "announced",
   "changedOn": "2026-11-18"
@@ -1917,8 +1918,54 @@
   "driveMin": 150,
   "planBy": "2026-12-26",
   "addedOn": "2026-11-04",
-  "verifiedOn": "2026-11-25",
+  "verifiedOn": "2026-12-02",
   "startTime": null
+ },
+ {
+  "driveMin": 90,
+  "addedOn": "2026-12-02",
+  "verifiedOn": "2026-12-02",
+  "city": "Brussels",
+  "country": "BE",
+  "region": "Brussels",
+  "lat": 50.899,
+  "lng": 4.338,
+  "venue": "Brussels Expo (Heysel)",
+  "parking": "Brussels Expo pay car parks (more than 12,000 spaces); Car Park C is the largest",
+  "train": "Metro line 6 to Heysel or tram 7 to Heysel from Brussels stations",
+  "lez": "Brussels LEZ: register a foreign car before the visit",
+  "id": "brussels-motor-show-2027",
+  "name": "Brussels Motor Show 2027 (103rd edition)",
+  "short": "Brussels Motor Show",
+  "kind": "other",
+  "start": "2027-01-09",
+  "end": "2027-01-17",
+  "times": "Sat-Sun 09:30-19:00, weekday hours on the official page, late opening Fri 15 Jan to 22:00, Sun 17 Jan to 18:00; preview night Fri 08 Jan 18:00-23:00 (EUR 75)",
+  "startTime": null,
+  "tier": 2,
+  "for": [
+   "nick",
+   "family"
+  ],
+  "confidence": "confirmed",
+  "source": "https://www.autosalon.be/en/useful-info-brussels-motor-show-2027",
+  "status": "onsale",
+  "annual": true,
+  "onSale": null,
+  "sellOutRisk": "low",
+  "ticketUrl": "https://www.autosalon.be/en",
+  "priceFrom": 18,
+  "ticketNote": "Adult EUR 18, age 10-15 EUR 10, under 10 free; parking EUR 15; tickets stay valid on another public day",
+  "highlights": "Belgium's biggest indoor event: the full range of new cars, motorcycles and vans across the Brussels Expo halls, plus Car of the Year 2027.",
+  "tip": "Book online and come on a weekday morning; Car Park C has the step-free entrance.",
+  "tags": [
+   "indoor",
+   "ticketed",
+   "cars"
+  ],
+  "why": "One of Europe's last big national motor shows fills every hall at Heysel for nine days.",
+  "dateNote": "08 Jan 2027 is a press day and paid preview night; public days run 09 to 17 Jan 2027. Weekday hours (12 to 14 Jan 2027) were not fully readable on the official page.",
+  "planBy": "2026-12-26"
  },
  {
   "id": "ihf-handball-world-championship-cologne-2027",
@@ -1962,7 +2009,7 @@
   "driveMin": 65,
   "planBy": "2026-12-21",
   "addedOn": "2026-11-04",
-  "verifiedOn": "2026-11-25",
+  "verifiedOn": "2026-12-02",
   "startTime": null
  },
  {
@@ -1988,7 +2035,7 @@
   ],
   "confidence": "confirmed",
   "source": "https://www.boot.com/en/Media_News/Press/Press_Material/Press_Releases/Cast_off_for_boot_D%C3%BCsseldorf_2027",
-  "status": "announced",
+  "status": "onsale",
   "annual": true,
   "onSale": null,
   "sellOutRisk": "low",
@@ -2010,8 +2057,64 @@
   "dateNote": null,
   "driveMin": 70,
   "addedOn": "2026-11-11",
-  "verifiedOn": "2026-11-25",
-  "planBy": "2027-01-09"
+  "verifiedOn": "2026-12-02",
+  "planBy": "2027-01-09",
+  "prevStatus": "announced",
+  "changedOn": "2026-12-02"
+ },
+ {
+  "driveMin": 90,
+  "addedOn": "2026-12-02",
+  "verifiedOn": "2026-12-02",
+  "city": "Brussels",
+  "country": "BE",
+  "region": "Brussels",
+  "lat": 50.899,
+  "lng": 4.338,
+  "venue": "Brussels Expo (Heysel)",
+  "parking": "Brussels Expo pay car parks (more than 12,000 spaces); Car Park C is the largest",
+  "train": "Metro line 6 to Heysel or tram 7 to Heysel from Brussels stations",
+  "lez": "Brussels LEZ: register a foreign car before the visit",
+  "id": "brafa-art-fair-2027",
+  "name": "BRAFA Art Fair 2027",
+  "short": "BRAFA",
+  "kind": "culture",
+  "start": "2027-01-24",
+  "end": "2027-01-31",
+  "days": [
+   "2027-01-24",
+   "2027-01-26",
+   "2027-01-27",
+   "2027-01-28",
+   "2027-01-29",
+   "2027-01-30",
+   "2027-01-31"
+  ],
+  "times": "11:00-19:00, Thu 28 Jan to 22:00; Mon 25 Jan by invitation only",
+  "startTime": "11:00",
+  "tier": 2,
+  "for": [
+   "nick"
+  ],
+  "confidence": "confirmed",
+  "source": "https://www.brafa.art/en",
+  "status": "onsale",
+  "annual": true,
+  "onSale": null,
+  "sellOutRisk": "low",
+  "ticketUrl": "https://www.brafa.art/en/visitors/tickets",
+  "priceFrom": null,
+  "ticketNote": "Price not readable on the official page",
+  "highlights": "One of Europe's leading art and antiques fairs, with about 130 galleries showing everything from antiquities to modern masters.",
+  "tip": "Use the late opening on Thu 28 Jan for quieter aisles and join a free BRAFA Art Talk.",
+  "tags": [
+   "indoor",
+   "ticketed",
+   "art"
+  ],
+  "why": "Museum-grade art and antiques from top European dealers under one roof, a world-class culture day for Nick.",
+  "dateNote": "Collector's preview Fri 22 Jan and Exclusive Saturday 23 Jan 2027 come before the public days.",
+  "planBy": "2027-01-10"
  },
  {
   "id": "cyclocross-world-cup-hoogerheide-2027",
@@ -2052,7 +2155,7 @@
   "driveMin": 105,
   "planBy": "2027-01-10",
   "addedOn": "2026-11-04",
-  "verifiedOn": "2026-11-04",
+  "verifiedOn": "2026-12-02",
   "startTime": "13:40"
  },
  {
@@ -2100,7 +2203,7 @@
   "why": "One of Germany's most famous art academies lets a 14-year-old who draws walk through hundreds of real student studios for free.",
   "cityNote": "Düsseldorf, about 1 hour 15 by car",
   "addedOn": "2026-11-04",
-  "verifiedOn": "2026-11-04",
+  "verifiedOn": "2026-12-02",
   "driveMin": 65,
   "planBy": "2027-01-13"
  },
@@ -2147,7 +2250,7 @@
   "driveMin": 160,
   "planBy": "2027-01-08",
   "addedOn": "2026-11-04",
-  "verifiedOn": "2026-11-25",
+  "verifiedOn": "2026-12-02",
   "startTime": null
  },
  {
@@ -2194,7 +2297,7 @@
   "driveMin": 160,
   "planBy": "2026-12-31",
   "addedOn": "2026-11-04",
-  "verifiedOn": "2026-11-25"
+  "verifiedOn": "2026-12-02"
  },
  {
   "id": "koelner-karneval-2027",
@@ -2250,7 +2353,7 @@
   "planBy": "2027-01-21",
   "addedOn": "2026-11-04",
   "startTime": null,
-  "verifiedOn": "2026-11-18"
+  "verifiedOn": "2026-12-02"
  },
  {
   "id": "abn-amro-open-rotterdam-2027",
@@ -2292,7 +2395,7 @@
   "driveMin": 150,
   "planBy": "2027-01-16",
   "addedOn": "2026-11-04",
-  "verifiedOn": "2026-11-04",
+  "verifiedOn": "2026-12-02",
   "startTime": null
  },
  {
@@ -2307,7 +2410,7 @@
   "priceFrom": null,
   "ticketNote": "Free",
   "addedOn": "2026-11-18",
-  "verifiedOn": "2026-11-18",
+  "verifiedOn": "2026-12-02",
   "id": "chinese-new-year-parade-antwerp-2027",
   "name": "Chinese New Year lion dance parade (Antwerp Chinatown)",
   "short": "Chinese New Year Antw",
@@ -2340,6 +2443,53 @@
   "why": "Lion dances, lanterns and firecrackers fill Antwerp's Chinatown, right beside Antwerp Central station.",
   "dateNote": "Projected: the parade ran on the first Saturday on or after Lunar New Year in 2024, 2025 and 2026 (21 Feb 2026 at 12:00). Lunar New Year 2027 falls on Saturday 6 Feb. No 2027 announcement found; the source is the Flemish heritage register entry for the tradition.",
   "driveMin": 85,
+  "planBy": "2027-01-23"
+ },
+ {
+  "driveMin": 70,
+  "addedOn": "2026-12-02",
+  "verifiedOn": "2026-12-02",
+  "id": "cwarme-malmedy-2027",
+  "name": "Cwarmê, Malmedy carnival 2027",
+  "short": "Cwarmê Malmedy",
+  "kind": "spectacle",
+  "city": "Malmedy",
+  "country": "BE",
+  "region": "Liège",
+  "lat": 50.4266,
+  "lng": 6.0277,
+  "start": "2027-02-06",
+  "end": "2027-02-09",
+  "times": "Grand parade Sunday 07 Feb 2027 in the afternoon; full programme from the Malmedy tourist office in January",
+  "startTime": null,
+  "venue": "Malmedy town centre",
+  "tier": 2,
+  "for": [
+   "anne",
+   "family"
+  ],
+  "confidence": "confirmed",
+  "source": "https://www.ostbelgien.eu/en/events/fiche/2027-02-06/walloon-carnival-cwarme",
+  "status": "announced",
+  "annual": true,
+  "onSale": null,
+  "sellOutRisk": null,
+  "ticketUrl": null,
+  "priceFrom": 0,
+  "ticketNote": "Free street carnival",
+  "highlights": "Malmedy's centuries-old Walloon carnival: masked traditional figures such as the Haguètes with their long wooden pincers tease the crowd during the four days, with the big Sunday parade at its heart.",
+  "tip": "Come on Sunday 07 Feb 2027 for the grand parade and park outside the centre.",
+  "parking": "Car parks on the edge of the town centre; the centre is closed to traffic during the parades",
+  "train": null,
+  "lez": null,
+  "tags": [
+   "outdoor",
+   "free",
+   "carnival",
+   "folklore"
+  ],
+  "why": "One of Belgium's oldest and most distinctive carnivals is under an hour away in the Ardennes.",
+  "dateNote": "Dates from the East Belgium tourism agenda; parade times follow when the programme appears in January 2027.",
   "planBy": "2027-01-23"
  },
  {
@@ -2392,7 +2542,7 @@
   "planBy": "2027-01-24",
   "addedOn": "2026-11-04",
   "startTime": null,
-  "verifiedOn": "2026-11-11"
+  "verifiedOn": "2026-12-02"
  },
  {
   "id": "carnaval-de-binche-2027",
@@ -2476,9 +2626,9 @@
    "anne",
    "family"
   ],
-  "confidence": "projected",
-  "source": "https://www.ville-dunkerque.fr/",
-  "status": "tbd",
+  "confidence": "confirmed",
+  "source": "https://www.dunkerque-tourisme.fr/decouvrir/top-10-des-evenements/le-carnaval-de-dunkerque/les-dates-du-carnaval/",
+  "status": "announced",
   "annual": true,
   "onSale": null,
   "sellOutRisk": "low",
@@ -2497,11 +2647,13 @@
    "music"
   ],
   "why": "France's wildest carnival, a wall of drums, fifes and herrings thrown from the town hall balcony that Anne would love.",
-  "dateNote": "2027 dates projected: the Trois Joyeuses are always the Sunday, Monday and Tuesday before Ash Wednesday (10 Feb 2027), so 7 to 9 Feb 2027. The city site returned 403 to the fetcher and no 2027 programme has been published yet; the season runs from the Sunday after Epiphany to Palm Sunday with bandes in the surrounding towns every weekend.",
+  "dateNote": "Dates confirmed on 2 Dec (Dunkerque Tourisme carnival dates: Bande de Dunkerque Sunday 7 Feb, Bande de la Citadelle Monday 8 Feb, Bande de Rosendaël Tuesday 9 Feb 2027).",
   "driveMin": 185,
   "addedOn": "2026-11-18",
   "planBy": "2027-01-24",
-  "unreachableOn": "2026-11-25"
+  "verifiedOn": "2026-12-02",
+  "prevStatus": "tbd",
+  "changedOn": "2026-12-02"
  },
  {
   "id": "heerlen-carnaval-optocht-2027",
@@ -2544,7 +2696,7 @@
   "why": "The home-town carnival parade, close enough to pop in for an hour.",
   "dateNote": "2027 date projected from the 2026 pattern (the municipal traffic order put the parade on carnival Sunday, 15 Feb 2026); carnival Sunday 2027 is 7 Feb. De Winkbülle site was unreachable.",
   "addedOn": "2026-11-25",
-  "verifiedOn": "2026-11-25",
+  "verifiedOn": "2026-12-02",
   "driveMin": 10,
   "planBy": "2027-01-24"
  },
@@ -2647,7 +2799,7 @@
   "driveMin": 165,
   "addedOn": "2026-11-11",
   "planBy": "2027-01-25",
-  "verifiedOn": "2026-11-18"
+  "verifiedOn": "2026-12-02"
  },
  {
   "id": "rosenmontagszug-aachen-2027",
@@ -2693,7 +2845,7 @@
   "planBy": "2027-01-25",
   "addedOn": "2026-11-04",
   "startTime": "11:11",
-  "verifiedOn": "2026-11-18"
+  "verifiedOn": "2026-12-02"
  },
  {
   "id": "rosenmontagszug-duesseldorf-2027",
@@ -2834,7 +2986,7 @@
   "planBy": "2027-01-28",
   "addedOn": "2026-11-04",
   "startTime": null,
-  "verifiedOn": "2026-11-18"
+  "verifiedOn": "2026-12-02"
  },
  {
   "country": "BE",
@@ -2922,7 +3074,7 @@
   "driveMin": 165,
   "planBy": "2027-01-13",
   "addedOn": "2026-11-04",
-  "verifiedOn": "2026-11-04",
+  "verifiedOn": "2026-12-02",
   "startTime": "09:00"
  },
  {
@@ -3148,6 +3300,98 @@
   "addedOn": "2026-11-04",
   "verifiedOn": "2026-11-04",
   "startTime": null
+ },
+ {
+  "driveMin": 90,
+  "addedOn": "2026-12-02",
+  "verifiedOn": "2026-12-02",
+  "city": "Brussels",
+  "country": "BE",
+  "region": "Brussels",
+  "lat": 50.899,
+  "lng": 4.338,
+  "venue": "Brussels Expo (Heysel)",
+  "parking": "Brussels Expo pay car parks (more than 12,000 spaces); Car Park C is the largest",
+  "train": "Metro line 6 to Heysel or tram 7 to Heysel from Brussels stations",
+  "lez": "Brussels LEZ: register a foreign car before the visit",
+  "id": "made-in-asia-brussels-2027",
+  "name": "Made in Asia Brussels 2027 (spring edition)",
+  "short": "Made in Asia BXL",
+  "kind": "kpop",
+  "start": "2027-03-05",
+  "end": "2027-03-07",
+  "times": "Fri 12:00-20:00, Sat 10:00-19:00, Sun 10:00-17:00 (Fast Pass entry 09:00 Sat and Sun)",
+  "startTime": null,
+  "tier": 2,
+  "for": [
+   "alma"
+  ],
+  "confidence": "confirmed",
+  "source": "https://www.madeinasia.be/en",
+  "status": "onsale",
+  "annual": true,
+  "onSale": null,
+  "sellOutRisk": "medium",
+  "ticketUrl": "https://www.madeinasia.be/en/tickets",
+  "priceFrom": null,
+  "ticketNote": "Prices rise in steps before the festival; price not readable on the official page",
+  "highlights": "Belgium's big Asian pop culture festival: Korean Alley, K-pop fan meet-ups, cosplay, manga and anime guests, YouTubers, gaming and Asian food.",
+  "tip": "Buy early in a cheaper price period and go on Saturday with a Fast Pass for the 09:00 entry.",
+  "tags": [
+   "indoor",
+   "ticketed",
+   "teens",
+   "kpop",
+   "fan-event"
+  ],
+  "why": "A full weekend of K-pop, Korean Alley and cosplay for Alma, closer than Utrecht.",
+  "planBy": "2027-02-12"
+ },
+ {
+  "driveMin": 70,
+  "addedOn": "2026-12-02",
+  "verifiedOn": "2026-12-02",
+  "id": "laetare-stavelot-2027",
+  "name": "Laetare de Stavelot 2027 (522nd edition)",
+  "short": "Laetare Stavelot",
+  "kind": "spectacle",
+  "city": "Stavelot",
+  "country": "BE",
+  "region": "Liège",
+  "lat": 50.3946,
+  "lng": 5.9306,
+  "start": "2027-03-06",
+  "end": "2027-03-08",
+  "times": "Big procession of the Blancs-Moussis on Sunday 07 Mar 2027; see the official three-day programme",
+  "startTime": null,
+  "venue": "Stavelot town centre",
+  "tier": 2,
+  "for": [
+   "anne",
+   "family"
+  ],
+  "confidence": "confirmed",
+  "source": "https://www.laetare-stavelot.be/en/",
+  "status": "announced",
+  "annual": true,
+  "onSale": null,
+  "sellOutRisk": null,
+  "ticketUrl": null,
+  "priceFrom": null,
+  "ticketNote": "Street procession; the official site lists bus shuttles and practical information",
+  "highlights": "The white-hooded Blancs-Moussis with their long red noses parade with 15 local folk groups and visiting carnival companies through the town, showering the crowd with confetti.",
+  "tip": "Use the festival bus shuttles on Sunday and bring clothes you do not mind getting covered in confetti.",
+  "parking": "Shuttle buses from outlying car parks (see the official practical information)",
+  "train": null,
+  "lez": null,
+  "tags": [
+   "outdoor",
+   "carnival",
+   "folklore"
+  ],
+  "why": "The Blancs-Moussis procession is one of the most photogenic carnivals in Wallonia and an easy hour from home.",
+  "dateNote": "The procession falls on Laetare Sunday, the fourth Sunday of Lent.",
+  "planBy": "2027-02-20"
  },
  {
   "times": "18:00-00:00",
@@ -3813,6 +4057,52 @@
   "verifiedOn": "2026-11-25"
  },
  {
+  "driveMin": 120,
+  "addedOn": "2026-12-02",
+  "verifiedOn": "2026-12-02",
+  "id": "facts-gent-spring-2027",
+  "name": "FACTS Convention Gent (spring edition)",
+  "short": "FACTS Gent spring",
+  "kind": "culture",
+  "city": "Gent",
+  "country": "BE",
+  "region": "East Flanders",
+  "lat": 51.0197,
+  "lng": 3.6974,
+  "start": "2027-04-03",
+  "end": "2027-04-04",
+  "times": "Sat 10:00-19:00, Sun 10:00-17:00 (VIP and Fast Pass from 09:00)",
+  "startTime": null,
+  "venue": "Flanders Expo",
+  "tier": 2,
+  "for": [
+   "alma",
+   "family"
+  ],
+  "confidence": "confirmed",
+  "source": "https://www.facts.be/en",
+  "status": "announced",
+  "annual": true,
+  "onSale": null,
+  "sellOutRisk": "medium",
+  "ticketUrl": "https://www.facts.be/en/info/tickets/",
+  "priceFrom": null,
+  "ticketNote": "Tickets not yet available",
+  "highlights": "Belgium's biggest pop-culture convention: film and series guests, cosplay, comics, gaming and anime at Flanders Expo.",
+  "tip": "Saturday is the big cosplay day; buy tickets the day the shop opens.",
+  "parking": "Flanders Expo car park",
+  "train": "Tram 1 from Gent-Sint-Pieters to Flanders Expo",
+  "lez": "Gent LEZ: register a foreign car before the visit",
+  "tags": [
+   "indoor",
+   "ticketed",
+   "teens",
+   "fan-event"
+  ],
+  "why": "The spring edition of Belgium's largest comic con gives Alma a cosplay and fan weekend in the Easter holidays.",
+  "planBy": "2027-03-13"
+ },
+ {
   "id": "ronde-van-vlaanderen-2027",
   "name": "Ronde van Vlaanderen 2027",
   "short": "Tour of Flanders",
@@ -4090,6 +4380,52 @@
   "planBy": "2027-03-28"
  },
  {
+  "driveMin": 90,
+  "addedOn": "2026-12-02",
+  "verifiedOn": "2026-12-02",
+  "city": "Brussels",
+  "country": "BE",
+  "region": "Brussels",
+  "lat": 50.899,
+  "lng": 4.338,
+  "venue": "Brussels Expo (Heysel)",
+  "parking": "Brussels Expo pay car parks (more than 12,000 spaces); Car Park C is the largest",
+  "train": "Metro line 6 to Heysel or tram 7 to Heysel from Brussels stations",
+  "lez": "Brussels LEZ: register a foreign car before the visit",
+  "id": "art-brussels-2027",
+  "name": "Art Brussels 2027",
+  "short": "Art Brussels",
+  "kind": "culture",
+  "start": "2027-04-15",
+  "end": "2027-04-18",
+  "times": null,
+  "startTime": null,
+  "tier": 2,
+  "for": [
+   "nick",
+   "alma"
+  ],
+  "confidence": "confirmed",
+  "source": "https://www.brussels-expo.com/en/agenda",
+  "status": "announced",
+  "annual": true,
+  "onSale": null,
+  "sellOutRisk": "low",
+  "ticketUrl": "https://www.artbrussels.com/",
+  "priceFrom": null,
+  "ticketNote": "Tickets and hours not yet published",
+  "highlights": "Belgium's leading contemporary art fair, with international galleries, young-gallery sections and the Horizons section curated by Chris Dercon.",
+  "tip": "Go on Saturday or Sunday; the first day is often a preview by invitation.",
+  "tags": [
+   "indoor",
+   "ticketed",
+   "art"
+  ],
+  "why": "A compact tour of what international galleries show in contemporary art this season, good for Alma's art interest and Nick's taste for culture.",
+  "dateNote": "Dates from the Brussels Expo agenda; the fair's own 2027 page was not yet online.",
+  "planBy": "2027-04-01"
+ },
+ {
   "id": "european-judo-championships-apeldoorn-2027",
   "name": "European Judo Championships 2027 (Apeldoorn)",
   "short": "EK Judo Apeldoorn",
@@ -4220,6 +4556,54 @@
   "addedOn": "2026-11-04",
   "verifiedOn": "2026-11-04",
   "startTime": "14:00"
+ },
+ {
+  "driveMin": 90,
+  "addedOn": "2026-12-02",
+  "verifiedOn": "2026-12-02",
+  "id": "serres-royales-laeken-2027",
+  "name": "Royal Greenhouses of Laeken open to the public 2027",
+  "short": "Royal Greenhouses",
+  "kind": "culture",
+  "city": "Brussels",
+  "cityNote": "Laeken",
+  "country": "BE",
+  "region": "Brussels",
+  "lat": 50.8862,
+  "lng": 4.3606,
+  "start": "2027-04-16",
+  "end": "2027-05-09",
+  "times": null,
+  "startTime": null,
+  "venue": "Royal Greenhouses, Royal Domain of Laeken",
+  "tier": 1,
+  "for": [
+   "anne",
+   "family"
+  ],
+  "confidence": "projected",
+  "source": "https://koninklijke-serres-royales.be/en",
+  "status": "tbd",
+  "annual": true,
+  "onSale": null,
+  "sellOutRisk": "high",
+  "ticketUrl": "https://koninklijke-serres-royales.be/en",
+  "priceFrom": null,
+  "ticketNote": "Timed online tickets; the 2026 sale opened in March",
+  "highlights": "The 19th-century glass and iron greenhouses of the Royal Palace open for about three weeks each spring, full of camellias, azaleas and palms.",
+  "tip": "Watch the official site from early 2027 and book a slot the day sales open; the Winter Garden stays closed for restoration.",
+  "parking": "Limited parking near the Royal Domain; arrive early",
+  "train": "Metro line 6 to Stuyvenbergh or tram 7 and 19",
+  "lez": "Brussels LEZ: register a foreign car before the visit",
+  "tags": [
+   "outdoor",
+   "indoor",
+   "ticketed",
+   "gardens"
+  ],
+  "why": "A once-a-year chance to walk through the royal glasshouses at their spring peak.",
+  "dateNote": "Dates projected from 2026 (17 Apr to 10 May 2026); the official site says the 2027 dates will be announced early in 2027.",
+  "planBy": "2027-03-17"
  },
  {
   "id": "amstel-gold-race-2027",
@@ -4443,6 +4827,53 @@
   "startTime": null
  },
  {
+  "driveMin": 150,
+  "addedOn": "2026-12-02",
+  "verifiedOn": "2026-12-02",
+  "id": "triennale-brugge-2027",
+  "name": "Bruges Triennial 2027: After Birth",
+  "short": "Bruges Triennial",
+  "kind": "culture",
+  "city": "Brugge",
+  "country": "BE",
+  "region": "West Flanders",
+  "lat": 51.2093,
+  "lng": 3.2247,
+  "start": "2027-04-24",
+  "end": "2027-09-05",
+  "times": null,
+  "startTime": null,
+  "venue": "Public spaces in Bruges and Zeebrugge",
+  "tier": 2,
+  "for": [
+   "anne",
+   "alma",
+   "nick"
+  ],
+  "confidence": "confirmed",
+  "source": "https://www.triennalebrugge.be/en",
+  "status": "announced",
+  "annual": false,
+  "onSale": null,
+  "sellOutRisk": null,
+  "ticketUrl": null,
+  "priceFrom": null,
+  "ticketNote": "Public-space art trail; earlier editions were free",
+  "highlights": "The fifth Bruges Triennial: 19 artists and architects place large installations across the historic centre and Zeebrugge under the theme After Birth, Structures of Togetherness.",
+  "tip": "Combine the art trail with a canal boat and a day in Bruges; pick up the route map in town.",
+  "parking": "Park and ride at the Bruges station car park, then the free shuttle bus",
+  "train": "Brugge station, 15 minutes on foot to the Markt",
+  "lez": null,
+  "tags": [
+   "outdoor",
+   "art",
+   "learning"
+  ],
+  "why": "Contemporary art and architecture spread through Bruges turns a day trip into a walking art lesson for Alma.",
+  "dateNote": "Runs every three years; this is the 2027 edition.",
+  "planBy": "2027-04-10"
+ },
+ {
   "times": "Dawn service 06:00 at Buttes New British Cemetery; Tyne Cot 09:30; Menin Gate 11:00 (2026 pattern)",
   "venue": "Buttes New British Cemetery, Polygon Wood; Tyne Cot; Menin Gate",
   "onSale": null,
@@ -4484,7 +4915,7 @@
   "addedOn": "2026-11-04",
   "cityNote": "Zonnebeke / Ieper",
   "startTime": null,
-  "verifiedOn": "2026-11-18"
+  "verifiedOn": "2026-12-02"
  },
  {
   "id": "liege-bastogne-liege-2027",
@@ -4757,7 +5188,7 @@
   "planBy": "2027-04-17",
   "addedOn": "2026-11-04",
   "startTime": null,
-  "verifiedOn": "2026-11-11"
+  "verifiedOn": "2026-12-02"
  },
  {
   "id": "ruhrfestspiele-2027",
@@ -4770,22 +5201,22 @@
   "lat": 51.609,
   "lng": 7.201,
   "start": "2027-05-01",
-  "end": "2027-06-13",
+  "end": "2027-06-12",
   "venue": "Ruhrfestspielhaus",
   "tier": 2,
   "for": [
    "nick",
    "anne"
   ],
-  "confidence": "projected",
-  "source": "https://www.ruhrfestspiele.de/news/ruhrfestspiele-2027",
-  "status": "tbd",
+  "confidence": "confirmed",
+  "source": "https://www.ruhrfestspiele.de/news/die-ruhrfestspiele-2027-jetzt-vormerken",
+  "status": "onsale",
   "annual": true,
   "onSale": null,
   "sellOutRisk": "medium",
   "ticketUrl": "https://www.ruhrfestspiele.de/service/karten/kartenstellen",
   "priceFrom": null,
-  "ticketNote": "Programme published early March 2027; presale start to be announced",
+  "ticketNote": "Advent presale with the first 2027 tickets is open; full programme online 23 Feb 2027, general sale from Saturday 27 Feb 2027 at 09:00.",
   "highlights": "One of Europe's oldest theatre festivals, six weeks of international drama, dance and circus opening with the 1 May 'Kulturvolksfest' in the Stadtgarten.",
   "tip": "The 1 May opening day is a big free open-air family fair around the Festspielhaus; book the international productions when the programme drops in March.",
   "tags": [
@@ -4796,12 +5227,14 @@
    "kids"
   ],
   "why": "A major international theatre festival with a free 1 May family fair about 90 minutes away.",
-  "dateNote": "Official site states '1 May to mid-June 2027'; end date 13 June projected (2026 ran 1 May to 13 June).",
+  "dateNote": "Dates confirmed on 2 Dec (Ruhrfestspiele news of 11 Nov 2026: 1 May to 12 June 2027; programme online 23 Feb 2027, ticket sale from 27 Feb 2027 at 09:00).",
   "driveMin": 110,
   "planBy": "2027-04-10",
   "addedOn": "2026-11-04",
   "startTime": null,
-  "verifiedOn": "2026-11-11"
+  "verifiedOn": "2026-12-02",
+  "prevStatus": "tbd",
+  "changedOn": "2026-12-02"
  },
  {
   "country": "BE",
@@ -4815,7 +5248,7 @@
   "priceFrom": null,
   "ticketNote": "Free along the route; seated stands on Grote Markt and IJzerenleen cost about €5 to €7 in past editions",
   "addedOn": "2026-11-18",
-  "verifiedOn": "2026-11-18",
+  "verifiedOn": "2026-12-02",
   "id": "hanswijkprocessie-mechelen-2027",
   "name": "Hanswijk Procession Mechelen",
   "short": "Hanswijk Procession",
@@ -4935,7 +5368,7 @@
   "planBy": "2027-04-21",
   "addedOn": "2026-11-04",
   "startTime": null,
-  "verifiedOn": "2026-11-18"
+  "verifiedOn": "2026-12-02"
  },
  {
   "times": "National capitulation commemoration around midday, defilé from early afternoon (2025 pattern: 12:30)",
@@ -4981,7 +5414,7 @@
   "planBy": "2027-04-21",
   "addedOn": "2026-11-04",
   "startTime": null,
-  "verifiedOn": "2026-11-18"
+  "verifiedOn": "2026-12-02"
  },
  {
   "id": "antwerpen-proeft-2027",
@@ -5573,7 +6006,7 @@
   "priceFrom": null,
   "ticketNote": null,
   "addedOn": "2026-11-18",
-  "verifiedOn": "2026-11-18",
+  "verifiedOn": "2026-12-02",
   "id": "sinksenfoor-antwerp-2027",
   "name": "Sinksenfoor Antwerp 2027",
   "short": "Sinksenfoor",
@@ -5881,7 +6314,7 @@
   "addedOn": "2026-11-04",
   "cityNote": "Plombières",
   "startTime": "16:00",
-  "verifiedOn": "2026-11-18"
+  "verifiedOn": "2026-12-02"
  },
  {
   "times": "Ceremony usually around 15:00",
@@ -5926,7 +6359,7 @@
   "planBy": "2027-05-16",
   "addedOn": "2026-11-04",
   "startTime": null,
-  "verifiedOn": "2026-11-11"
+  "verifiedOn": "2026-12-02"
  },
  {
   "id": "holland-festival-2027",
@@ -5968,7 +6401,8 @@
   "driveMin": 170,
   "planBy": "2027-05-13",
   "addedOn": "2026-11-04",
-  "startTime": null
+  "startTime": null,
+  "unreachableOn": "2026-12-02"
  },
  {
   "id": "antwerp-academy-fashion-show-2027",
@@ -6145,7 +6579,7 @@
   "addedOn": "2026-11-04",
   "cityNote": "site TBA",
   "startTime": null,
-  "verifiedOn": "2026-11-18"
+  "verifiedOn": "2026-12-02"
  },
  {
   "id": "hessentag-idstein-2027",
@@ -6599,7 +7033,7 @@
  },
  {
   "venue": "Scheveningen harbour",
-  "dateNote": "2027 date projected from the pattern (a Saturday in mid-June: 2025 was 14 June, 2026 was 20 June). Could be 12 or 19 June 2027; check vlaggetjesdag.com.",
+  "dateNote": "Dates confirmed on 2 Dec (vlaggetjesdag.com: 80th edition on Saturday 19 June 2027).",
   "onSale": null,
   "sellOutRisk": "low",
   "ticketUrl": null,
@@ -6622,9 +7056,9 @@
    "family",
    "nick"
   ],
-  "confidence": "projected",
+  "confidence": "confirmed",
   "source": "https://vlaggetjesdag.com/",
-  "status": "tbd",
+  "status": "announced",
   "highlights": "The start of the new-herring season: the harbour dressed in flags, the fleet sailing out, traditional costumes, shanty choirs and the first Hollandse Nieuwe eaten on the quay.",
   "tip": "Come by tram from Den Haag Centraal, arrive by 10:00 for the opening ceremony and eat your herring at the harbour stalls.",
   "tags": [
@@ -6640,7 +7074,9 @@
   "addedOn": "2026-11-04",
   "cityNote": "Scheveningen",
   "startTime": null,
-  "verifiedOn": "2026-11-18"
+  "verifiedOn": "2026-12-02",
+  "prevStatus": "tbd",
+  "changedOn": "2026-12-02"
  },
  {
   "days": [
@@ -6845,9 +7281,9 @@
    "alma",
    "anne"
   ],
-  "confidence": "projected",
-  "source": "https://www.couleurcafe.be/nl/nieuws",
-  "status": "tbd",
+  "confidence": "confirmed",
+  "source": "https://www.couleurcafe.be/nl/nieuws/en-6-sterren-aankondiging",
+  "status": "announced",
   "annual": true,
   "onSale": null,
   "sellOutRisk": "medium",
@@ -6866,12 +7302,14 @@
    "kids"
   ],
   "why": "The most family-friendly big festival in Belgium, with food from every continent beside the Atomium.",
-  "dateNote": "2027 dates projected from the pattern (last weekend of June: 26-28 June 2026, 27-29 June 2025); official site has not published the 2027 dates as of 4 Nov 2026 although early bird tickets have already sold.",
+  "dateNote": "Dates confirmed on 2 Dec (Couleur Café first line-up announcement of 25 Nov 2026: 25 to 27 June 2027 in the Ossegempark).",
   "driveMin": 90,
   "planBy": "2027-06-04",
   "addedOn": "2026-11-04",
   "startTime": null,
-  "verifiedOn": "2026-11-11"
+  "verifiedOn": "2026-12-02",
+  "prevStatus": "tbd",
+  "changedOn": "2026-12-02"
  },
  {
   "id": "dutch-tt-assen-2027",
@@ -7104,7 +7542,7 @@
   "planBy": "2027-06-05",
   "addedOn": "2026-11-04",
   "startTime": null,
-  "verifiedOn": "2026-11-18"
+  "verifiedOn": "2026-12-02"
  },
  {
   "id": "werchter-boutique-2027",
@@ -7197,7 +7635,7 @@
   "planBy": "2027-06-09",
   "addedOn": "2026-11-04",
   "startTime": "19:30",
-  "verifiedOn": "2026-11-18"
+  "verifiedOn": "2026-12-02"
  },
  {
   "id": "gent-jazz-2027",
@@ -7431,7 +7869,7 @@
   ],
   "confidence": "projected",
   "source": "https://www.wishoutdoor.com/",
-  "status": "tbd",
+  "status": "cancelled",
   "annual": true,
   "onSale": null,
   "sellOutRisk": "medium",
@@ -7447,12 +7885,14 @@
    "teens"
   ],
   "why": "A big Dutch-language pop and hip-hop weekend an hour away that a teenager will know every act of.",
-  "dateNote": "2027 dates projected from the first-weekend-of-July pattern (4-6 July 2025); official site only says 'we are looking ahead to 2027'.",
+  "dateNote": "Cancelled on 2 Dec (wishoutdoor.com: WiSH Outdoor will not take place in 2027; the organiser paused the festival after twenty years).",
   "driveMin": 80,
   "planBy": "2027-06-11",
   "addedOn": "2026-11-04",
   "startTime": null,
-  "verifiedOn": "2026-11-18"
+  "verifiedOn": "2026-12-02",
+  "prevStatus": "tbd",
+  "changedOn": "2026-12-02"
  },
  {
   "id": "rhein-in-flammen-ruedesheim-bingen-2027",
@@ -7853,7 +8293,7 @@
   "planBy": "2027-06-27",
   "addedOn": "2026-11-04",
   "startTime": null,
-  "verifiedOn": "2026-11-18"
+  "verifiedOn": "2026-12-02"
  },
  {
   "id": "francofolies-de-spa-2027",
@@ -7873,15 +8313,15 @@
    "family",
    "alma"
   ],
-  "confidence": "projected",
+  "confidence": "confirmed",
   "source": "https://www.francofolies.be/",
-  "status": "tbd",
+  "status": "onsale",
   "annual": true,
   "onSale": null,
   "sellOutRisk": "medium",
   "ticketUrl": "https://www.francofolies.be/",
   "priceFrom": 169,
-  "ticketNote": "First wave 3-day Royal pass 169 EUR (very limited); day tickets and the rest of the offer to follow",
+  "ticketNote": "3-day Royal pass (16 to 18 July) on sale; Mariah Carey plays an extra date on Wednesday 14 July 2027 on the Place Royale with separate tickets, not included in the pass.",
   "highlights": "Three days of French-language pop, chanson and rap in the spa town's streets and park, with free Village stages beside the ticketed main stage.",
   "tip": "Much of the Village programme is free, so a day in Spa works even without a pass; it is an hour from home.",
   "tags": [
@@ -7891,12 +8331,14 @@
    "teens"
   ],
   "why": "A charming francophone pop festival an hour away with lots of free street stages for the family.",
-  "dateNote": "Dates 16-18 July 2027 (open-air formula) come from the festival's 25 Sep 2026 newsletter as reported by info-lux.com on 3 Oct 2026; the official site could not be read directly.",
+  "dateNote": "Dates confirmed on 2 Dec (francofolies.be: Francofolies de Spa 16 to 18 July 2027, tickets available, 3-day Royal pass on sale).",
   "driveMin": 60,
   "planBy": "2027-06-25",
   "addedOn": "2026-11-04",
   "startTime": null,
-  "verifiedOn": "2026-11-11"
+  "verifiedOn": "2026-12-02",
+  "prevStatus": "tbd",
+  "changedOn": "2026-12-02"
  },
  {
   "id": "gentse-feesten-2027",
@@ -8281,7 +8723,7 @@
   "planBy": "2027-07-07",
   "addedOn": "2026-11-04",
   "startTime": null,
-  "verifiedOn": "2026-11-11"
+  "verifiedOn": "2026-12-02"
  },
  {
   "id": "f1-belgian-grand-prix-2027",
@@ -8800,7 +9242,7 @@
   "priceFrom": null,
   "ticketNote": "Parade is free",
   "addedOn": "2026-11-18",
-  "verifiedOn": "2026-11-18",
+  "verifiedOn": "2026-12-02",
   "id": "antwerp-pride-2027",
   "name": "Antwerp Pride 2027",
   "short": "Antwerp Pride",
@@ -8964,7 +9406,7 @@
   "planBy": "2027-07-23",
   "addedOn": "2026-11-04",
   "startTime": null,
-  "verifiedOn": "2026-11-18"
+  "verifiedOn": "2026-12-02"
  },
  {
   "id": "rhein-in-flammen-koblenz-2027",
@@ -9098,7 +9540,7 @@
   "planBy": "2027-08-04",
   "addedOn": "2026-11-04",
   "startTime": null,
-  "verifiedOn": "2026-11-18"
+  "verifiedOn": "2026-12-02"
  },
  {
   "id": "pukkelpop-2027",
@@ -9156,7 +9598,7 @@
   "priceFrom": null,
   "ticketNote": "Free",
   "addedOn": "2026-11-18",
-  "verifiedOn": "2026-11-18",
+  "verifiedOn": "2026-12-02",
   "id": "bollekesfeest-antwerp-2027",
   "name": "Bollekesfeest Antwerp 2027",
   "short": "Bollekesfeest",
@@ -9234,7 +9676,7 @@
   "planBy": "2027-08-06",
   "addedOn": "2026-11-04",
   "startTime": "22:00",
-  "verifiedOn": "2026-11-11"
+  "verifiedOn": "2026-12-02"
  },
  {
   "id": "lowlands-2027",
@@ -9379,7 +9821,7 @@
   "planBy": "2027-08-07",
   "addedOn": "2026-11-04",
   "startTime": null,
-  "verifiedOn": "2026-11-11"
+  "verifiedOn": "2026-12-02"
  },
  {
   "dateNote": "2027 date projected from the annual pattern (third Saturday of August: 2024 was 17 Aug, 2025 16 Aug). Official site was unreachable at research time.",
@@ -9420,7 +9862,7 @@
   "planBy": "2027-08-07",
   "addedOn": "2026-11-04",
   "startTime": null,
-  "unreachableOn": "2026-11-25"
+  "unreachableOn": "2026-12-02"
  },
  {
   "venue": "Koelnmesse",
@@ -9972,7 +10414,7 @@
   "planBy": "2027-08-20",
   "addedOn": "2026-11-04",
   "startTime": null,
-  "verifiedOn": "2026-11-18"
+  "verifiedOn": "2026-12-02"
  },
  {
   "id": "warsteiner-montgolfiade-2027",
@@ -10238,7 +10680,7 @@
   "planBy": "2027-08-21",
   "addedOn": "2026-11-04",
   "startTime": null,
-  "verifiedOn": "2026-11-18"
+  "verifiedOn": "2026-12-02"
  },
  {
   "id": "corso-zundert-2027",
@@ -10288,7 +10730,7 @@
   "planBy": "2027-08-06",
   "addedOn": "2026-11-04",
   "startTime": null,
-  "verifiedOn": "2026-11-11"
+  "verifiedOn": "2026-12-02"
  },
  {
   "times": "Evening shows 20:00; weekend matinees 14:00 (2026 pattern)",
@@ -10334,7 +10776,7 @@
   "planBy": "2027-08-19",
   "addedOn": "2026-11-04",
   "startTime": null,
-  "verifiedOn": "2026-11-11"
+  "verifiedOn": "2026-12-02"
  },
  {
   "days": [
@@ -10349,7 +10791,7 @@
    "2027-09-20"
   ],
   "venue": "Brühlwiesen / Wurstmarktplatz",
-  "dateNote": "2027 dates projected from the fixed pattern (opens on the Friday before the second Sunday of September, two long weekends: 2024 ran 6-10 and 13-16 Sept, 2025 12-16 and 19-22 Sept, 2026 11-15 and 18-21 Sept). Official site was unreachable at research time; confirm on duerkheimer-wurstmarkt.de.",
+  "dateNote": "Dates confirmed on 2 Dec (Bad Dürkheim city page: Wurstmarkt 2027 on 10 to 14 and 17 to 20 September 2027).",
   "onSale": null,
   "sellOutRisk": "low",
   "ticketUrl": null,
@@ -10373,9 +10815,9 @@
    "anne",
    "nick"
   ],
-  "confidence": "projected",
-  "source": "https://www.duerkheimer-wurstmarkt.de/",
-  "status": "tbd",
+  "confidence": "confirmed",
+  "source": "https://www.bad-duerkheim.de/kultur-tourismus/veranstaltungen-feste/duerkheimer-wurstmarkt/",
+  "status": "announced",
   "highlights": "The world's largest wine festival: wine stands and huge wine halls on the Brühlwiesen next to the giant Dürkheimer Fass, a full fairground and fireworks.",
   "tip": "Stay overnight or appoint a driver; book accommodation months ahead and come on the second weekend for the closing fireworks.",
   "tags": [
@@ -10392,7 +10834,9 @@
   "planBy": "2027-08-27",
   "addedOn": "2026-11-04",
   "startTime": null,
-  "verifiedOn": "2026-11-11"
+  "verifiedOn": "2026-12-02",
+  "prevStatus": "tbd",
+  "changedOn": "2026-12-02"
  },
  {
   "id": "puetzchens-markt-bonn-2027",
@@ -10481,10 +10925,10 @@
   "planBy": "2027-08-21",
   "addedOn": "2026-11-04",
   "startTime": null,
-  "verifiedOn": "2026-11-18"
+  "verifiedOn": "2026-12-02"
  },
  {
-  "dateNote": "2027 dates projected from the fixed pattern (second weekend of September; 2026 was 12-13 September). Theme not yet announced.",
+  "dateNote": "Dates confirmed on 2 Dec (openmonumentendag.nl: VriendenLoterij Open Monumentendag on 11 and 12 September 2027).",
   "onSale": null,
   "sellOutRisk": "low",
   "ticketUrl": null,
@@ -10507,9 +10951,9 @@
    "family",
    "nick"
   ],
-  "confidence": "projected",
+  "confidence": "confirmed",
   "source": "https://www.openmonumentendag.nl/",
-  "status": "tbd",
+  "status": "announced",
   "highlights": "Thousands of monuments across the Netherlands open their doors free of charge for one weekend, including private houses, churches and industrial heritage normally closed to the public.",
   "tip": "Check the Maastricht and Heerlen programmes the week before and pick the monuments that are only open this weekend.",
   "tags": [
@@ -10524,7 +10968,9 @@
   "addedOn": "2026-11-04",
   "cityNote": "Nationwide; Maastricht and Heerlen locally",
   "startTime": null,
-  "verifiedOn": "2026-11-18"
+  "verifiedOn": "2026-12-02",
+  "prevStatus": "tbd",
+  "changedOn": "2026-12-02"
  },
  {
   "id": "rhein-in-flammen-oberwesel-2027",
@@ -10710,7 +11156,7 @@
   "addedOn": "2026-11-04",
   "cityNote": "Oosterbeek / Arnhem",
   "startTime": null,
-  "verifiedOn": "2026-11-18"
+  "verifiedOn": "2026-12-02"
  },
  {
   "times": "Evening (2026: 20:30-22:00)",
@@ -10756,7 +11202,7 @@
   "planBy": "2027-09-03",
   "addedOn": "2026-11-04",
   "startTime": null,
-  "verifiedOn": "2026-11-18"
+  "verifiedOn": "2026-12-02"
  },
  {
   "id": "fetes-de-wallonie-namur-2027",
@@ -10809,7 +11255,7 @@
   "planBy": "2027-09-03",
   "addedOn": "2026-11-04",
   "startTime": null,
-  "verifiedOn": "2026-11-18"
+  "verifiedOn": "2026-12-02"
  },
  {
   "id": "musica-sacra-maastricht-2027",
@@ -10852,7 +11298,7 @@
   "planBy": "2027-09-03",
   "addedOn": "2026-11-04",
   "startTime": null,
-  "verifiedOn": "2026-11-18"
+  "verifiedOn": "2026-12-02"
  },
  {
   "times": "Grounds roughly 09:00-16:00; main commemoration late morning (2026: 11:30-12:30)",
@@ -11033,7 +11479,7 @@
   "planBy": "2027-09-05",
   "addedOn": "2026-11-04",
   "startTime": "10:00",
-  "verifiedOn": "2026-11-18"
+  "verifiedOn": "2026-12-02"
  },
  {
   "times": "Daytime ceremony at the Waalcrossing monument; Sunset March at sunset on De Oversteek bridge",
@@ -11076,7 +11522,7 @@
   "planBy": "2027-09-06",
   "addedOn": "2026-11-04",
   "startTime": null,
-  "verifiedOn": "2026-11-25"
+  "verifiedOn": "2026-12-02"
  },
  {
   "times": "Royal procession around 13:00, balcony scene around 14:00",
@@ -11121,7 +11567,7 @@
   "planBy": "2027-09-07",
   "addedOn": "2026-11-04",
   "startTime": null,
-  "verifiedOn": "2026-11-18"
+  "verifiedOn": "2026-12-02"
  },
  {
   "id": "spa-six-hours-2027",
@@ -11252,7 +11698,7 @@
   "planBy": "2027-09-17",
   "addedOn": "2026-11-04",
   "startTime": null,
-  "verifiedOn": "2026-11-18"
+  "verifiedOn": "2026-12-02"
  },
  {
   "id": "weekend-van-de-wetenschap-maastricht-2027",
@@ -11300,7 +11746,7 @@
   "addedOn": "2026-11-04",
   "driveMin": 30,
   "planBy": "2027-09-18",
-  "verifiedOn": "2026-11-18"
+  "verifiedOn": "2026-12-02"
  },
  {
   "id": "asml-marathon-eindhoven-2027",
@@ -11574,7 +12020,7 @@
   "driveMin": 165,
   "planBy": "2027-10-08",
   "addedOn": "2026-11-04",
-  "verifiedOn": "2026-11-18"
+  "verifiedOn": "2026-12-02"
  },
  {
   "id": "jan-van-eyck-open-studios-2027",
@@ -11624,7 +12070,7 @@
   "addedOn": "2026-11-04",
   "driveMin": 25,
   "planBy": "2027-10-08",
-  "verifiedOn": "2026-11-18"
+  "verifiedOn": "2026-12-02"
  },
  {
   "id": "kunstsammlung-atelier-fernand-leger-2027",
@@ -11719,7 +12165,7 @@
   "addedOn": "2026-11-04",
   "driveMin": 75,
   "planBy": "2027-10-09",
-  "verifiedOn": "2026-11-11"
+  "verifiedOn": "2026-12-02"
  },
  {
   "train": "Eindhoven Centraal, then shuttle buses",
@@ -11809,7 +12255,7 @@
  },
  {
   "venue": "Flanders Expo",
-  "dateNote": "2027 fall dates projected from the pattern (last weekend of October / first of November; the 2026 edition was 31 October-1 November at Flanders Expo). A spring edition usually also runs in April.",
+  "dateNote": "Dates confirmed on 2 Dec (facts.be ticket page: FACTS at Flanders Expo on 3 and 4 April and 30 and 31 October 2027).",
   "onSale": null,
   "sellOutRisk": "medium",
   "ticketUrl": "https://www.facts.be/en/info/tickets/",
@@ -11832,9 +12278,9 @@
    "alma",
    "family"
   ],
-  "confidence": "projected",
+  "confidence": "confirmed",
   "source": "https://www.facts.be/",
-  "status": "tbd",
+  "status": "announced",
   "highlights": "Belgium's biggest pop-culture convention: film and series actors, cosplay, comics, gaming, K-pop and anime halls at Flanders Expo.",
   "tip": "Buy day tickets online in advance and arrive at opening; Saturday is the big cosplay day.",
   "tags": [
@@ -11849,7 +12295,9 @@
   "planBy": "2027-10-09",
   "addedOn": "2026-11-04",
   "startTime": null,
-  "verifiedOn": "2026-11-18"
+  "verifiedOn": "2026-12-02",
+  "prevStatus": "tbd",
+  "changedOn": "2026-12-02"
  },
  {
   "country": "BE",
@@ -11936,7 +12384,7 @@
   "planBy": "2027-10-16",
   "addedOn": "2026-11-04",
   "startTime": "09:00",
-  "verifiedOn": "2026-11-25",
+  "verifiedOn": "2026-12-02",
   "prevStatus": "tbd",
   "changedOn": "2026-11-18"
  },
@@ -11982,7 +12430,7 @@
   "planBy": "2027-10-07",
   "addedOn": "2026-11-04",
   "startTime": "19:00",
-  "unreachableOn": "2026-11-25"
+  "unreachableOn": "2026-12-02"
  },
  {
   "venue": "Bastogne War Museum and town centre",
@@ -12028,6 +12476,6 @@
   "planBy": "2027-11-26",
   "addedOn": "2026-11-04",
   "startTime": null,
-  "verifiedOn": "2026-11-11"
+  "verifiedOn": "2026-12-02"
  }
 ]

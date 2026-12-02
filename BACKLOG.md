@@ -82,6 +82,16 @@ Bugs, shortcuts and unverified items. Fixed in one batch when Nick says "execute
 - Not found yet: Luchtmachtdagen 2027 (Eindhoven runway closed February to July 2027), GLOW 2027 dates, Cultuurmarkt 2027 (site down), Fire Is Gold 2027 (domain now a parking page).
 - Watch scan failures: TWICE tour page (navigation during read), Nemo (403), Eurovision in Concert (503).
 
+## From the 2 Dec 2026 refresh
+- Royal Greenhouses of Laeken 16 Apr to 9 May 2027 is projected from the 2026 dates; the official site publishes 2027 dates early in 2027.
+- Art Brussels 15 to 18 Apr 2027: dates from the Brussels Expo agenda; the fair's own 2027 page is not online.
+- Beatrice Rana with the Antwerp Symphony Orchestra 10 Mar 2027: start time and price not read (orchestra site behind a queue page).
+- Leads not added: Ig Nobel ceremony at Koningin Elisabethzaal 5 Sep 2027 (VRT report only), ITABE FEST Molenbeek 13 to 14 Mar 2027 (Facebook only), Beaufort Triennial 2027 (press summary only), Sarah Engels at Die Kantine 4 Apr 2027 (Eventim 502), The Kolors at den Atelier 10 Oct 2027 (Shotgun only), Catch The Young (still NL KPOP TOURS only).
+- Skipped by choice: Powerwolf at Rockhal 27 Oct 2027 and The World of Hans Zimmer at Rockhal 15 and 16 Apr 2028 (acts already listed nearer); Paris dates for MIKA, Chase Atlantic and Airbourne.
+- Belgian Air Force Days look biennial (last 27 to 28 Jun 2026); confirm that no 2027 edition is planned.
+- Blocked or failing: Ahoy (403 again), hollandfestival.nl and atelier.lu (Cloudflare 403), museumnacht.amsterdam (429), mosseldagyerseke.nl (502), Ticketmaster and Eventim (403 or 502). Accor Arena agenda URL for Italia 2027 returns 404. Deutsche Bank Park agenda shows December 2026 only. ING Arena show pages hit a bot check after a few reads; its WordPress API (/wp-json/wp/v2/show) lists all shows. MECC agenda reads through /wp-json/wp/v2/ajde_events.
+- Watch scan failures: la-madeleine (navigation during read), Nemo (403), Eurovision in Concert (503). Clara Ysé at AB matched the act Clara; exclusion added.
+
 ## Code
 - Plan conflicts consider only entries spanning 3 days or fewer; long-running exhibitions never clash.
 - Deep links to the Browse filters (kind, country, month) are not in the hash; only tabs and entries are.

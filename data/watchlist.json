@@ -1210,7 +1210,7 @@
     "Clara Soccini"
    ],
    "caseSensitive": true,
-   "exclude": "santa clara"
+   "exclude": "santa clara|clara ys"
   },
   {
    "name": "Francesca Michielin",

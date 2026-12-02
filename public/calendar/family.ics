@@ -26,9 +26,9 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:rondom-gasometer-mythos-wald-2026@rondom
-DTSTAMP:20261125T015950Z
-DTSTART;VALUE=DATE:20261128
-DTEND;VALUE=DATE:20261129
+DTSTAMP:20261202T015437Z
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20261206
 SUMMARY:Ongoing: Mythos Wald / Forest Worlds (Gasometer Oberhausen) (unti
  l Sun 28 Nov)
 LOCATION:Gasometer Oberhausen\, Oberhausen\, DE
@@ -41,10 +41,25 @@ DESCRIPTION:The Gasometer's shows are the biggest walk-in spectacle in NR
 GEO:51.4893;6.862
 END:VEVENT
 BEGIN:VEVENT
+UID:rondom-harry-potter-exhibition-brussels-2026@rondom
+DTSTAMP:20261202T015437Z
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20261206
+SUMMARY:Ongoing: Harry Potter: The Exhibition (Brussels) (until Sun 3 Jan
+ )
+LOCATION:Brussels Expo (Heysel)\, Brussels\, BE
+DESCRIPTION:A last chance over the Christmas break to walk through the Wi
+ zarding World sets as a family.\nDrive about 90 min from Hoensbroek.\nme
+ dium sell-out risk.\nTickets: https://www.harrypotterexhibition.com/\nSo
+ urce: https://www.brussels-expo.com/en/agenda\nOpen in Rondom: https://t
+ odonl.vercel.app/#e-harry-potter-exhibition-brussels-2026
+GEO:50.899;4.338
+END:VEVENT
+BEGIN:VEVENT
 UID:rondom-kunstpalast-niki-de-saint-phalle-2026@rondom
-DTSTAMP:20261125T015950Z
-DTSTART;VALUE=DATE:20261128
-DTEND;VALUE=DATE:20261129
+DTSTAMP:20261202T015437Z
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20261206
 SUMMARY:Ongoing: Niki de Saint Phalle: Dream Machine (Kunstpalast) (until
   Sun 7 Feb)
 LOCATION:Kunstpalast\, Düsseldorf\, DE
@@ -57,9 +72,9 @@ GEO:51.233;6.7728
 END:VEVENT
 BEGIN:VEVENT
 UID:rondom-stedelijk-yayoi-kusama-2026@rondom
-DTSTAMP:20261125T015950Z
-DTSTART;VALUE=DATE:20261128
-DTEND;VALUE=DATE:20261129
+DTSTAMP:20261202T015437Z
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20261206
 SUMMARY:Ongoing: Yayoi Kusama retrospective (Stedelijk) (until Sun 31 Jan
  )
 LOCATION:Stedelijk Museum\, Amsterdam\, NL
@@ -73,9 +88,9 @@ GEO:52.358;4.8797
 END:VEVENT
 BEGIN:VEVENT
 UID:rondom-k20-franz-marc-2026@rondom
-DTSTAMP:20261125T015950Z
-DTSTART;VALUE=DATE:20261128
-DTEND;VALUE=DATE:20261129
+DTSTAMP:20261202T015437Z
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20261206
 SUMMARY:Ongoing: Franz Marc (K20 Düsseldorf) (until Sun 24 Jan)
 LOCATION:K20 Kunstsammlung NRW\, Düsseldorf\, DE
 DESCRIPTION:Blue horses and yellow cows that children recognise\, in one 
@@ -87,9 +102,9 @@ GEO:51.227;6.7733
 END:VEVENT
 BEGIN:VEVENT
 UID:rondom-nrw-forum-asia-pop-2026@rondom
-DTSTAMP:20261125T015950Z
-DTSTART;VALUE=DATE:20261128
-DTEND;VALUE=DATE:20261129
+DTSTAMP:20261202T015437Z
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20261206
 SUMMARY:Ongoing: ASIA POP (NRW-Forum Düsseldorf) (until Sun 23 May)
 LOCATION:NRW-Forum\, Düsseldorf\, DE
 DESCRIPTION:A whole exhibition on fandom and K-pop with a karaoke room\, 
@@ -101,9 +116,9 @@ GEO:51.2345;6.7747
 END:VEVENT
 BEGIN:VEVENT
 UID:rondom-bozar-william-kentridge-2026@rondom
-DTSTAMP:20261125T015950Z
-DTSTART;VALUE=DATE:20261128
-DTEND;VALUE=DATE:20261129
+DTSTAMP:20261202T015437Z
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20261206
 SUMMARY:Ongoing: William Kentridge: I am not me\, the horse is not mine (
  Bozar) (until Sun 7 Mar)
 LOCATION:Bozar\, Centre for Fine Arts\, Brussels\, BE
@@ -117,9 +132,9 @@ GEO:50.845;4.3597
 END:VEVENT
 BEGIN:VEVENT
 UID:rondom-designmuseum-cosplay-2026@rondom
-DTSTAMP:20261125T015950Z
-DTSTART;VALUE=DATE:20261128
-DTEND;VALUE=DATE:20261129
+DTSTAMP:20261202T015437Z
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20261206
 SUMMARY:Ongoing: Cosplay: the exhibition (Design Museum Den Bosch) (until
   Sun 21 Mar)
 LOCATION:Design Museum Den Bosch\, 's-Hertogenbosch\, NL
@@ -132,9 +147,9 @@ GEO:51.6885;5.3045
 END:VEVENT
 BEGIN:VEVENT
 UID:rondom-hart-chez-matisse-2026@rondom
-DTSTAMP:20261125T015950Z
-DTSTART;VALUE=DATE:20261128
-DTEND;VALUE=DATE:20261129
+DTSTAMP:20261202T015437Z
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20261206
 SUMMARY:Ongoing: Chez Matisse: Masterpieces from Centre Pompidou (H'ART) 
  (until Sun 14 Feb)
 LOCATION:H'ART Museum\, Amsterdam\, NL
@@ -148,9 +163,9 @@ GEO:52.3672;4.9024
 END:VEVENT
 BEGIN:VEVENT
 UID:rondom-museum-ludwig-along-the-color-line-2026@rondom
-DTSTAMP:20261125T015950Z
-DTSTART;VALUE=DATE:20261128
-DTEND;VALUE=DATE:20261129
+DTSTAMP:20261202T015437Z
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20261206
 SUMMARY:Ongoing: Along the Color Line: 50 years Museum Ludwig (until Sun 
  7 Mar)
 LOCATION:Museum Ludwig\, Köln\, DE
@@ -164,9 +179,9 @@ GEO:50.9393;6.9603
 END:VEVENT
 BEGIN:VEVENT
 UID:rondom-laboverie-impressionnisme-belge-2026@rondom
-DTSTAMP:20261125T015950Z
-DTSTART;VALUE=DATE:20261128
-DTEND;VALUE=DATE:20261129
+DTSTAMP:20261202T015437Z
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20261206
 SUMMARY:Ongoing: L'Impressionnisme\, une histoire belge (La Boverie Liège
  ) (until Mon 29 Mar)
 LOCATION:La Boverie\, Liège\, BE
@@ -180,9 +195,9 @@ GEO:50.632;5.5775
 END:VEVENT
 BEGIN:VEVENT
 UID:rondom-rijksmuseum-de-kooning-2026@rondom
-DTSTAMP:20261125T015950Z
-DTSTART;VALUE=DATE:20261128
-DTEND;VALUE=DATE:20261129
+DTSTAMP:20261202T015437Z
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20261206
 SUMMARY:Ongoing: Willem de Kooning at work (Rijksmuseum) (until Sun 17 Ja
  n)
 LOCATION:Rijksmuseum\, Amsterdam\, NL
@@ -196,9 +211,9 @@ GEO:52.36;4.8852
 END:VEVENT
 BEGIN:VEVENT
 UID:rondom-mauritshuis-thyssen-bornemisza-2026@rondom
-DTSTAMP:20261125T015950Z
-DTSTART;VALUE=DATE:20261128
-DTEND;VALUE=DATE:20261129
+DTSTAMP:20261202T015437Z
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20261206
 SUMMARY:Ongoing: Thyssen-Bornemisza x Mauritshuis: Masterpieces from Madr
  id (until Sun 17 Jan)
 LOCATION:Mauritshuis\, The Hague\, NL
@@ -212,9 +227,9 @@ GEO:52.0805;4.3144
 END:VEVENT
 BEGIN:VEVENT
 UID:rondom-vgm-whistler-2026@rondom
-DTSTAMP:20261125T015950Z
-DTSTART;VALUE=DATE:20261128
-DTEND;VALUE=DATE:20261129
+DTSTAMP:20261202T015437Z
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20261206
 SUMMARY:Ongoing: Whistler. Dandy and Disruptor (Van Gogh Museum) (until S
  un 10 Jan)
 LOCATION:Van Gogh Museum\, Amsterdam\, NL
@@ -228,9 +243,9 @@ GEO:52.3584;4.8811
 END:VEVENT
 BEGIN:VEVENT
 UID:rondom-kunsthal-signac-2026@rondom
-DTSTAMP:20261125T015950Z
-DTSTART;VALUE=DATE:20261128
-DTEND;VALUE=DATE:20261129
+DTSTAMP:20261202T015437Z
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20261206
 SUMMARY:Ongoing: Signac: Symphony of Colours (Kunsthal Rotterdam) (until 
  Sun 28 Feb)
 LOCATION:Kunsthal Rotterdam\, Rotterdam\, NL
@@ -244,9 +259,9 @@ GEO:51.912;4.4722
 END:VEVENT
 BEGIN:VEVENT
 UID:rondom-dino-nights-planckendael-2026@rondom
-DTSTAMP:20261125T015950Z
-DTSTART;VALUE=DATE:20261128
-DTEND;VALUE=DATE:20261129
+DTSTAMP:20261202T015437Z
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20261206
 SUMMARY:Ongoing: Dino Nights light festival (ZOO Planckendael) (until Sun
   3 Jan)
 LOCATION:ZOO Planckendael\, Mechelen\, BE
@@ -259,9 +274,9 @@ GEO:51.0003;4.5175
 END:VEVENT
 BEGIN:VEVENT
 UID:rondom-kmska-ossip-zadkine-2026@rondom
-DTSTAMP:20261125T015950Z
-DTSTART;VALUE=DATE:20261128
-DTEND;VALUE=DATE:20261129
+DTSTAMP:20261202T015437Z
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20261206
 SUMMARY:Ongoing: Ossip Zadkine and Belgium (KMSKA Antwerp) (until Sun 18 
  Apr)
 LOCATION:KMSKA\, Antwerp\, BE
@@ -274,9 +289,9 @@ GEO:51.2093;4.394
 END:VEVENT
 BEGIN:VEVENT
 UID:rondom-phantasialand-wintertraum-2026@rondom
-DTSTAMP:20261125T015950Z
-DTSTART;VALUE=DATE:20261128
-DTEND;VALUE=DATE:20261129
+DTSTAMP:20261202T015437Z
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20261206
 SUMMARY:Ongoing: Phantasialand Wintertraum (until Sun 24 Jan)
 LOCATION:Brühl\, DE
 DESCRIPTION:A theme park in full winter lights with a nightly light-and-m
@@ -289,9 +304,9 @@ GEO:50.7983;6.8797
 END:VEVENT
 BEGIN:VEVENT
 UID:rondom-winter-efteling-2026@rondom
-DTSTAMP:20261125T015950Z
-DTSTART;VALUE=DATE:20261128
-DTEND;VALUE=DATE:20261129
+DTSTAMP:20261202T015437Z
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20261206
 SUMMARY:Ongoing: Winter Efteling (until Sun 31 Jan)
 LOCATION:Kaatsheuvel\, NL
 DESCRIPTION:The Efteling in winter lights is a classic family day ninety 
@@ -303,9 +318,9 @@ GEO:51.65;5.0489
 END:VEVENT
 BEGIN:VEVENT
 UID:rondom-pba-lille-turner-2026@rondom
-DTSTAMP:20261125T015950Z
-DTSTART;VALUE=DATE:20261128
-DTEND;VALUE=DATE:20261129
+DTSTAMP:20261202T015437Z
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20261206
 SUMMARY:Ongoing: Voyage à l'anglaise: William Turner and the Grand Tour (
  Lille) (until Mon 22 Mar)
 LOCATION:Palais des Beaux-Arts de Lille\, Lille\, FR
@@ -317,9 +332,9 @@ GEO:50.631;3.0627
 END:VEVENT
 BEGIN:VEVENT
 UID:rondom-winterlights-luxembourg-2026@rondom
-DTSTAMP:20261125T015950Z
-DTSTART;VALUE=DATE:20261128
-DTEND;VALUE=DATE:20261129
+DTSTAMP:20261202T015437Z
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20261206
 SUMMARY:Ongoing: Winterlights Luxembourg City (Christmas market) (until S
  un 3 Jan)
 LOCATION:Place d'Armes and city centre\, Luxembourg City\, LU
@@ -332,9 +347,9 @@ GEO:49.6112;6.1306
 END:VEVENT
 BEGIN:VEVENT
 UID:rondom-amsterdam-light-festival-2026@rondom
-DTSTAMP:20261125T015950Z
-DTSTART;VALUE=DATE:20261128
-DTEND;VALUE=DATE:20261129
+DTSTAMP:20261202T015437Z
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20261206
 SUMMARY:Ongoing: Amsterdam Light Festival 2026-27 (Edition 15) (until Sun
   17 Jan)
 LOCATION:Canals of the city centre\, 4.5 km walking route\, Amsterdam\, N
@@ -348,28 +363,8 @@ DESCRIPTION:A world-class light festival that works as a winter weekend t
 GEO:52.3676;4.9041
 END:VEVENT
 BEGIN:VEVENT
-UID:rondom-kanal-centre-pompidou-opening-2026@rondom
-DTSTAMP:20261125T015950Z
-DTSTART;VALUE=DATE:20261128
-DTEND;VALUE=DATE:20261130
-SUMMARY:Kanal-Centre Pompidou opening weekend
-LOCATION:Kanal\, Place Sainctelette\, Brussels\, BE
-DESCRIPTION:The opening of Brussels' new Centre Pompidou partner museum\,
-  with ten exhibitions on art and architecture.\nDrive about 90 min from 
- Hoensbroek.\nmedium sell-out risk.\nTickets: https://kanal.brussels/en\n
- Source: https://kanal.brussels/en\nOpen in Rondom: https://todonl.vercel
- .app/#e-kanal-centre-pompidou-opening-2026
-URL:https://kanal.brussels/en
-GEO:50.8584;4.3489
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Tomorrow: Kanal-Centre Pompidou opening weekend
-TRIGGER:-P1D
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:rondom-kunstmuseum-bonn-jacques-tilly-2026@rondom
-DTSTAMP:20261125T015950Z
+DTSTAMP:20261202T015437Z
 DTSTART;VALUE=DATE:20261205
 DTEND;VALUE=DATE:20261206
 SUMMARY:Ongoing: Jacques Tilly: Resistance on Parade (Kunstmuseum Bonn) (
@@ -385,7 +380,7 @@ GEO:50.7165;7.118
 END:VEVENT
 BEGIN:VEVENT
 UID:rondom-bundeskunsthalle-vanguardistas-2026@rondom
-DTSTAMP:20261125T015950Z
+DTSTAMP:20261202T015437Z
 DTSTART;VALUE=DATE:20261205
 DTEND;VALUE=DATE:20261206
 SUMMARY:Ongoing: Vanguardistas: 100 Years of Latin American Women Artists
@@ -401,7 +396,7 @@ GEO:50.7158;7.1197
 END:VEVENT
 BEGIN:VEVENT
 UID:rondom-german-film-comic-con-dortmund-2026@rondom
-DTSTAMP:20261125T015950Z
+DTSTAMP:20261202T015437Z
 DTSTART;VALUE=DATE:20261205
 DTEND;VALUE=DATE:20261207
 SUMMARY:German Film & Comic Con Dortmund\, Winter Edition 2026
@@ -424,7 +419,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rondom-nuts-weekend-bastogne-2026@rondom
-DTSTAMP:20261125T015950Z
+DTSTAMP:20261202T015437Z
 DTSTART;VALUE=DATE:20261211
 DTEND;VALUE=DATE:20261214
 SUMMARY:Nuts Weekend Bastogne 2026 (Battle of the Bulge commemoration)
@@ -446,25 +441,8 @@ TRIGGER:-P1D
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:rondom-nuts-weekend-bastogne-2026-planby@rondom
-DTSTAMP:20261125T015950Z
-DTSTART;TZID=Europe/Amsterdam:20261127T090000
-DTEND;TZID=Europe/Amsterdam:20261127T093000
-SUMMARY:Book by today: Nuts Weekend Bastogne 2026 (Battle of the Bulge co
- mmemoration)
-DESCRIPTION:low sell-out risk. https://www.bastognewarmuseum.be/en/events
- /nuts-week-end-2026-en/
-URL:https://www.bastognewarmuseum.be/en/events/nuts-week-end-2026-en/
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Book today: Nuts Weekend Bastogne 2026 (Battle of the Bulge c
- ommemoration)
-TRIGGER:PT0M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:rondom-jumping-mechelen-2026@rondom
-DTSTAMP:20261125T015950Z
+DTSTAMP:20261202T015437Z
 DTSTART;VALUE=DATE:20261226
 DTEND;VALUE=DATE:20261231
 SUMMARY:Jumping Mechelen 2026 (Vlaanderens Kerstjumping)
@@ -485,7 +463,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rondom-jumping-mechelen-2026-planby@rondom
-DTSTAMP:20261125T015950Z
+DTSTAMP:20261202T015437Z
 DTSTART;TZID=Europe/Amsterdam:20261205T090000
 DTEND;TZID=Europe/Amsterdam:20261205T093000
 SUMMARY:Book by today: Jumping Mechelen 2026 (Vlaanderens Kerstjumping)
@@ -500,7 +478,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rondom-cyclocross-world-cup-namur-2026@rondom
-DTSTAMP:20261125T015950Z
+DTSTAMP:20261202T015437Z
 DTSTART;VALUE=DATE:20261227
 DTEND;VALUE=DATE:20261228
 SUMMARY:UCI Cyclo-cross World Cup Namur 2026
@@ -521,7 +499,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rondom-cyclocross-world-cup-namur-2026-planby@rondom
-DTSTAMP:20261125T015950Z
+DTSTAMP:20261202T015437Z
 DTSTART;TZID=Europe/Amsterdam:20261213T090000
 DTEND;TZID=Europe/Amsterdam:20261213T093000
 SUMMARY:Book by today: UCI Cyclo-cross World Cup Namur 2026
@@ -536,7 +514,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rondom-superprestige-diegem-2026@rondom
-DTSTAMP:20261125T015950Z
+DTSTAMP:20261202T015437Z
 DTSTART;VALUE=DATE:20261230
 DTEND;VALUE=DATE:20261231
 SUMMARY:Superprestige Diegem 2026
@@ -557,7 +535,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rondom-superprestige-diegem-2026-planby@rondom
-DTSTAMP:20261125T015950Z
+DTSTAMP:20261202T015437Z
 DTSTART;TZID=Europe/Amsterdam:20261216T090000
 DTEND;TZID=Europe/Amsterdam:20261216T093000
 SUMMARY:Book by today: Superprestige Diegem 2026
@@ -571,7 +549,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rondom-antwerp-new-year-fireworks-2026@rondom
-DTSTAMP:20261125T015950Z
+DTSTAMP:20261202T015437Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
 SUMMARY:Antwerp New Year's Eve fireworks over the Scheldt
@@ -594,7 +572,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rondom-antwerp-new-year-fireworks-2026-planby@rondom
-DTSTAMP:20261125T015950Z
+DTSTAMP:20261202T015437Z
 DTSTART;TZID=Europe/Amsterdam:20261217T090000
 DTEND;TZID=Europe/Amsterdam:20261217T093000
 SUMMARY:Book by today: Antwerp New Year's Eve fireworks over the Scheldt
@@ -608,7 +586,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rondom-nationale-vuurwerk-rotterdam-2026@rondom
-DTSTAMP:20261125T015950Z
+DTSTAMP:20261202T015437Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
 SUMMARY:Het Nationale Vuurwerk Rotterdam 2026 (New Year's Eve)
@@ -631,7 +609,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rondom-nationale-vuurwerk-rotterdam-2026-planby@rondom
-DTSTAMP:20261125T015950Z
+DTSTAMP:20261202T015437Z
 DTSTART;TZID=Europe/Amsterdam:20261217T090000
 DTEND;TZID=Europe/Amsterdam:20261217T093000
 SUMMARY:Book by today: Het Nationale Vuurwerk Rotterdam 2026 (New Year's 
@@ -647,7 +625,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rondom-cyclocross-world-cup-zonhoven-2027@rondom
-DTSTAMP:20261125T015950Z
+DTSTAMP:20261202T015437Z
 DTSTART;VALUE=DATE:20270103
 DTEND;VALUE=DATE:20270104
 SUMMARY:UCI Cyclo-cross World Cup Zonhoven 2027
@@ -668,7 +646,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rondom-cyclocross-world-cup-zonhoven-2027-planby@rondom
-DTSTAMP:20261125T015950Z
+DTSTAMP:20261202T015437Z
 DTSTART;TZID=Europe/Amsterdam:20261220T090000
 DTEND;TZID=Europe/Amsterdam:20261220T093000
 SUMMARY:Book by today: UCI Cyclo-cross World Cup Zonhoven 2027
@@ -683,7 +661,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rondom-bommelsfeesten-ronse-2027@rondom
-DTSTAMP:20261125T015950Z
+DTSTAMP:20261202T015437Z
 DTSTART;VALUE=DATE:20270109
 DTEND;VALUE=DATE:20270112
 SUMMARY:Bommelsfeesten Ronse 2027
@@ -703,7 +681,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rondom-bommelsfeesten-ronse-2027-planby@rondom
-DTSTAMP:20261125T015950Z
+DTSTAMP:20261202T015437Z
 DTSTART;TZID=Europe/Amsterdam:20261226T090000
 DTEND;TZID=Europe/Amsterdam:20261226T093000
 SUMMARY:Book by today: Bommelsfeesten Ronse 2027
@@ -716,8 +694,42 @@ TRIGGER:PT0M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:rondom-brussels-motor-show-2027@rondom
+DTSTAMP:20261202T015437Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270118
+SUMMARY:Brussels Motor Show 2027 (103rd edition)
+LOCATION:Brussels Expo (Heysel)\, Brussels\, BE
+DESCRIPTION:One of Europe's last big national motor shows fills every hal
+ l at Heysel for nine days.\nDrive about 90 min from Hoensbroek.\nlow sel
+ l-out risk.\nTickets: https://www.autosalon.be/en\nSource: https://www.a
+ utosalon.be/en/useful-info-brussels-motor-show-2027\nOpen in Rondom: htt
+ ps://todonl.vercel.app/#e-brussels-motor-show-2027
+URL:https://www.autosalon.be/en
+GEO:50.899;4.338
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tomorrow: Brussels Motor Show 2027 (103rd edition)
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:rondom-brussels-motor-show-2027-planby@rondom
+DTSTAMP:20261202T015437Z
+DTSTART;TZID=Europe/Amsterdam:20261226T090000
+DTEND;TZID=Europe/Amsterdam:20261226T093000
+SUMMARY:Book by today: Brussels Motor Show 2027 (103rd edition)
+DESCRIPTION:low sell-out risk. https://www.autosalon.be/en
+URL:https://www.autosalon.be/en
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Book today: Brussels Motor Show 2027 (103rd edition)
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:rondom-ihf-handball-world-championship-cologne-2027@rondom
-DTSTAMP:20261125T015950Z
+DTSTAMP:20261202T015437Z
 DTSTART;VALUE=DATE:20270120
 DTEND;VALUE=DATE:20270201
 SUMMARY:IHF Men's Handball World Championship 2027 (Cologne)
@@ -739,7 +751,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rondom-ihf-handball-world-championship-cologne-2027-planby@rondom
-DTSTAMP:20261125T015950Z
+DTSTAMP:20261202T015437Z
 DTSTART;TZID=Europe/Amsterdam:20261221T090000
 DTEND;TZID=Europe/Amsterdam:20261221T093000
 SUMMARY:Book by today: IHF Men's Handball World Championship 2027 (Cologn
@@ -755,7 +767,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rondom-boot-duesseldorf-2027@rondom
-DTSTAMP:20261125T015950Z
+DTSTAMP:20261202T015437Z
 DTSTART;VALUE=DATE:20270123
 DTEND;VALUE=DATE:20270201
 SUMMARY:boot Düsseldorf 2027
@@ -776,7 +788,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rondom-boot-duesseldorf-2027-planby@rondom
-DTSTAMP:20261125T015950Z
+DTSTAMP:20261202T015437Z
 DTSTART;TZID=Europe/Amsterdam:20270109T090000
 DTEND;TZID=Europe/Amsterdam:20270109T093000
 SUMMARY:Book by today: boot Düsseldorf 2027
@@ -790,7 +802,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rondom-kunstakademie-duesseldorf-rundgang-2027@rondom
-DTSTAMP:20261125T015950Z
+DTSTAMP:20261202T015437Z
 DTSTART;VALUE=DATE:20270127
 DTEND;VALUE=DATE:20270201
 SUMMARY:Kunstakademie Düsseldorf Winterrundgang 2027
@@ -812,7 +824,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rondom-kunstakademie-duesseldorf-rundgang-2027-planby@rondom
-DTSTAMP:20261125T015950Z
+DTSTAMP:20261202T015437Z
 DTSTART;TZID=Europe/Amsterdam:20270113T090000
 DTEND;TZID=Europe/Amsterdam:20270113T093000
 SUMMARY:Book by today: Kunstakademie Düsseldorf Winterrundgang 2027
@@ -826,7 +838,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rondom-uci-cyclocross-world-championships-ostend-2027@rondom
-DTSTAMP:20261125T015950Z
+DTSTAMP:20261202T015437Z
 DTSTART;VALUE=DATE:20270129
 DTEND;VALUE=DATE:20270201
 SUMMARY:UCI Cyclo-cross World Championships 2027 Ostend
@@ -848,7 +860,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rondom-uci-cyclocross-world-championships-ostend-2027-planby@rondom
-DTSTAMP:20261125T015950Z
+DTSTAMP:20261202T015437Z
 DTSTART;TZID=Europe/Amsterdam:20270108T090000
 DTEND;TZID=Europe/Amsterdam:20270108T093000
 SUMMARY:Book by today: UCI Cyclo-cross World Championships 2027 Ostend
@@ -863,7 +875,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rondom-luxembourg-song-contest-2027@rondom
-DTSTAMP:20261125T015950Z
+DTSTAMP:20261202T015437Z
 DTSTART;VALUE=DATE:20270130
 DTEND;VALUE=DATE:20270131
 SUMMARY:Luxembourg Song Contest 2027
@@ -883,7 +895,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rondom-luxembourg-song-contest-2027-planby@rondom
-DTSTAMP:20261125T015950Z
+DTSTAMP:20261202T015437Z
 DTSTART;TZID=Europe/Amsterdam:20261231T090000
 DTEND;TZID=Europe/Amsterdam:20261231T093000
 SUMMARY:Book by today: Luxembourg Song Contest 2027
@@ -897,7 +909,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rondom-koelner-karneval-2027@rondom
-DTSTAMP:20261125T015950Z
+DTSTAMP:20261202T015437Z
 DTSTART;VALUE=DATE:20270204
 DTEND;VALUE=DATE:20270210
 SUMMARY:Kölner Karneval 2027: Weiberfastnacht to Rosenmontagszug
@@ -918,7 +930,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rondom-koelner-karneval-2027-planby@rondom
-DTSTAMP:20261125T015950Z
+DTSTAMP:20261202T015437Z
 DTSTART;TZID=Europe/Amsterdam:20270121T090000
 DTEND;TZID=Europe/Amsterdam:20270121T093000
 SUMMARY:Book by today: Kölner Karneval 2027: Weiberfastnacht to Rosenmont
@@ -934,7 +946,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rondom-abn-amro-open-rotterdam-2027@rondom
-DTSTAMP:20261125T015950Z
+DTSTAMP:20261202T015437Z
 DTSTART;VALUE=DATE:20270206
 DTEND;VALUE=DATE:20270215
 SUMMARY:ABN AMRO Open 2027
@@ -954,7 +966,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rondom-abn-amro-open-rotterdam-2027-planby@rondom
-DTSTAMP:20261125T015950Z
+DTSTAMP:20261202T015437Z
 DTSTART;TZID=Europe/Amsterdam:20270116T090000
 DTEND;TZID=Europe/Amsterdam:20270116T093000
 SUMMARY:Book by today: ABN AMRO Open 2027
@@ -967,8 +979,43 @@ TRIGGER:PT0M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:rondom-cwarme-malmedy-2027@rondom
+DTSTAMP:20261202T015437Z
+DTSTART;VALUE=DATE:20270206
+DTEND;VALUE=DATE:20270210
+SUMMARY:Cwarmê\, Malmedy carnival 2027
+LOCATION:Malmedy town centre\, Malmedy\, BE
+DESCRIPTION:One of Belgium's oldest and most distinctive carnivals is und
+ er an hour away in the Ardennes.\nDrive about 70 min from Hoensbroek.\nS
+ ource: https://www.ostbelgien.eu/en/events/fiche/2027-02-06/walloon-carn
+ ival-cwarme\nOpen in Rondom: https://todonl.vercel.app/#e-cwarme-malmedy
+ -2027
+URL:https://www.ostbelgien.eu/en/events/fiche/2027-02-06/walloon-carnival
+ -cwarme
+GEO:50.4266;6.0277
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tomorrow: Cwarmê\, Malmedy carnival 2027
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:rondom-cwarme-malmedy-2027-planby@rondom
+DTSTAMP:20261202T015437Z
+DTSTART;TZID=Europe/Amsterdam:20270123T090000
+DTEND;TZID=Europe/Amsterdam:20270123T093000
+SUMMARY:Book by today: Cwarmê\, Malmedy carnival 2027
+DESCRIPTION:https://www.ostbelgien.eu/en/events/fiche/2027-02-06/walloon-
+ carnival-cwarme
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Book today: Cwarmê\, Malmedy carnival 2027
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:rondom-aalst-carnaval-2027@rondom
-DTSTAMP:20261125T015950Z
+DTSTAMP:20261202T015437Z
 DTSTART;VALUE=DATE:20270207
 DTEND;VALUE=DATE:20270210
 SUMMARY:Aalst Carnaval 2027
@@ -988,7 +1035,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rondom-aalst-carnaval-2027-planby@rondom
-DTSTAMP:20261125T015950Z
+DTSTAMP:20261202T015437Z
 DTSTART;TZID=Europe/Amsterdam:20270124T090000
 DTEND;TZID=Europe/Amsterdam:20270124T093000
 SUMMARY:Book by today: Aalst Carnaval 2027
@@ -1002,7 +1049,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rondom-carnaval-de-binche-2027@rondom
-DTSTAMP:20261125T015950Z
+DTSTAMP:20261202T015437Z
 DTSTART;VALUE=DATE:20270207
 DTEND;VALUE=DATE:20270210
 SUMMARY:Carnaval de Binche 2027
@@ -1022,7 +1069,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rondom-carnaval-de-binche-2027-planby@rondom
-DTSTAMP:20261125T015950Z
+DTSTAMP:20261202T015437Z
 DTSTART;TZID=Europe/Amsterdam:20270124T090000
 DTEND;TZID=Europe/Amsterdam:20270124T093000
 SUMMARY:Book by today: Carnaval de Binche 2027
@@ -1036,7 +1083,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rondom-carnaval-de-dunkerque-2027@rondom
-DTSTAMP:20261125T015950Z
+DTSTAMP:20261202T015437Z
 DTSTART;VALUE=DATE:20270207
 DTEND;VALUE=DATE:20270210
 SUMMARY:Carnaval de Dunkerque 2027: Trois Joyeuses
@@ -1044,10 +1091,12 @@ LOCATION:Streets of Dunkerque\, Citadelle and Rosendaël\; Hôtel de Ville\
  , place Charles Valentin\, Dunkerque\, FR
 DESCRIPTION:France's wildest carnival\, a wall of drums\, fifes and herri
  ngs thrown from the town hall balcony that Anne would love.\nDrive about
-  185 min from Hoensbroek.\nlow sell-out risk.\nSource: https://www.ville
- -dunkerque.fr/\nOpen in Rondom: https://todonl.vercel.app/#e-carnaval-de
- -dunkerque-2027
-URL:https://www.ville-dunkerque.fr/
+  185 min from Hoensbroek.\nlow sell-out risk.\nSource: https://www.dunke
+ rque-tourisme.fr/decouvrir/top-10-des-evenements/le-carnaval-de-dunkerqu
+ e/les-dates-du-carnaval/\nOpen in Rondom: https://todonl.vercel.app/#e-c
+ arnaval-de-dunkerque-2027
+URL:https://www.dunkerque-tourisme.fr/decouvrir/top-10-des-evenements/le-
+ carnaval-de-dunkerque/les-dates-du-carnaval/
 GEO:51.0343;2.3768
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -1057,11 +1106,12 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rondom-carnaval-de-dunkerque-2027-planby@rondom
-DTSTAMP:20261125T015950Z
+DTSTAMP:20261202T015437Z
 DTSTART;TZID=Europe/Amsterdam:20270124T090000
 DTEND;TZID=Europe/Amsterdam:20270124T093000
 SUMMARY:Book by today: Carnaval de Dunkerque 2027: Trois Joyeuses
-DESCRIPTION:low sell-out risk. https://www.ville-dunkerque.fr/
+DESCRIPTION:low sell-out risk. https://www.dunkerque-tourisme.fr/decouvri
+ r/top-10-des-evenements/le-carnaval-de-dunkerque/les-dates-du-carnaval/
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Book today: Carnaval de Dunkerque 2027: Trois Joyeuses
@@ -1070,7 +1120,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rondom-vastelaovend-maastricht-2027@rondom
-DTSTAMP:20261125T015950Z
+DTSTAMP:20261202T015437Z
 DTSTART;VALUE=DATE:20270207
 DTEND;VALUE=DATE:20270210
 SUMMARY:Vastelaovend Maastricht 2027 (Carnival)
@@ -1091,7 +1141,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rondom-vastelaovend-maastricht-2027-planby@rondom
-DTSTAMP:20261125T015950Z
+DTSTAMP:20261202T015437Z
 DTSTART;TZID=Europe/Amsterdam:20270124T090000
 DTEND;TZID=Europe/Amsterdam:20270124T093000
 SUMMARY:Book by today: Vastelaovend Maastricht 2027 (Carnival)
@@ -1105,7 +1155,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rondom-mainzer-rosenmontagszug-2027@rondom
-DTSTAMP:20261125T015950Z
+DTSTAMP:20261202T015437Z
 DTSTART;VALUE=DATE:20270208
 DTEND;VALUE=DATE:20270209
 SUMMARY:Mainzer Rosenmontagszug 2027
@@ -1127,7 +1177,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rondom-mainzer-rosenmontagszug-2027-planby@rondom
-DTSTAMP:20261125T015950Z
+DTSTAMP:20261202T015437Z
 DTSTART;TZID=Europe/Amsterdam:20270125T090000
 DTEND;TZID=Europe/Amsterdam:20270125T093000
 SUMMARY:Book by today: Mainzer Rosenmontagszug 2027
@@ -1141,7 +1191,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rondom-rosenmontagszug-aachen-2027@rondom
-DTSTAMP:20261125T015950Z
+DTSTAMP:20261202T015437Z
 DTSTART;VALUE=DATE:20270208
 DTEND;VALUE=DATE:20270209
 SUMMARY:Rosenmontagszug Aachen 2027
@@ -1161,7 +1211,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rondom-rosenmontagszug-aachen-2027-planby@rondom
-DTSTAMP:20261125T015950Z
+DTSTAMP:20261202T015437Z
 DTSTART;TZID=Europe/Amsterdam:20270125T090000
 DTEND;TZID=Europe/Amsterdam:20270125T093000
 SUMMARY:Book by today: Rosenmontagszug Aachen 2027
@@ -1175,7 +1225,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rondom-rosenmontagszug-duesseldorf-2027@rondom
-DTSTAMP:20261125T015950Z
+DTSTAMP:20261202T015437Z
 DTSTART;VALUE=DATE:20270208
 DTEND;VALUE=DATE:20270209
 SUMMARY:Rosenmontagszug Düsseldorf 2027
@@ -1197,7 +1247,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rondom-rosenmontagszug-duesseldorf-2027-planby@rondom
-DTSTAMP:20261125T015950Z
+DTSTAMP:20261202T015437Z
 DTSTART;TZID=Europe/Amsterdam:20270125T090000
 DTEND;TZID=Europe/Amsterdam:20270125T093000
 SUMMARY:Book by today: Rosenmontagszug Düsseldorf 2027
@@ -1212,7 +1262,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rondom-venlo-groeten-optoch-2027@rondom
-DTSTAMP:20261125T015950Z
+DTSTAMP:20261202T015437Z
 DTSTART;VALUE=DATE:20270208
 DTEND;VALUE=DATE:20270209
 SUMMARY:Groëten Optoch Venlo 2027 (Carnival Monday parade)
@@ -1232,7 +1282,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rondom-venlo-groeten-optoch-2027-planby@rondom
-DTSTAMP:20261125T015950Z
+DTSTAMP:20261202T015437Z
 DTSTART;TZID=Europe/Amsterdam:20270125T090000
 DTEND;TZID=Europe/Amsterdam:20270125T093000
 SUMMARY:Book by today: Groëten Optoch Venlo 2027 (Carnival Monday parade)
@@ -1246,7 +1296,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rondom-bright-brussels-2027@rondom
-DTSTAMP:20261125T015950Z
+DTSTAMP:20261202T015437Z
 DTSTART;VALUE=DATE:20270211
 DTEND;VALUE=DATE:20270215
 SUMMARY:Bright Brussels Festival 2027
@@ -1266,7 +1316,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rondom-bright-brussels-2027-planby@rondom
-DTSTAMP:20261125T015950Z
+DTSTAMP:20261202T015437Z
 DTSTART;TZID=Europe/Amsterdam:20270128T090000
 DTEND;TZID=Europe/Amsterdam:20270128T093000
 SUMMARY:Book by today: Bright Brussels Festival 2027
@@ -1281,7 +1331,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rondom-vgm-eva-gonzales-2027@rondom
-DTSTAMP:20261125T015950Z
+DTSTAMP:20261202T015437Z
 DTSTART;VALUE=DATE:20270213
 DTEND;VALUE=DATE:20270214
 SUMMARY:Ongoing: Eva Gonzalès. A New Perspective (Van Gogh Museum) (until
@@ -1297,7 +1347,7 @@ GEO:52.3584;4.8811
 END:VEVENT
 BEGIN:VEVENT
 UID:rondom-vgm-eva-gonzales-2027-planby@rondom
-DTSTAMP:20261125T015950Z
+DTSTAMP:20261202T015437Z
 DTSTART;TZID=Europe/Amsterdam:20270113T090000
 DTEND;TZID=Europe/Amsterdam:20270113T093000
 SUMMARY:Book by today: Eva Gonzalès. A New Perspective (Van Gogh Museum)
@@ -1312,7 +1362,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rondom-istaf-indoor-duesseldorf-2027@rondom
-DTSTAMP:20261125T015950Z
+DTSTAMP:20261202T015437Z
 DTSTART;VALUE=DATE:20270213
 DTEND;VALUE=DATE:20270214
 SUMMARY:ISTAF Indoor Düsseldorf 2027
@@ -1334,7 +1384,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rondom-istaf-indoor-duesseldorf-2027-planby@rondom
-DTSTAMP:20261125T015950Z
+DTSTAMP:20261202T015437Z
 DTSTART;TZID=Europe/Amsterdam:20270130T090000
 DTEND;TZID=Europe/Amsterdam:20270130T093000
 SUMMARY:Book by today: ISTAF Indoor Düsseldorf 2027
@@ -1350,7 +1400,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rondom-kunstpalast-vivian-maier-2027@rondom
-DTSTAMP:20261125T015950Z
+DTSTAMP:20261202T015437Z
 DTSTART;VALUE=DATE:20270220
 DTEND;VALUE=DATE:20270221
 SUMMARY:Ongoing: Vivian Maier: Close-up (Kunstpalast) (until Sun 6 Jun)
@@ -1364,7 +1414,7 @@ GEO:51.233;6.7728
 END:VEVENT
 BEGIN:VEVENT
 UID:rondom-kunstpalast-vivian-maier-2027-planby@rondom
-DTSTAMP:20261125T015950Z
+DTSTAMP:20261202T015437Z
 DTSTART;TZID=Europe/Amsterdam:20270203T090000
 DTEND;TZID=Europe/Amsterdam:20270203T093000
 SUMMARY:Book by today: Vivian Maier: Close-up (Kunstpalast)
@@ -1378,7 +1428,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rondom-staedel-welcome-to-paradise-2027@rondom
-DTSTAMP:20261125T015950Z
+DTSTAMP:20261202T015437Z
 DTSTART;VALUE=DATE:20270227
 DTEND;VALUE=DATE:20270228
 SUMMARY:Ongoing: Welcome to Paradise (Städel Frankfurt) (until Sun 27 Jun
@@ -1394,7 +1444,7 @@ GEO:50.103;8.674
 END:VEVENT
 BEGIN:VEVENT
 UID:rondom-staedel-welcome-to-paradise-2027-planby@rondom
-DTSTAMP:20261125T015950Z
+DTSTAMP:20261202T015437Z
 DTSTART;TZID=Europe/Amsterdam:20270203T090000
 DTEND;TZID=Europe/Amsterdam:20270203T093000
 SUMMARY:Book by today: Welcome to Paradise (Städel Frankfurt)
@@ -1408,7 +1458,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rondom-kmska-bruegel-proverbs-2027@rondom
-DTSTAMP:20261125T015950Z
+DTSTAMP:20261202T015437Z
 DTSTART;VALUE=DATE:20270227
 DTEND;VALUE=DATE:20270228
 SUMMARY:Ongoing: Folly Beyond Words. Bruegel and Proverbs in Art (KMSKA) 
@@ -1424,7 +1474,7 @@ GEO:51.2093;4.394
 END:VEVENT
 BEGIN:VEVENT
 UID:rondom-kmska-bruegel-proverbs-2027-planby@rondom
-DTSTAMP:20261125T015950Z
+DTSTAMP:20261202T015437Z
 DTSTART;TZID=Europe/Amsterdam:20270206T090000
 DTEND;TZID=Europe/Amsterdam:20270206T093000
 SUMMARY:Book by today: Folly Beyond Words. Bruegel and Proverbs in Art (K
@@ -1439,8 +1489,40 @@ TRIGGER:PT0M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:rondom-laetare-stavelot-2027@rondom
+DTSTAMP:20261202T015437Z
+DTSTART;VALUE=DATE:20270306
+DTEND;VALUE=DATE:20270309
+SUMMARY:Laetare de Stavelot 2027 (522nd edition)
+LOCATION:Stavelot town centre\, Stavelot\, BE
+DESCRIPTION:The Blancs-Moussis procession is one of the most photogenic c
+ arnivals in Wallonia and an easy hour from home.\nDrive about 70 min fro
+ m Hoensbroek.\nSource: https://www.laetare-stavelot.be/en/\nOpen in Rond
+ om: https://todonl.vercel.app/#e-laetare-stavelot-2027
+URL:https://www.laetare-stavelot.be/en/
+GEO:50.3946;5.9306
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tomorrow: Laetare de Stavelot 2027 (522nd edition)
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:rondom-laetare-stavelot-2027-planby@rondom
+DTSTAMP:20261202T015437Z
+DTSTART;TZID=Europe/Amsterdam:20270220T090000
+DTEND;TZID=Europe/Amsterdam:20270220T093000
+SUMMARY:Book by today: Laetare de Stavelot 2027 (522nd edition)
+DESCRIPTION:https://www.laetare-stavelot.be/en/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Book today: Laetare de Stavelot 2027 (522nd edition)
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:rondom-the-dutch-masters-indoor-brabant-2027@rondom
-DTSTAMP:20261125T015950Z
+DTSTAMP:20261202T015437Z
 DTSTART;VALUE=DATE:20270311
 DTEND;VALUE=DATE:20270315
 SUMMARY:The Dutch Masters (Indoor Brabant) 2027
@@ -1460,7 +1542,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rondom-the-dutch-masters-indoor-brabant-2027-planby@rondom
-DTSTAMP:20261125T015950Z
+DTSTAMP:20261202T015437Z
 DTSTART;TZID=Europe/Amsterdam:20270218T090000
 DTEND;TZID=Europe/Amsterdam:20270218T093000
 SUMMARY:Book by today: The Dutch Masters (Indoor Brabant) 2027
@@ -1474,7 +1556,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rondom-tefaf-maastricht-2027@rondom
-DTSTAMP:20261125T015950Z
+DTSTAMP:20261202T015437Z
 DTSTART;VALUE=DATE:20270313
 DTEND;VALUE=DATE:20270319
 SUMMARY:TEFAF Maastricht
@@ -1494,7 +1576,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rondom-tefaf-maastricht-2027-planby@rondom
-DTSTAMP:20261125T015950Z
+DTSTAMP:20261202T015437Z
 DTSTART;TZID=Europe/Amsterdam:20270227T090000
 DTEND;TZID=Europe/Amsterdam:20270227T093000
 SUMMARY:Book by today: TEFAF Maastricht
@@ -1509,7 +1591,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rondom-kunstpalast-escher-2027@rondom
-DTSTAMP:20261125T015950Z
+DTSTAMP:20261202T015437Z
 DTSTART;VALUE=DATE:20270320
 DTEND;VALUE=DATE:20270321
 SUMMARY:Ongoing: M.C. Escher and the Fascination of Seeing (Kunstpalast) 
@@ -1525,7 +1607,7 @@ GEO:51.233;6.7728
 END:VEVENT
 BEGIN:VEVENT
 UID:rondom-kunstpalast-escher-2027-planby@rondom
-DTSTAMP:20261125T015950Z
+DTSTAMP:20261202T015437Z
 DTSTART;TZID=Europe/Amsterdam:20270224T090000
 DTEND;TZID=Europe/Amsterdam:20270224T093000
 SUMMARY:Book by today: M.C. Escher and the Fascination of Seeing (Kunstpa
@@ -1541,7 +1623,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rondom-equitana-essen-2027@rondom
-DTSTAMP:20261125T015950Z
+DTSTAMP:20261202T015437Z
 DTSTART;VALUE=DATE:20270318
 DTEND;VALUE=DATE:20270325
 SUMMARY:EQUITANA 2027
@@ -1561,7 +1643,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rondom-equitana-essen-2027-planby@rondom
-DTSTAMP:20261125T015950Z
+DTSTAMP:20261202T015437Z
 DTSTART;TZID=Europe/Amsterdam:20270304T090000
 DTEND;TZID=Europe/Amsterdam:20270304T093000
 SUMMARY:Book by today: EQUITANA 2027
@@ -1575,7 +1657,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rondom-keukenhof-2027@rondom
-DTSTAMP:20261125T015950Z
+DTSTAMP:20261202T015437Z
 DTSTART;VALUE=DATE:20270320
 DTEND;VALUE=DATE:20270321
 SUMMARY:Ongoing: Keukenhof 2027 (until Sun 9 May)
@@ -1589,7 +1671,7 @@ GEO:52.2697;4.5462
 END:VEVENT
 BEGIN:VEVENT
 UID:rondom-keukenhof-2027-planby@rondom
-DTSTAMP:20261125T015950Z
+DTSTAMP:20261202T015437Z
 DTSTART;TZID=Europe/Amsterdam:20270225T090000
 DTEND;TZID=Europe/Amsterdam:20270225T093000
 SUMMARY:Book by today: Keukenhof 2027
@@ -1603,7 +1685,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rondom-voorlinden-olafur-eliasson-2027@rondom
-DTSTAMP:20261125T015950Z
+DTSTAMP:20261202T015437Z
 DTSTART;VALUE=DATE:20270320
 DTEND;VALUE=DATE:20270321
 SUMMARY:Ongoing: Olafur Eliasson (Museum Voorlinden) (until Sun 5 Sep)
@@ -1617,7 +1699,7 @@ GEO:52.1326;4.3706
 END:VEVENT
 BEGIN:VEVENT
 UID:rondom-voorlinden-olafur-eliasson-2027-planby@rondom
-DTSTAMP:20261125T015950Z
+DTSTAMP:20261202T015437Z
 DTSTART;TZID=Europe/Amsterdam:20270227T090000
 DTEND;TZID=Europe/Amsterdam:20270227T093000
 SUMMARY:Book by today: Olafur Eliasson (Museum Voorlinden)
@@ -1631,7 +1713,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rondom-paaspop-2027@rondom
-DTSTAMP:20261125T015950Z
+DTSTAMP:20261202T015437Z
 DTSTART;VALUE=DATE:20270326
 DTEND;VALUE=DATE:20270329
 SUMMARY:Paaspop 2027
@@ -1651,7 +1733,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rondom-paaspop-2027-planby@rondom
-DTSTAMP:20261125T015950Z
+DTSTAMP:20261202T015437Z
 DTSTART;TZID=Europe/Amsterdam:20270224T090000
 DTEND;TZID=Europe/Amsterdam:20270224T093000
 SUMMARY:Book by today: Paaspop 2027
@@ -1665,7 +1747,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rondom-eurovision-in-concert-2027@rondom
-DTSTAMP:20261125T015950Z
+DTSTAMP:20261202T015437Z
 DTSTART;VALUE=DATE:20270403
 DTEND;VALUE=DATE:20270404
 SUMMARY:Eurovision in Concert 2027
@@ -1685,7 +1767,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rondom-eurovision-in-concert-2027-planby@rondom
-DTSTAMP:20261125T015950Z
+DTSTAMP:20261202T015437Z
 DTSTART;TZID=Europe/Amsterdam:20270313T090000
 DTEND;TZID=Europe/Amsterdam:20270313T093000
 SUMMARY:Book by today: Eurovision in Concert 2027
@@ -1699,8 +1781,42 @@ TRIGGER:PT0M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:rondom-facts-gent-spring-2027@rondom
+DTSTAMP:20261202T015437Z
+DTSTART;VALUE=DATE:20270403
+DTEND;VALUE=DATE:20270405
+SUMMARY:FACTS Convention Gent (spring edition)
+LOCATION:Flanders Expo\, Gent\, BE
+DESCRIPTION:The spring edition of Belgium's largest comic con gives Alma 
+ a cosplay and fan weekend in the Easter holidays.\nDrive about 120 min f
+ rom Hoensbroek.\nmedium sell-out risk.\nTickets: https://www.facts.be/en
+ /info/tickets/\nSource: https://www.facts.be/en\nOpen in Rondom: https:/
+ /todonl.vercel.app/#e-facts-gent-spring-2027
+URL:https://www.facts.be/en/info/tickets/
+GEO:51.0197;3.6974
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tomorrow: FACTS Convention Gent (spring edition)
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:rondom-facts-gent-spring-2027-planby@rondom
+DTSTAMP:20261202T015437Z
+DTSTART;TZID=Europe/Amsterdam:20270313T090000
+DTEND;TZID=Europe/Amsterdam:20270313T093000
+SUMMARY:Book by today: FACTS Convention Gent (spring edition)
+DESCRIPTION:medium sell-out risk. https://www.facts.be/en/info/tickets/
+URL:https://www.facts.be/en/info/tickets/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Book today: FACTS Convention Gent (spring edition)
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:rondom-ronde-van-vlaanderen-2027@rondom
-DTSTAMP:20261125T015950Z
+DTSTAMP:20261202T015437Z
 DTSTART;VALUE=DATE:20270403
 DTEND;VALUE=DATE:20270405
 SUMMARY:Ronde van Vlaanderen 2027
@@ -1721,7 +1837,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rondom-ronde-van-vlaanderen-2027-planby@rondom
-DTSTAMP:20261125T015950Z
+DTSTAMP:20261202T015437Z
 DTSTART;TZID=Europe/Amsterdam:20270320T090000
 DTEND;TZID=Europe/Amsterdam:20270320T093000
 SUMMARY:Book by today: Ronde van Vlaanderen 2027
@@ -1735,7 +1851,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rondom-nn-marathon-rotterdam-2027@rondom
-DTSTAMP:20261125T015950Z
+DTSTAMP:20261202T015437Z
 DTSTART;VALUE=DATE:20270410
 DTEND;VALUE=DATE:20270412
 SUMMARY:NN Marathon Rotterdam 2027
@@ -1756,7 +1872,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rondom-nn-marathon-rotterdam-2027-planby@rondom
-DTSTAMP:20261125T015950Z
+DTSTAMP:20261202T015437Z
 DTSTART;TZID=Europe/Amsterdam:20270327T090000
 DTEND;TZID=Europe/Amsterdam:20270327T093000
 SUMMARY:Book by today: NN Marathon Rotterdam 2027
@@ -1770,7 +1886,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rondom-paris-roubaix-2027@rondom
-DTSTAMP:20261125T015950Z
+DTSTAMP:20261202T015437Z
 DTSTART;VALUE=DATE:20270411
 DTEND;VALUE=DATE:20270412
 SUMMARY:Paris-Roubaix 2027 (Hell of the North\, finish at the Roubaix vel
@@ -1793,7 +1909,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rondom-paris-roubaix-2027-planby@rondom
-DTSTAMP:20261125T015950Z
+DTSTAMP:20261202T015437Z
 DTSTART;TZID=Europe/Amsterdam:20270328T090000
 DTEND;TZID=Europe/Amsterdam:20270328T093000
 SUMMARY:Book by today: Paris-Roubaix 2027 (Hell of the North\, finish at 
@@ -1808,7 +1924,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rondom-european-judo-championships-apeldoorn-2027@rondom
-DTSTAMP:20261125T015950Z
+DTSTAMP:20261202T015437Z
 DTSTART;VALUE=DATE:20270415
 DTEND;VALUE=DATE:20270419
 SUMMARY:European Judo Championships 2027 (Apeldoorn)
@@ -1829,7 +1945,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rondom-european-judo-championships-apeldoorn-2027-planby@rondom
-DTSTAMP:20261125T015950Z
+DTSTAMP:20261202T015437Z
 DTSTART;TZID=Europe/Amsterdam:20270325T090000
 DTEND;TZID=Europe/Amsterdam:20270325T093000
 SUMMARY:Book by today: European Judo Championships 2027 (Apeldoorn)
@@ -1844,7 +1960,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rondom-premier-league-darts-rotterdam-2027@rondom
-DTSTAMP:20261125T015950Z
+DTSTAMP:20261202T015437Z
 DTSTART;VALUE=DATE:20270415
 DTEND;VALUE=DATE:20270416
 SUMMARY:Premier League Darts 2027 Rotterdam
@@ -1864,7 +1980,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rondom-premier-league-darts-rotterdam-2027-planby@rondom
-DTSTAMP:20261125T015950Z
+DTSTAMP:20261202T015437Z
 DTSTART;TZID=Europe/Amsterdam:20270316T090000
 DTEND;TZID=Europe/Amsterdam:20270316T093000
 SUMMARY:Book by today: Premier League Darts 2027 Rotterdam
@@ -1877,8 +1993,39 @@ TRIGGER:PT0M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:rondom-serres-royales-laeken-2027@rondom
+DTSTAMP:20261202T015437Z
+DTSTART;VALUE=DATE:20270417
+DTEND;VALUE=DATE:20270418
+SUMMARY:Ongoing: Royal Greenhouses of Laeken open to the public 2027 (unt
+ il Sun 9 May)
+LOCATION:Royal Greenhouses\, Royal Domain of Laeken\, Brussels\, BE
+DESCRIPTION:A once-a-year chance to walk through the royal glasshouses at
+  their spring peak.\nDrive about 90 min from Hoensbroek.\nhigh sell-out 
+ risk.\nTickets: https://koninklijke-serres-royales.be/en\nSource: https:
+ //koninklijke-serres-royales.be/en\nOpen in Rondom: https://todonl.verce
+ l.app/#e-serres-royales-laeken-2027
+GEO:50.8862;4.3606
+END:VEVENT
+BEGIN:VEVENT
+UID:rondom-serres-royales-laeken-2027-planby@rondom
+DTSTAMP:20261202T015437Z
+DTSTART;TZID=Europe/Amsterdam:20270317T090000
+DTEND;TZID=Europe/Amsterdam:20270317T093000
+SUMMARY:Book by today: Royal Greenhouses of Laeken open to the public 202
+ 7
+DESCRIPTION:high sell-out risk. https://koninklijke-serres-royales.be/en
+URL:https://koninklijke-serres-royales.be/en
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Book today: Royal Greenhouses of Laeken open to the public 20
+ 27
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:rondom-amstel-gold-race-2027@rondom
-DTSTAMP:20261125T015950Z
+DTSTAMP:20261202T015437Z
 DTSTART;VALUE=DATE:20270417
 DTEND;VALUE=DATE:20270419
 SUMMARY:Amstel Gold Race 2027
@@ -1898,7 +2045,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rondom-amstel-gold-race-2027-planby@rondom
-DTSTAMP:20261125T015950Z
+DTSTAMP:20261202T015437Z
 DTSTART;TZID=Europe/Amsterdam:20270403T090000
 DTEND;TZID=Europe/Amsterdam:20270403T093000
 SUMMARY:Book by today: Amstel Gold Race 2027
@@ -1912,7 +2059,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rondom-bloemencorso-bollenstreek-2027@rondom
-DTSTAMP:20261125T015950Z
+DTSTAMP:20261202T015437Z
 DTSTART;VALUE=DATE:20270417
 DTEND;VALUE=DATE:20270418
 SUMMARY:Bloemencorso Bollenstreek
@@ -1932,7 +2079,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rondom-bloemencorso-bollenstreek-2027-planby@rondom
-DTSTAMP:20261125T015950Z
+DTSTAMP:20261202T015437Z
 DTSTART;TZID=Europe/Amsterdam:20270403T090000
 DTEND;TZID=Europe/Amsterdam:20270403T093000
 SUMMARY:Book by today: Bloemencorso Bollenstreek
@@ -1945,7 +2092,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rondom-liege-bastogne-liege-2027@rondom
-DTSTAMP:20261125T015950Z
+DTSTAMP:20261202T015437Z
 DTSTART;VALUE=DATE:20270425
 DTEND;VALUE=DATE:20270426
 SUMMARY:Liège-Bastogne-Liège 2027
@@ -1965,7 +2112,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rondom-liege-bastogne-liege-2027-planby@rondom
-DTSTAMP:20261125T015950Z
+DTSTAMP:20261202T015437Z
 DTSTART;TZID=Europe/Amsterdam:20270411T090000
 DTEND;TZID=Europe/Amsterdam:20270411T093000
 SUMMARY:Book by today: Liège-Bastogne-Liège 2027
@@ -1979,7 +2126,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rondom-koningsdag-lelystad-2027@rondom
-DTSTAMP:20261125T015950Z
+DTSTAMP:20261202T015437Z
 DTSTART;VALUE=DATE:20270427
 DTEND;VALUE=DATE:20270428
 SUMMARY:Koningsdag 2027 with the Royal Family
@@ -2000,7 +2147,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rondom-koningsdag-lelystad-2027-planby@rondom
-DTSTAMP:20261125T015950Z
+DTSTAMP:20261202T015437Z
 DTSTART;TZID=Europe/Amsterdam:20270413T090000
 DTEND;TZID=Europe/Amsterdam:20270413T093000
 SUMMARY:Book by today: Koningsdag 2027 with the Royal Family
@@ -2014,7 +2161,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rondom-atelier-in-beeld-2027@rondom
-DTSTAMP:20261125T015950Z
+DTSTAMP:20261202T015437Z
 DTSTART;VALUE=DATE:20270501
 DTEND;VALUE=DATE:20270503
 SUMMARY:Atelier in Beeld 2027 (open artist studios\, Flanders)
@@ -2035,7 +2182,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rondom-atelier-in-beeld-2027-planby@rondom
-DTSTAMP:20261125T015950Z
+DTSTAMP:20261202T015437Z
 DTSTART;TZID=Europe/Amsterdam:20270417T090000
 DTEND;TZID=Europe/Amsterdam:20270417T093000
 SUMMARY:Book by today: Atelier in Beeld 2027 (open artist studios\, Fland
@@ -2051,7 +2198,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rondom-rhein-in-flammen-bonn-2027@rondom
-DTSTAMP:20261125T015950Z
+DTSTAMP:20261202T015437Z
 DTSTART;VALUE=DATE:20270501
 DTEND;VALUE=DATE:20270502
 SUMMARY:Rhein in Flammen Bonn 2027
@@ -2072,7 +2219,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rondom-rhein-in-flammen-bonn-2027-planby@rondom
-DTSTAMP:20261125T015950Z
+DTSTAMP:20261202T015437Z
 DTSTART;TZID=Europe/Amsterdam:20270417T090000
 DTEND;TZID=Europe/Amsterdam:20270417T093000
 SUMMARY:Book by today: Rhein in Flammen Bonn 2027
@@ -2087,7 +2234,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rondom-nationale-dodenherdenking-dam-2027@rondom
-DTSTAMP:20261125T015950Z
+DTSTAMP:20261202T015437Z
 DTSTART;VALUE=DATE:20270504
 DTEND;VALUE=DATE:20270505
 SUMMARY:Nationale Herdenking op de Dam 2027
@@ -2106,7 +2253,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rondom-nationale-dodenherdenking-dam-2027-planby@rondom
-DTSTAMP:20261125T015950Z
+DTSTAMP:20261202T015437Z
 DTSTART;TZID=Europe/Amsterdam:20270420T090000
 DTEND;TZID=Europe/Amsterdam:20270420T093000
 SUMMARY:Book by today: Nationale Herdenking op de Dam 2027
@@ -2119,7 +2266,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rondom-bevrijdingsfestival-limburg-roermond-2027@rondom
-DTSTAMP:20261125T015950Z
+DTSTAMP:20261202T015437Z
 DTSTART;VALUE=DATE:20270505
 DTEND;VALUE=DATE:20270506
 SUMMARY:Bevrijdingsfestival Limburg 2027
@@ -2139,7 +2286,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rondom-bevrijdingsfestival-limburg-roermond-2027-planby@rondom
-DTSTAMP:20261125T015950Z
+DTSTAMP:20261202T015437Z
 DTSTART;TZID=Europe/Amsterdam:20270421T090000
 DTEND;TZID=Europe/Amsterdam:20270421T093000
 SUMMARY:Book by today: Bevrijdingsfestival Limburg 2027
@@ -2152,7 +2299,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rondom-vrijheidsdefile-wageningen-2027@rondom
-DTSTAMP:20261125T015950Z
+DTSTAMP:20261202T015437Z
 DTSTART;VALUE=DATE:20270505
 DTEND;VALUE=DATE:20270506
 SUMMARY:Vrijheidsdefilé Wageningen 2027 (Liberation Day parade)
@@ -2173,7 +2320,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rondom-vrijheidsdefile-wageningen-2027-planby@rondom
-DTSTAMP:20261125T015950Z
+DTSTAMP:20261202T015437Z
 DTSTART;TZID=Europe/Amsterdam:20270421T090000
 DTEND;TZID=Europe/Amsterdam:20270421T093000
 SUMMARY:Book by today: Vrijheidsdefilé Wageningen 2027 (Liberation Day pa
@@ -2188,7 +2335,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rondom-antwerpen-proeft-2027@rondom
-DTSTAMP:20261125T015950Z
+DTSTAMP:20261202T015437Z
 DTSTART;VALUE=DATE:20270506
 DTEND;VALUE=DATE:20270510
 SUMMARY:Antwerpen Proeft 2027
@@ -2208,7 +2355,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rondom-antwerpen-proeft-2027-planby@rondom
-DTSTAMP:20261125T015950Z
+DTSTAMP:20261202T015437Z
 DTSTART;TZID=Europe/Amsterdam:20270415T090000
 DTEND;TZID=Europe/Amsterdam:20270415T093000
 SUMMARY:Book by today: Antwerpen Proeft 2027
@@ -2222,7 +2369,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rondom-heilig-bloedprocessie-brugge-2027@rondom
-DTSTAMP:20261125T015950Z
+DTSTAMP:20261202T015437Z
 DTSTART;VALUE=DATE:20270506
 DTEND;VALUE=DATE:20270507
 SUMMARY:Heilig Bloedprocessie Brugge 2027
@@ -2242,7 +2389,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rondom-heilig-bloedprocessie-brugge-2027-planby@rondom
-DTSTAMP:20261125T015950Z
+DTSTAMP:20261202T015437Z
 DTSTART;TZID=Europe/Amsterdam:20270415T090000
 DTEND;TZID=Europe/Amsterdam:20270415T093000
 SUMMARY:Book by today: Heilig Bloedprocessie Brugge 2027
@@ -2256,7 +2403,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rondom-kattenstoet-ieper-2027@rondom
-DTSTAMP:20261125T015950Z
+DTSTAMP:20261202T015437Z
 DTSTART;VALUE=DATE:20270509
 DTEND;VALUE=DATE:20270510
 SUMMARY:Kattenstoet Ieper 2027
@@ -2276,7 +2423,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rondom-kattenstoet-ieper-2027-planby@rondom
-DTSTAMP:20261125T015950Z
+DTSTAMP:20261202T015437Z
 DTSTART;TZID=Europe/Amsterdam:20270418T090000
 DTEND;TZID=Europe/Amsterdam:20270418T093000
 SUMMARY:Book by today: Kattenstoet Ieper 2027
@@ -2290,7 +2437,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rondom-rollende-keukens-2027@rondom
-DTSTAMP:20261125T015950Z
+DTSTAMP:20261202T015437Z
 DTSTART;VALUE=DATE:20270512
 DTEND;VALUE=DATE:20270517
 SUMMARY:Het Weekend van de Rollende Keukens
@@ -2311,7 +2458,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rondom-rollende-keukens-2027-planby@rondom
-DTSTAMP:20261125T015950Z
+DTSTAMP:20261202T015437Z
 DTSTART;TZID=Europe/Amsterdam:20270428T090000
 DTEND;TZID=Europe/Amsterdam:20270428T093000
 SUMMARY:Book by today: Het Weekend van de Rollende Keukens
@@ -2325,7 +2472,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rondom-moers-festival-2027@rondom
-DTSTAMP:20261125T015950Z
+DTSTAMP:20261202T015437Z
 DTSTART;VALUE=DATE:20270513
 DTEND;VALUE=DATE:20270518
 SUMMARY:moers festival 2027
@@ -2345,22 +2492,22 @@ TRIGGER:-P1D
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:rondom-moers-festival-2027-onsale@rondom
-DTSTAMP:20261125T015950Z
-DTSTART;TZID=Europe/Amsterdam:20261127T090000
-DTEND;TZID=Europe/Amsterdam:20261127T093000
-SUMMARY:Tickets on sale: moers festival 2027
+UID:rondom-moers-festival-2027-planby@rondom
+DTSTAMP:20261202T015437Z
+DTSTART;TZID=Europe/Amsterdam:20270429T090000
+DTEND;TZID=Europe/Amsterdam:20270429T093000
+SUMMARY:Book by today: moers festival 2027
 DESCRIPTION:low sell-out risk. https://tickets.moers-festival.de/
 URL:https://tickets.moers-festival.de/
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Tickets on sale now: moers festival 2027
+DESCRIPTION:Book today: moers festival 2027
 TRIGGER:PT0M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rondom-iihf-world-championship-duesseldorf-2027@rondom
-DTSTAMP:20261125T015950Z
+DTSTAMP:20261202T015437Z
 DTSTART;VALUE=DATE:20270514
 DTEND;VALUE=DATE:20270531
 SUMMARY:IIHF Ice Hockey World Championship 2027 (Düsseldorf)
@@ -2383,7 +2530,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rondom-iihf-world-championship-duesseldorf-2027-planby@rondom
-DTSTAMP:20261125T015950Z
+DTSTAMP:20261202T015437Z
 DTSTART;TZID=Europe/Amsterdam:20270423T090000
 DTEND;TZID=Europe/Amsterdam:20270423T093000
 SUMMARY:Book by today: IIHF Ice Hockey World Championship 2027 (Düsseldor
@@ -2400,7 +2547,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rondom-weinmarkt-der-ahr-2027@rondom
-DTSTAMP:20261125T015950Z
+DTSTAMP:20261202T015437Z
 DTSTART;VALUE=DATE:20270514
 DTEND;VALUE=DATE:20270518
 SUMMARY:Weinmarkt der Ahr
@@ -2421,7 +2568,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rondom-weinmarkt-der-ahr-2027-planby@rondom
-DTSTAMP:20261125T015950Z
+DTSTAMP:20261202T015437Z
 DTSTART;TZID=Europe/Amsterdam:20270430T090000
 DTEND;TZID=Europe/Amsterdam:20270430T093000
 SUMMARY:Book by today: Weinmarkt der Ahr
@@ -2435,7 +2582,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rondom-militracks-overloon-2027@rondom
-DTSTAMP:20261125T015950Z
+DTSTAMP:20261202T015437Z
 DTSTART;VALUE=DATE:20270515
 DTEND;VALUE=DATE:20270517
 SUMMARY:Militracks 2027
@@ -2455,7 +2602,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rondom-militracks-overloon-2027-onsale@rondom
-DTSTAMP:20261125T015950Z
+DTSTAMP:20261202T015437Z
 DTSTART;TZID=Europe/Amsterdam:20270201T090000
 DTEND;TZID=Europe/Amsterdam:20270201T093000
 SUMMARY:Tickets on sale: Militracks 2027
@@ -2470,7 +2617,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rondom-sinksenfoor-antwerp-2027@rondom
-DTSTAMP:20261125T015950Z
+DTSTAMP:20261202T015437Z
 DTSTART;VALUE=DATE:20270515
 DTEND;VALUE=DATE:20270516
 SUMMARY:Ongoing: Sinksenfoor Antwerp 2027 (until Sun 20 Jun)
@@ -2483,7 +2630,7 @@ GEO:51.229;4.441
 END:VEVENT
 BEGIN:VEVENT
 UID:rondom-sinksenfoor-antwerp-2027-planby@rondom
-DTSTAMP:20261125T015950Z
+DTSTAMP:20261202T015437Z
 DTSTART;TZID=Europe/Amsterdam:20270501T090000
 DTEND;TZID=Europe/Amsterdam:20270501T093000
 SUMMARY:Book by today: Sinksenfoor Antwerp 2027
@@ -2496,7 +2643,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rondom-stedelijk-marc-chagall-2027@rondom
-DTSTAMP:20261125T015950Z
+DTSTAMP:20261202T015437Z
 DTSTART;VALUE=DATE:20270515
 DTEND;VALUE=DATE:20270516
 SUMMARY:Ongoing: Becoming Marc Chagall (Stedelijk) (until Sun 29 Aug)
@@ -2511,7 +2658,7 @@ GEO:52.358;4.8797
 END:VEVENT
 BEGIN:VEVENT
 UID:rondom-stedelijk-marc-chagall-2027-planby@rondom
-DTSTAMP:20261125T015950Z
+DTSTAMP:20261202T015437Z
 DTSTART;TZID=Europe/Amsterdam:20270424T090000
 DTEND;TZID=Europe/Amsterdam:20270424T093000
 SUMMARY:Book by today: Becoming Marc Chagall (Stedelijk)
@@ -2526,7 +2673,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rondom-japan-tag-duesseldorf-2027@rondom
-DTSTAMP:20261125T015950Z
+DTSTAMP:20261202T015437Z
 DTSTART;VALUE=DATE:20270522
 DTEND;VALUE=DATE:20270523
 SUMMARY:Japan-Tag Düsseldorf/NRW
@@ -2547,7 +2694,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rondom-japan-tag-duesseldorf-2027-planby@rondom
-DTSTAMP:20261125T015950Z
+DTSTAMP:20261202T015437Z
 DTSTART;TZID=Europe/Amsterdam:20270508T090000
 DTEND;TZID=Europe/Amsterdam:20270508T093000
 SUMMARY:Book by today: Japan-Tag Düsseldorf/NRW
@@ -2561,7 +2708,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rondom-doudou-mons-2027@rondom
-DTSTAMP:20261125T015950Z
+DTSTAMP:20261202T015437Z
 DTSTART;VALUE=DATE:20270523
 DTEND;VALUE=DATE:20270524
 SUMMARY:Ducasse de Mons (Doudou) 2027
@@ -2581,7 +2728,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rondom-doudou-mons-2027-planby@rondom
-DTSTAMP:20261125T015950Z
+DTSTAMP:20261202T015437Z
 DTSTART;TZID=Europe/Amsterdam:20270423T090000
 DTEND;TZID=Europe/Amsterdam:20270423T093000
 SUMMARY:Book by today: Ducasse de Mons (Doudou) 2027
@@ -2595,7 +2742,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rondom-adac-24h-nuerburgring-2027@rondom
-DTSTAMP:20261125T015950Z
+DTSTAMP:20261202T015437Z
 DTSTART;VALUE=DATE:20270527
 DTEND;VALUE=DATE:20270531
 SUMMARY:ADAC RAVENOL 24h Nürburgring 2027
@@ -2616,7 +2763,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rondom-adac-24h-nuerburgring-2027-planby@rondom
-DTSTAMP:20261125T015950Z
+DTSTAMP:20261202T015437Z
 DTSTART;TZID=Europe/Amsterdam:20270513T090000
 DTEND;TZID=Europe/Amsterdam:20270513T093000
 SUMMARY:Book by today: ADAC RAVENOL 24h Nürburgring 2027
@@ -2630,7 +2777,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rondom-memorial-day-margraten-2027@rondom
-DTSTAMP:20261125T015950Z
+DTSTAMP:20261202T015437Z
 DTSTART;VALUE=DATE:20270530
 DTEND;VALUE=DATE:20270531
 SUMMARY:Memorial Day Ceremony\, Netherlands American Cemetery Margraten
@@ -2651,7 +2798,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rondom-memorial-day-margraten-2027-planby@rondom
-DTSTAMP:20261125T015950Z
+DTSTAMP:20261202T015437Z
 DTSTART;TZID=Europe/Amsterdam:20270516T090000
 DTEND;TZID=Europe/Amsterdam:20270516T093000
 SUMMARY:Book by today: Memorial Day Ceremony\, Netherlands American Cemet
@@ -2666,7 +2813,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rondom-rock-am-ring-2027@rondom
-DTSTAMP:20261125T015950Z
+DTSTAMP:20261202T015437Z
 DTSTART;VALUE=DATE:20270604
 DTEND;VALUE=DATE:20270607
 SUMMARY:Rock am Ring 2027
@@ -2686,7 +2833,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rondom-rock-am-ring-2027-planby@rondom
-DTSTAMP:20261125T015950Z
+DTSTAMP:20261202T015437Z
 DTSTART;TZID=Europe/Amsterdam:20270505T090000
 DTEND;TZID=Europe/Amsterdam:20270505T093000
 SUMMARY:Book by today: Rock am Ring 2027
@@ -2700,7 +2847,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rondom-libema-open-2027@rondom
-DTSTAMP:20261125T015950Z
+DTSTAMP:20261202T015437Z
 DTSTART;VALUE=DATE:20270605
 DTEND;VALUE=DATE:20270614
 SUMMARY:Libéma Open 2027
@@ -2720,7 +2867,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rondom-libema-open-2027-planby@rondom
-DTSTAMP:20261125T015950Z
+DTSTAMP:20261202T015437Z
 DTSTART;TZID=Europe/Amsterdam:20270522T090000
 DTEND;TZID=Europe/Amsterdam:20270522T093000
 SUMMARY:Book by today: Libéma Open 2027
@@ -2734,7 +2881,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rondom-tag-der-bundeswehr-2027@rondom
-DTSTAMP:20261125T015950Z
+DTSTAMP:20261202T015437Z
 DTSTART;VALUE=DATE:20270605
 DTEND;VALUE=DATE:20270627
 SUMMARY:Tag der Bundeswehr 2027 (open day\, NRW/Rhineland site to be anno
@@ -2757,7 +2904,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rondom-tag-der-bundeswehr-2027-planby@rondom
-DTSTAMP:20261125T015950Z
+DTSTAMP:20261202T015437Z
 DTSTART;TZID=Europe/Amsterdam:20270522T090000
 DTEND;TZID=Europe/Amsterdam:20270522T093000
 SUMMARY:Book by today: Tag der Bundeswehr 2027 (open day\, NRW/Rhineland 
@@ -2773,7 +2920,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rondom-hessentag-idstein-2027@rondom
-DTSTAMP:20261125T015950Z
+DTSTAMP:20261202T015437Z
 DTSTART;VALUE=DATE:20270611
 DTEND;VALUE=DATE:20270621
 SUMMARY:Hessentag 2027 in Idstein
@@ -2794,7 +2941,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rondom-hessentag-idstein-2027-planby@rondom
-DTSTAMP:20261125T015950Z
+DTSTAMP:20261202T015437Z
 DTSTART;TZID=Europe/Amsterdam:20270521T090000
 DTEND;TZID=Europe/Amsterdam:20270521T093000
 SUMMARY:Book by today: Hessentag 2027 in Idstein
@@ -2809,7 +2956,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rondom-fiba-womens-eurobasket-antwerp-2027@rondom
-DTSTAMP:20261125T015950Z
+DTSTAMP:20261202T015437Z
 DTSTART;VALUE=DATE:20270616
 DTEND;VALUE=DATE:20270628
 SUMMARY:FIBA Women's EuroBasket 2027 (Antwerp group phase)
@@ -2830,7 +2977,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rondom-fiba-womens-eurobasket-antwerp-2027-planby@rondom
-DTSTAMP:20261125T015950Z
+DTSTAMP:20261202T015437Z
 DTSTART;TZID=Europe/Amsterdam:20270526T090000
 DTEND;TZID=Europe/Amsterdam:20270526T093000
 SUMMARY:Book by today: FIBA Women's EuroBasket 2027 (Antwerp group phase)
@@ -2846,7 +2993,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rondom-fete-de-la-musique-belgium-2027@rondom
-DTSTAMP:20261125T015950Z
+DTSTAMP:20261202T015437Z
 DTSTART;VALUE=DATE:20270617
 DTEND;VALUE=DATE:20270622
 SUMMARY:Fête de la Musique (Liège and Brussels)
@@ -2865,7 +3012,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rondom-fete-de-la-musique-belgium-2027-planby@rondom
-DTSTAMP:20261125T015950Z
+DTSTAMP:20261202T015437Z
 DTSTART;TZID=Europe/Amsterdam:20270603T090000
 DTEND;TZID=Europe/Amsterdam:20270603T093000
 SUMMARY:Book by today: Fête de la Musique (Liège and Brussels)
@@ -2878,7 +3025,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rondom-graspop-metal-meeting-2027@rondom
-DTSTAMP:20261125T015950Z
+DTSTAMP:20261202T015437Z
 DTSTART;VALUE=DATE:20270617
 DTEND;VALUE=DATE:20270621
 SUMMARY:Graspop Metal Meeting 2027
@@ -2898,7 +3045,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rondom-graspop-metal-meeting-2027-planby@rondom
-DTSTAMP:20261125T015950Z
+DTSTAMP:20261202T015437Z
 DTSTART;TZID=Europe/Amsterdam:20270518T090000
 DTEND;TZID=Europe/Amsterdam:20270518T093000
 SUMMARY:Book by today: Graspop Metal Meeting 2027
@@ -2912,7 +3059,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rondom-nuerburgring-100-jahre-fan-event-2027@rondom
-DTSTAMP:20261125T015950Z
+DTSTAMP:20261202T015437Z
 DTSTART;VALUE=DATE:20270618
 DTEND;VALUE=DATE:20270619
 SUMMARY:100 Jahre Nürburgring Fan Event
@@ -2931,7 +3078,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rondom-nuerburgring-100-jahre-fan-event-2027-planby@rondom
-DTSTAMP:20261125T015950Z
+DTSTAMP:20261202T015437Z
 DTSTART;TZID=Europe/Amsterdam:20270604T090000
 DTEND;TZID=Europe/Amsterdam:20270604T093000
 SUMMARY:Book by today: 100 Jahre Nürburgring Fan Event
@@ -2945,7 +3092,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rondom-pinkpop-2027@rondom
-DTSTAMP:20261125T015950Z
+DTSTAMP:20261202T015437Z
 DTSTART;VALUE=DATE:20270618
 DTEND;VALUE=DATE:20270621
 SUMMARY:Pinkpop 2027
@@ -2965,7 +3112,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rondom-pinkpop-2027-planby@rondom
-DTSTAMP:20261125T015950Z
+DTSTAMP:20261202T015437Z
 DTSTART;TZID=Europe/Amsterdam:20270519T090000
 DTEND;TZID=Europe/Amsterdam:20270519T093000
 SUMMARY:Book by today: Pinkpop 2027
@@ -2979,7 +3126,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rondom-paris-air-show-2027@rondom
-DTSTAMP:20261125T015950Z
+DTSTAMP:20261202T015437Z
 DTSTART;VALUE=DATE:20270619
 DTEND;VALUE=DATE:20270621
 SUMMARY:International Paris Air Show 2027 (Salon du Bourget)\, public day
@@ -3002,7 +3149,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rondom-paris-air-show-2027-planby@rondom
-DTSTAMP:20261125T015950Z
+DTSTAMP:20261202T015437Z
 DTSTART;TZID=Europe/Amsterdam:20270529T090000
 DTEND;TZID=Europe/Amsterdam:20270529T093000
 SUMMARY:Book by today: International Paris Air Show 2027 (Salon du Bourge
@@ -3018,7 +3165,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rondom-vlaggetjesdag-scheveningen-2027@rondom
-DTSTAMP:20261125T015950Z
+DTSTAMP:20261202T015437Z
 DTSTART;VALUE=DATE:20270619
 DTEND;VALUE=DATE:20270620
 SUMMARY:Vlaggetjesdag Scheveningen
@@ -3038,7 +3185,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rondom-vlaggetjesdag-scheveningen-2027-planby@rondom
-DTSTAMP:20261125T015950Z
+DTSTAMP:20261202T015437Z
 DTSTART;TZID=Europe/Amsterdam:20270605T090000
 DTEND;TZID=Europe/Amsterdam:20270605T093000
 SUMMARY:Book by today: Vlaggetjesdag Scheveningen
@@ -3051,7 +3198,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rondom-luxembourg-national-day-2027@rondom
-DTSTAMP:20261125T015950Z
+DTSTAMP:20261202T015437Z
 DTSTART;VALUE=DATE:20270622
 DTEND;VALUE=DATE:20270624
 SUMMARY:Luxembourg National Day 2027 (Fête nationale)
@@ -3072,7 +3219,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rondom-luxembourg-national-day-2027-planby@rondom
-DTSTAMP:20261125T015950Z
+DTSTAMP:20261202T015437Z
 DTSTART;TZID=Europe/Amsterdam:20270608T090000
 DTEND;TZID=Europe/Amsterdam:20270608T093000
 SUMMARY:Book by today: Luxembourg National Day 2027 (Fête nationale)
@@ -3086,7 +3233,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rondom-crowdstrike-24-hours-of-spa-2027@rondom
-DTSTAMP:20261125T015950Z
+DTSTAMP:20261202T015437Z
 DTSTART;VALUE=DATE:20270624
 DTEND;VALUE=DATE:20270628
 SUMMARY:CrowdStrike 24 Hours of Spa 2027
@@ -3106,7 +3253,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rondom-crowdstrike-24-hours-of-spa-2027-planby@rondom
-DTSTAMP:20261125T015950Z
+DTSTAMP:20261202T015437Z
 DTSTART;TZID=Europe/Amsterdam:20270610T090000
 DTEND;TZID=Europe/Amsterdam:20270610T093000
 SUMMARY:Book by today: CrowdStrike 24 Hours of Spa 2027
@@ -3120,7 +3267,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rondom-chio-aachen-2027@rondom
-DTSTAMP:20261125T015950Z
+DTSTAMP:20261202T015437Z
 DTSTART;VALUE=DATE:20270625
 DTEND;VALUE=DATE:20270705
 SUMMARY:CHIO Aachen 2027
@@ -3142,7 +3289,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rondom-chio-aachen-2027-planby@rondom
-DTSTAMP:20261125T015950Z
+DTSTAMP:20261202T015437Z
 DTSTART;TZID=Europe/Amsterdam:20270604T090000
 DTEND;TZID=Europe/Amsterdam:20270604T093000
 SUMMARY:Book by today: CHIO Aachen 2027
@@ -3158,7 +3305,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rondom-couleur-cafe-2027@rondom
-DTSTAMP:20261125T015950Z
+DTSTAMP:20261202T015437Z
 DTSTART;VALUE=DATE:20270625
 DTEND;VALUE=DATE:20270628
 SUMMARY:Couleur Café 2027
@@ -3166,8 +3313,8 @@ LOCATION:Ossegempark (Atomium)\, Brussels\, BE
 DESCRIPTION:The most family-friendly big festival in Belgium\, with food 
  from every continent beside the Atomium.\nDrive about 90 min from Hoensb
  roek.\nmedium sell-out risk.\nTickets: https://tickets.couleurcafe.be/\n
- Source: https://www.couleurcafe.be/nl/nieuws\nOpen in Rondom: https://to
- donl.vercel.app/#e-couleur-cafe-2027
+ Source: https://www.couleurcafe.be/nl/nieuws/en-6-sterren-aankondiging\n
+ Open in Rondom: https://todonl.vercel.app/#e-couleur-cafe-2027
 URL:https://tickets.couleurcafe.be/
 GEO:50.896;4.339
 BEGIN:VALARM
@@ -3178,7 +3325,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rondom-couleur-cafe-2027-planby@rondom
-DTSTAMP:20261125T015950Z
+DTSTAMP:20261202T015437Z
 DTSTART;TZID=Europe/Amsterdam:20270604T090000
 DTEND;TZID=Europe/Amsterdam:20270604T093000
 SUMMARY:Book by today: Couleur Café 2027
@@ -3192,7 +3339,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rondom-dutch-tt-assen-2027@rondom
-DTSTAMP:20261125T015950Z
+DTSTAMP:20261202T015437Z
 DTSTART;VALUE=DATE:20270625
 DTEND;VALUE=DATE:20270628
 SUMMARY:MotoGP Dutch TT Assen 2027
@@ -3212,7 +3359,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rondom-dutch-tt-assen-2027-planby@rondom
-DTSTAMP:20261125T015950Z
+DTSTAMP:20261202T015437Z
 DTSTART;TZID=Europe/Amsterdam:20270526T090000
 DTEND;TZID=Europe/Amsterdam:20270526T093000
 SUMMARY:Book by today: MotoGP Dutch TT Assen 2027
@@ -3227,7 +3374,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rondom-extraschicht-2027@rondom
-DTSTAMP:20261125T015950Z
+DTSTAMP:20261202T015437Z
 DTSTART;VALUE=DATE:20270626
 DTEND;VALUE=DATE:20270627
 SUMMARY:ExtraSchicht 2027: Nacht der Industriekultur
@@ -3248,7 +3395,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rondom-extraschicht-2027-onsale@rondom
-DTSTAMP:20261125T015950Z
+DTSTAMP:20261202T015437Z
 DTSTART;TZID=Europe/Amsterdam:20270311T090000
 DTEND;TZID=Europe/Amsterdam:20270311T093000
 SUMMARY:Tickets on sale: ExtraSchicht 2027: Nacht der Industriekultur
@@ -3264,7 +3411,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rondom-garnaalfeesten-oostduinkerke-2027@rondom
-DTSTAMP:20261125T015950Z
+DTSTAMP:20261202T015437Z
 DTSTART;VALUE=DATE:20270626
 DTEND;VALUE=DATE:20270628
 SUMMARY:Garnaalfeesten Oostduinkerke
@@ -3284,7 +3431,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rondom-garnaalfeesten-oostduinkerke-2027-planby@rondom
-DTSTAMP:20261125T015950Z
+DTSTAMP:20261202T015437Z
 DTSTART;TZID=Europe/Amsterdam:20270612T090000
 DTEND;TZID=Europe/Amsterdam:20270612T093000
 SUMMARY:Book by today: Garnaalfeesten Oostduinkerke
@@ -3297,7 +3444,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rondom-nederlandse-veteranendag-2027@rondom
-DTSTAMP:20261125T015950Z
+DTSTAMP:20261202T015437Z
 DTSTART;VALUE=DATE:20270626
 DTEND;VALUE=DATE:20270627
 SUMMARY:Nederlandse Veteranendag 2027
@@ -3317,7 +3464,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rondom-nederlandse-veteranendag-2027-planby@rondom
-DTSTAMP:20261125T015950Z
+DTSTAMP:20261202T015437Z
 DTSTART;TZID=Europe/Amsterdam:20270612T090000
 DTEND;TZID=Europe/Amsterdam:20270612T093000
 SUMMARY:Book by today: Nederlandse Veteranendag 2027
@@ -3331,7 +3478,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rondom-waterloo-commemoration-weekend-2027@rondom
-DTSTAMP:20261125T015950Z
+DTSTAMP:20261202T015437Z
 DTSTART;VALUE=DATE:20270626
 DTEND;VALUE=DATE:20270628
 SUMMARY:Waterloo 1815 Commemoration Weekend 2027 (bivouacs and re-enactme
@@ -3354,7 +3501,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rondom-waterloo-commemoration-weekend-2027-planby@rondom
-DTSTAMP:20261125T015950Z
+DTSTAMP:20261202T015437Z
 DTSTART;TZID=Europe/Amsterdam:20270605T090000
 DTEND;TZID=Europe/Amsterdam:20270605T093000
 SUMMARY:Book by today: Waterloo 1815 Commemoration Weekend 2027 (bivouacs
@@ -3371,7 +3518,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rondom-werchter-boutique-2027@rondom
-DTSTAMP:20261125T015950Z
+DTSTAMP:20261202T015437Z
 DTSTART;VALUE=DATE:20270626
 DTEND;VALUE=DATE:20270627
 SUMMARY:Werchter Boutique 2027
@@ -3391,7 +3538,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rondom-werchter-boutique-2027-planby@rondom
-DTSTAMP:20261125T015950Z
+DTSTAMP:20261202T015437Z
 DTSTART;TZID=Europe/Amsterdam:20270605T090000
 DTEND;TZID=Europe/Amsterdam:20270605T093000
 SUMMARY:Book by today: Werchter Boutique 2027
@@ -3405,7 +3552,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rondom-ommegang-brussels-2027@rondom
-DTSTAMP:20261125T015950Z
+DTSTAMP:20261202T015437Z
 DTSTART;VALUE=DATE:20270630
 DTEND;VALUE=DATE:20270703
 SUMMARY:Ommegang Brussels
@@ -3426,7 +3573,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rondom-ommegang-brussels-2027-planby@rondom
-DTSTAMP:20261125T015950Z
+DTSTAMP:20261202T015437Z
 DTSTART;TZID=Europe/Amsterdam:20270609T090000
 DTEND;TZID=Europe/Amsterdam:20270609T093000
 SUMMARY:Book by today: Ommegang Brussels
@@ -3440,7 +3587,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rondom-les-ardentes-2027@rondom
-DTSTAMP:20261125T015950Z
+DTSTAMP:20261202T015437Z
 DTSTART;VALUE=DATE:20270701
 DTEND;VALUE=DATE:20270705
 SUMMARY:Les Ardentes 2027
@@ -3460,7 +3607,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rondom-les-ardentes-2027-planby@rondom
-DTSTAMP:20261125T015950Z
+DTSTAMP:20261202T015437Z
 DTSTART;TZID=Europe/Amsterdam:20270601T090000
 DTEND;TZID=Europe/Amsterdam:20270601T093000
 SUMMARY:Book by today: Les Ardentes 2027
@@ -3474,7 +3621,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rondom-rock-werchter-2027@rondom
-DTSTAMP:20261125T015950Z
+DTSTAMP:20261202T015437Z
 DTSTART;VALUE=DATE:20270701
 DTEND;VALUE=DATE:20270705
 SUMMARY:Rock Werchter 2027
@@ -3494,7 +3641,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rondom-rock-werchter-2027-planby@rondom
-DTSTAMP:20261125T015950Z
+DTSTAMP:20261202T015437Z
 DTSTART;TZID=Europe/Amsterdam:20270601T090000
 DTEND;TZID=Europe/Amsterdam:20270601T093000
 SUMMARY:Book by today: Rock Werchter 2027
@@ -3508,7 +3655,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rondom-down-the-rabbit-hole-2027@rondom
-DTSTAMP:20261125T015950Z
+DTSTAMP:20261202T015437Z
 DTSTART;VALUE=DATE:20270702
 DTEND;VALUE=DATE:20270705
 SUMMARY:Down The Rabbit Hole 2027
@@ -3528,7 +3675,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rondom-down-the-rabbit-hole-2027-planby@rondom
-DTSTAMP:20261125T015950Z
+DTSTAMP:20261202T015437Z
 DTSTART;TZID=Europe/Amsterdam:20270602T090000
 DTEND;TZID=Europe/Amsterdam:20270602T093000
 SUMMARY:Book by today: Down The Rabbit Hole 2027
@@ -3542,7 +3689,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rondom-summerjam-2027@rondom
-DTSTAMP:20261125T015950Z
+DTSTAMP:20261202T015437Z
 DTSTART;VALUE=DATE:20270702
 DTEND;VALUE=DATE:20270705
 SUMMARY:Summerjam Festival 2027
@@ -3562,7 +3709,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rondom-summerjam-2027-planby@rondom
-DTSTAMP:20261125T015950Z
+DTSTAMP:20261202T015437Z
 DTSTART;TZID=Europe/Amsterdam:20270611T090000
 DTEND;TZID=Europe/Amsterdam:20270611T093000
 SUMMARY:Book by today: Summerjam Festival 2027
@@ -3576,7 +3723,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rondom-rhein-in-flammen-ruedesheim-bingen-2027@rondom
-DTSTAMP:20261125T015950Z
+DTSTAMP:20261202T015437Z
 DTSTART;VALUE=DATE:20270703
 DTEND;VALUE=DATE:20270704
 SUMMARY:Rhein in Flammen Rüdesheim/Bingen 2027
@@ -3598,7 +3745,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rondom-rhein-in-flammen-ruedesheim-bingen-2027-planby@rondom
-DTSTAMP:20261125T015950Z
+DTSTAMP:20261202T015437Z
 DTSTART;TZID=Europe/Amsterdam:20270619T090000
 DTEND;TZID=Europe/Amsterdam:20270619T093000
 SUMMARY:Book by today: Rhein in Flammen Rüdesheim/Bingen 2027
@@ -3613,7 +3760,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rondom-dour-festival-2027@rondom
-DTSTAMP:20261125T015950Z
+DTSTAMP:20261202T015437Z
 DTSTART;VALUE=DATE:20270707
 DTEND;VALUE=DATE:20270712
 SUMMARY:Dour Festival 2027
@@ -3633,7 +3780,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rondom-dour-festival-2027-planby@rondom
-DTSTAMP:20261125T015950Z
+DTSTAMP:20261202T015437Z
 DTSTART;TZID=Europe/Amsterdam:20270616T090000
 DTEND;TZID=Europe/Amsterdam:20270616T093000
 SUMMARY:Book by today: Dour Festival 2027
@@ -3647,7 +3794,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rondom-adac-truck-grand-prix-2027@rondom
-DTSTAMP:20261125T015950Z
+DTSTAMP:20261202T015437Z
 DTSTART;VALUE=DATE:20270709
 DTEND;VALUE=DATE:20270712
 SUMMARY:Int. Shell ADAC Truck Grand Prix 2027
@@ -3668,7 +3815,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rondom-adac-truck-grand-prix-2027-planby@rondom
-DTSTAMP:20261125T015950Z
+DTSTAMP:20261202T015437Z
 DTSTART;TZID=Europe/Amsterdam:20270625T090000
 DTEND;TZID=Europe/Amsterdam:20270625T093000
 SUMMARY:Book by today: Int. Shell ADAC Truck Grand Prix 2027
@@ -3682,7 +3829,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rondom-bospop-2027@rondom
-DTSTAMP:20261125T015950Z
+DTSTAMP:20261202T015437Z
 DTSTART;VALUE=DATE:20270709
 DTEND;VALUE=DATE:20270712
 SUMMARY:Bospop 2027
@@ -3701,7 +3848,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rondom-bospop-2027-planby@rondom
-DTSTAMP:20261125T015950Z
+DTSTAMP:20261202T015437Z
 DTSTART;TZID=Europe/Amsterdam:20270618T090000
 DTEND;TZID=Europe/Amsterdam:20270618T093000
 SUMMARY:Book by today: Bospop 2027
@@ -3715,7 +3862,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rondom-dokomi-2027@rondom
-DTSTAMP:20261125T015950Z
+DTSTAMP:20261202T015437Z
 DTSTART;VALUE=DATE:20270709
 DTEND;VALUE=DATE:20270712
 SUMMARY:DoKomi
@@ -3734,7 +3881,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rondom-dokomi-2027-planby@rondom
-DTSTAMP:20261125T015950Z
+DTSTAMP:20261202T015437Z
 DTSTART;TZID=Europe/Amsterdam:20270609T090000
 DTEND;TZID=Europe/Amsterdam:20270609T093000
 SUMMARY:Book by today: DoKomi
@@ -3748,7 +3895,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rondom-dokomi-duesseldorf-2027@rondom
-DTSTAMP:20261125T015950Z
+DTSTAMP:20261202T015437Z
 DTSTART;VALUE=DATE:20270709
 DTEND;VALUE=DATE:20270712
 SUMMARY:DoKomi 2027 (anime\, manga and Japan expo)
@@ -3768,7 +3915,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rondom-dokomi-duesseldorf-2027-planby@rondom
-DTSTAMP:20261125T015950Z
+DTSTAMP:20261202T015437Z
 DTSTART;TZID=Europe/Amsterdam:20270609T090000
 DTEND;TZID=Europe/Amsterdam:20270609T093000
 SUMMARY:Book by today: DoKomi 2027 (anime\, manga and Japan expo)
@@ -3782,7 +3929,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rondom-north-sea-jazz-2027@rondom
-DTSTAMP:20261125T015950Z
+DTSTAMP:20261202T015437Z
 DTSTART;VALUE=DATE:20270709
 DTEND;VALUE=DATE:20270712
 SUMMARY:NN North Sea Jazz Festival 2027
@@ -3802,7 +3949,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rondom-north-sea-jazz-2027-planby@rondom
-DTSTAMP:20261125T015950Z
+DTSTAMP:20261202T015437Z
 DTSTART;TZID=Europe/Amsterdam:20270618T090000
 DTEND;TZID=Europe/Amsterdam:20270618T093000
 SUMMARY:Book by today: NN North Sea Jazz Festival 2027
@@ -3816,7 +3963,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rondom-fetes-de-gayant-douai-2027@rondom
-DTSTAMP:20261125T015950Z
+DTSTAMP:20261202T015437Z
 DTSTART;VALUE=DATE:20270711
 DTEND;VALUE=DATE:20270714
 SUMMARY:Fêtes de Gayant Douai 2027
@@ -3836,7 +3983,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rondom-fetes-de-gayant-douai-2027-planby@rondom
-DTSTAMP:20261125T015950Z
+DTSTAMP:20261202T015437Z
 DTSTART;TZID=Europe/Amsterdam:20270627T090000
 DTEND;TZID=Europe/Amsterdam:20270627T093000
 SUMMARY:Book by today: Fêtes de Gayant Douai 2027
@@ -3850,7 +3997,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rondom-francofolies-de-spa-2027@rondom
-DTSTAMP:20261125T015950Z
+DTSTAMP:20261202T015437Z
 DTSTART;VALUE=DATE:20270716
 DTEND;VALUE=DATE:20270719
 SUMMARY:Francofolies de Spa 2027
@@ -3870,7 +4017,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rondom-francofolies-de-spa-2027-planby@rondom
-DTSTAMP:20261125T015950Z
+DTSTAMP:20261202T015437Z
 DTSTART;TZID=Europe/Amsterdam:20270625T090000
 DTEND;TZID=Europe/Amsterdam:20270625T093000
 SUMMARY:Book by today: Francofolies de Spa 2027
@@ -3884,7 +4031,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rondom-gentse-feesten-2027@rondom
-DTSTAMP:20261125T015950Z
+DTSTAMP:20261202T015437Z
 DTSTART;VALUE=DATE:20270716
 DTEND;VALUE=DATE:20270726
 SUMMARY:Gentse Feesten 2027
@@ -3904,7 +4051,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rondom-gentse-feesten-2027-planby@rondom
-DTSTAMP:20261125T015950Z
+DTSTAMP:20261202T015437Z
 DTSTART;TZID=Europe/Amsterdam:20270702T090000
 DTEND;TZID=Europe/Amsterdam:20270702T093000
 SUMMARY:Book by today: Gentse Feesten 2027
@@ -3918,7 +4065,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rondom-parookaville-2027@rondom
-DTSTAMP:20261125T015950Z
+DTSTAMP:20261202T015437Z
 DTSTART;VALUE=DATE:20270716
 DTEND;VALUE=DATE:20270719
 SUMMARY:Parookaville 2027
@@ -3938,7 +4085,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rondom-parookaville-2027-planby@rondom
-DTSTAMP:20261125T015950Z
+DTSTAMP:20261202T015437Z
 DTSTART;TZID=Europe/Amsterdam:20270616T090000
 DTEND;TZID=Europe/Amsterdam:20270616T093000
 SUMMARY:Book by today: Parookaville 2027
@@ -3952,7 +4099,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rondom-rheinkirmes-duesseldorf-2027@rondom
-DTSTAMP:20261125T015950Z
+DTSTAMP:20261202T015437Z
 DTSTART;VALUE=DATE:20270716
 DTEND;VALUE=DATE:20270726
 SUMMARY:Rheinkirmes Düsseldorf 2027 (Grösste Kirmes am Rhein)
@@ -3975,7 +4122,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rondom-rheinkirmes-duesseldorf-2027-planby@rondom
-DTSTAMP:20261125T015950Z
+DTSTAMP:20261202T015437Z
 DTSTART;TZID=Europe/Amsterdam:20270702T090000
 DTEND;TZID=Europe/Amsterdam:20270702T093000
 SUMMARY:Book by today: Rheinkirmes Düsseldorf 2027 (Grösste Kirmes am Rhe
@@ -3993,7 +4140,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rondom-tilburgse-kermis-2027@rondom
-DTSTAMP:20261125T015950Z
+DTSTAMP:20261202T015437Z
 DTSTART;VALUE=DATE:20270716
 DTEND;VALUE=DATE:20270726
 SUMMARY:Tilburgse Kermis 2027
@@ -4013,7 +4160,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rondom-tilburgse-kermis-2027-planby@rondom
-DTSTAMP:20261125T015950Z
+DTSTAMP:20261202T015437Z
 DTSTART;TZID=Europe/Amsterdam:20270702T090000
 DTEND;TZID=Europe/Amsterdam:20270702T093000
 SUMMARY:Book by today: Tilburgse Kermis 2027
@@ -4027,7 +4174,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rondom-tomorrowland-2027@rondom
-DTSTAMP:20261125T015950Z
+DTSTAMP:20261202T015437Z
 DTSTART;VALUE=DATE:20270716
 DTEND;VALUE=DATE:20270726
 SUMMARY:Tomorrowland 2027
@@ -4047,7 +4194,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rondom-tomorrowland-2027-planby@rondom
-DTSTAMP:20261125T015950Z
+DTSTAMP:20261202T015437Z
 DTSTART;TZID=Europe/Amsterdam:20270616T090000
 DTEND;TZID=Europe/Amsterdam:20270616T093000
 SUMMARY:Book by today: Tomorrowland 2027
@@ -4061,7 +4208,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rondom-vierdaagsefeesten-nijmegen-2027@rondom
-DTSTAMP:20261125T015950Z
+DTSTAMP:20261202T015437Z
 DTSTART;VALUE=DATE:20270717
 DTEND;VALUE=DATE:20270724
 SUMMARY:Vierdaagsefeesten Nijmegen
@@ -4081,7 +4228,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rondom-vierdaagsefeesten-nijmegen-2027-planby@rondom
-DTSTAMP:20261125T015950Z
+DTSTAMP:20261202T015437Z
 DTSTART;TZID=Europe/Amsterdam:20270703T090000
 DTEND;TZID=Europe/Amsterdam:20270703T093000
 SUMMARY:Book by today: Vierdaagsefeesten Nijmegen
@@ -4094,7 +4241,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rondom-vierdaagse-nijmegen-2027@rondom
-DTSTAMP:20261125T015950Z
+DTSTAMP:20261202T015437Z
 DTSTART;VALUE=DATE:20270720
 DTEND;VALUE=DATE:20270724
 SUMMARY:Nijmeegse Vierdaagse 2027 (109th Four Days Marches)
@@ -4115,7 +4262,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rondom-vierdaagse-nijmegen-2027-planby@rondom
-DTSTAMP:20261125T015950Z
+DTSTAMP:20261202T015437Z
 DTSTART;TZID=Europe/Amsterdam:20270620T090000
 DTEND;TZID=Europe/Amsterdam:20270620T093000
 SUMMARY:Book by today: Nijmeegse Vierdaagse 2027 (109th Four Days Marches
@@ -4131,7 +4278,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rondom-belgian-national-day-brussels-2027@rondom
-DTSTAMP:20261125T015950Z
+DTSTAMP:20261202T015437Z
 DTSTART;VALUE=DATE:20270721
 DTEND;VALUE=DATE:20270722
 SUMMARY:Belgian National Day Parade and Fireworks\, Brussels 2027
@@ -4153,7 +4300,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rondom-belgian-national-day-brussels-2027-planby@rondom
-DTSTAMP:20261125T015950Z
+DTSTAMP:20261202T015437Z
 DTSTART;TZID=Europe/Amsterdam:20270707T090000
 DTEND;TZID=Europe/Amsterdam:20270707T093000
 SUMMARY:Book by today: Belgian National Day Parade and Fireworks\, Brusse
@@ -4168,7 +4315,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rondom-f1-belgian-grand-prix-2027@rondom
-DTSTAMP:20261125T015950Z
+DTSTAMP:20261202T015437Z
 DTSTART;VALUE=DATE:20270723
 DTEND;VALUE=DATE:20270726
 SUMMARY:Formula 1 Belgian Grand Prix 2027
@@ -4189,7 +4336,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rondom-f1-belgian-grand-prix-2027-planby@rondom
-DTSTAMP:20261125T015950Z
+DTSTAMP:20261202T015437Z
 DTSTART;TZID=Europe/Amsterdam:20270623T090000
 DTEND;TZID=Europe/Amsterdam:20270623T093000
 SUMMARY:Book by today: Formula 1 Belgian Grand Prix 2027
@@ -4204,7 +4351,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rondom-foire-de-libramont-2027@rondom
-DTSTAMP:20261125T015950Z
+DTSTAMP:20261202T015437Z
 DTSTART;VALUE=DATE:20270723
 DTEND;VALUE=DATE:20270727
 SUMMARY:Foire de Libramont 2027
@@ -4225,7 +4372,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rondom-foire-de-libramont-2027-planby@rondom
-DTSTAMP:20261125T015950Z
+DTSTAMP:20261202T015437Z
 DTSTART;TZID=Europe/Amsterdam:20270709T090000
 DTEND;TZID=Europe/Amsterdam:20270709T093000
 SUMMARY:Book by today: Foire de Libramont 2027
@@ -4239,7 +4386,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rondom-solar-weekend-2027@rondom
-DTSTAMP:20261125T015950Z
+DTSTAMP:20261202T015437Z
 DTSTART;VALUE=DATE:20270729
 DTEND;VALUE=DATE:20270802
 SUMMARY:Solar Weekend Festival 2027
@@ -4259,7 +4406,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rondom-solar-weekend-2027-planby@rondom
-DTSTAMP:20261125T015950Z
+DTSTAMP:20261202T015437Z
 DTSTART;TZID=Europe/Amsterdam:20270629T090000
 DTEND;TZID=Europe/Amsterdam:20270629T093000
 SUMMARY:Book by today: Solar Weekend Festival 2027
@@ -4273,7 +4420,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rondom-koelner-lichter-2027@rondom
-DTSTAMP:20261125T015950Z
+DTSTAMP:20261202T015437Z
 DTSTART;VALUE=DATE:20270731
 DTEND;VALUE=DATE:20270801
 SUMMARY:Kölner Lichter 2027
@@ -4294,7 +4441,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rondom-koelner-lichter-2027-planby@rondom
-DTSTAMP:20261125T015950Z
+DTSTAMP:20261202T015437Z
 DTSTART;TZID=Europe/Amsterdam:20270710T090000
 DTEND;TZID=Europe/Amsterdam:20270710T093000
 SUMMARY:Book by today: Kölner Lichter 2027
@@ -4308,7 +4455,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rondom-cranger-kirmes-2027@rondom
-DTSTAMP:20261125T015950Z
+DTSTAMP:20261202T015437Z
 DTSTART;VALUE=DATE:20270805
 DTEND;VALUE=DATE:20270816
 SUMMARY:Cranger Kirmes Herne 2027
@@ -4329,7 +4476,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rondom-cranger-kirmes-2027-planby@rondom
-DTSTAMP:20261125T015950Z
+DTSTAMP:20261202T015437Z
 DTSTART;TZID=Europe/Amsterdam:20270722T090000
 DTEND;TZID=Europe/Amsterdam:20270722T093000
 SUMMARY:Book by today: Cranger Kirmes Herne 2027
@@ -4343,7 +4490,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rondom-theaterfestival-boulevard-2027@rondom
-DTSTAMP:20261125T015950Z
+DTSTAMP:20261202T015437Z
 DTSTART;VALUE=DATE:20270805
 DTEND;VALUE=DATE:20270816
 SUMMARY:Theaterfestival Boulevard 2027
@@ -4364,7 +4511,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rondom-theaterfestival-boulevard-2027-planby@rondom
-DTSTAMP:20261125T015950Z
+DTSTAMP:20261202T015437Z
 DTSTART;TZID=Europe/Amsterdam:20270722T090000
 DTEND;TZID=Europe/Amsterdam:20270722T093000
 SUMMARY:Book by today: Theaterfestival Boulevard 2027
@@ -4378,7 +4525,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rondom-ronquieres-festival-2027@rondom
-DTSTAMP:20261125T015950Z
+DTSTAMP:20261202T015437Z
 DTSTART;VALUE=DATE:20270806
 DTEND;VALUE=DATE:20270809
 SUMMARY:Ronquières Festival 2027
@@ -4398,7 +4545,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rondom-ronquieres-festival-2027-planby@rondom
-DTSTAMP:20261125T015950Z
+DTSTAMP:20261202T015437Z
 DTSTART;TZID=Europe/Amsterdam:20270716T090000
 DTEND;TZID=Europe/Amsterdam:20270716T093000
 SUMMARY:Book by today: Ronquières Festival 2027
@@ -4412,7 +4559,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rondom-pride-amsterdam-canal-parade-2027@rondom
-DTSTAMP:20261125T015950Z
+DTSTAMP:20261202T015437Z
 DTSTART;VALUE=DATE:20270807
 DTEND;VALUE=DATE:20270808
 SUMMARY:Pride Amsterdam Canal Parade
@@ -4431,7 +4578,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rondom-pride-amsterdam-canal-parade-2027-planby@rondom
-DTSTAMP:20261125T015950Z
+DTSTAMP:20261202T015437Z
 DTSTART;TZID=Europe/Amsterdam:20270724T090000
 DTEND;TZID=Europe/Amsterdam:20270724T093000
 SUMMARY:Book by today: Pride Amsterdam Canal Parade
@@ -4444,7 +4591,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rondom-antwerp-pride-2027@rondom
-DTSTAMP:20261125T015950Z
+DTSTAMP:20261202T015437Z
 DTSTART;VALUE=DATE:20270811
 DTEND;VALUE=DATE:20270816
 SUMMARY:Antwerp Pride 2027
@@ -4465,7 +4612,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rondom-antwerp-pride-2027-planby@rondom
-DTSTAMP:20261125T015950Z
+DTSTAMP:20261202T015437Z
 DTSTART;TZID=Europe/Amsterdam:20270728T090000
 DTEND;TZID=Europe/Amsterdam:20270728T093000
 SUMMARY:Book by today: Antwerp Pride 2027
@@ -4479,7 +4626,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rondom-rheingauer-weinwoche-2027@rondom
-DTSTAMP:20261125T015950Z
+DTSTAMP:20261202T015437Z
 DTSTART;VALUE=DATE:20270813
 DTEND;VALUE=DATE:20270823
 SUMMARY:Rheingauer Weinwoche
@@ -4501,7 +4648,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rondom-rheingauer-weinwoche-2027-planby@rondom
-DTSTAMP:20261125T015950Z
+DTSTAMP:20261202T015437Z
 DTSTART;TZID=Europe/Amsterdam:20270730T090000
 DTEND;TZID=Europe/Amsterdam:20270730T093000
 SUMMARY:Book by today: Rheingauer Weinwoche
@@ -4515,7 +4662,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rondom-rhein-in-flammen-koblenz-2027@rondom
-DTSTAMP:20261125T015950Z
+DTSTAMP:20261202T015437Z
 DTSTART;VALUE=DATE:20270814
 DTEND;VALUE=DATE:20270815
 SUMMARY:Rhein in Flammen Koblenz 2027
@@ -4537,7 +4684,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rondom-rhein-in-flammen-koblenz-2027-planby@rondom
-DTSTAMP:20261125T015950Z
+DTSTAMP:20261202T015437Z
 DTSTART;TZID=Europe/Amsterdam:20270724T090000
 DTEND;TZID=Europe/Amsterdam:20270724T093000
 SUMMARY:Book by today: Rhein in Flammen Koblenz 2027
@@ -4552,7 +4699,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rondom-pukkelpop-2027@rondom
-DTSTAMP:20261125T015950Z
+DTSTAMP:20261202T015437Z
 DTSTART;VALUE=DATE:20270819
 DTEND;VALUE=DATE:20270823
 SUMMARY:Pukkelpop 2027
@@ -4572,7 +4719,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rondom-pukkelpop-2027-planby@rondom
-DTSTAMP:20261125T015950Z
+DTSTAMP:20261202T015437Z
 DTSTART;TZID=Europe/Amsterdam:20270720T090000
 DTEND;TZID=Europe/Amsterdam:20270720T093000
 SUMMARY:Book by today: Pukkelpop 2027
@@ -4586,7 +4733,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rondom-bollekesfeest-antwerp-2027@rondom
-DTSTAMP:20261125T015950Z
+DTSTAMP:20261202T015437Z
 DTSTART;VALUE=DATE:20270820
 DTEND;VALUE=DATE:20270823
 SUMMARY:Bollekesfeest Antwerp 2027
@@ -4605,7 +4752,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rondom-bollekesfeest-antwerp-2027-planby@rondom
-DTSTAMP:20261125T015950Z
+DTSTAMP:20261202T015437Z
 DTSTART;TZID=Europe/Amsterdam:20270806T090000
 DTEND;TZID=Europe/Amsterdam:20270806T093000
 SUMMARY:Book by today: Bollekesfeest Antwerp 2027
@@ -4618,7 +4765,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rondom-knokke-heist-vuurwerkfestival-2027@rondom
-DTSTAMP:20261125T015950Z
+DTSTAMP:20261202T015437Z
 DTSTART;VALUE=DATE:20270820
 DTEND;VALUE=DATE:20270830
 SUMMARY:International Fireworks Festival Knokke-Heist 2027
@@ -4640,7 +4787,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rondom-knokke-heist-vuurwerkfestival-2027-planby@rondom
-DTSTAMP:20261125T015950Z
+DTSTAMP:20261202T015437Z
 DTSTART;TZID=Europe/Amsterdam:20270806T090000
 DTEND;TZID=Europe/Amsterdam:20270806T093000
 SUMMARY:Book by today: International Fireworks Festival Knokke-Heist 2027
@@ -4657,7 +4804,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rondom-lowlands-2027@rondom
-DTSTAMP:20261125T015950Z
+DTSTAMP:20261202T015437Z
 DTSTART;VALUE=DATE:20270820
 DTEND;VALUE=DATE:20270823
 SUMMARY:Lowlands 2027
@@ -4677,7 +4824,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rondom-lowlands-2027-planby@rondom
-DTSTAMP:20261125T015950Z
+DTSTAMP:20261202T015437Z
 DTSTART;TZID=Europe/Amsterdam:20270721T090000
 DTEND;TZID=Europe/Amsterdam:20270721T093000
 SUMMARY:Book by today: Lowlands 2027
@@ -4691,7 +4838,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rondom-schueberfouer-luxembourg-2027@rondom
-DTSTAMP:20261125T015950Z
+DTSTAMP:20261202T015437Z
 DTSTART;VALUE=DATE:20270820
 DTEND;VALUE=DATE:20270909
 SUMMARY:Schueberfouer Luxembourg 2027
@@ -4711,7 +4858,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rondom-schueberfouer-luxembourg-2027-planby@rondom
-DTSTAMP:20261125T015950Z
+DTSTAMP:20261202T015437Z
 DTSTART;TZID=Europe/Amsterdam:20270806T090000
 DTEND;TZID=Europe/Amsterdam:20270806T093000
 SUMMARY:Book by today: Schueberfouer Luxembourg 2027
@@ -4725,7 +4872,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rondom-ducasse-d-ath-2027@rondom
-DTSTAMP:20261125T015950Z
+DTSTAMP:20261202T015437Z
 DTSTART;VALUE=DATE:20270821
 DTEND;VALUE=DATE:20270824
 SUMMARY:Ducasse d'Ath 2027
@@ -4745,7 +4892,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rondom-ducasse-d-ath-2027-planby@rondom
-DTSTAMP:20261125T015950Z
+DTSTAMP:20261202T015437Z
 DTSTART;TZID=Europe/Amsterdam:20270807T090000
 DTEND;TZID=Europe/Amsterdam:20270807T093000
 SUMMARY:Book by today: Ducasse d'Ath 2027
@@ -4759,7 +4906,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rondom-mosseldag-yerseke-2027@rondom
-DTSTAMP:20261125T015950Z
+DTSTAMP:20261202T015437Z
 DTSTART;VALUE=DATE:20270821
 DTEND;VALUE=DATE:20270822
 SUMMARY:Mosseldag Yerseke
@@ -4778,7 +4925,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rondom-mosseldag-yerseke-2027-planby@rondom
-DTSTAMP:20261125T015950Z
+DTSTAMP:20261202T015437Z
 DTSTART;TZID=Europe/Amsterdam:20270807T090000
 DTEND;TZID=Europe/Amsterdam:20270807T093000
 SUMMARY:Book by today: Mosseldag Yerseke
@@ -4791,7 +4938,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rondom-gamescom-2027@rondom
-DTSTAMP:20261125T015950Z
+DTSTAMP:20261202T015437Z
 DTSTART;VALUE=DATE:20270823
 DTEND;VALUE=DATE:20270830
 SUMMARY:gamescom
@@ -4811,7 +4958,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rondom-gamescom-2027-planby@rondom
-DTSTAMP:20261125T015950Z
+DTSTAMP:20261202T015437Z
 DTSTART;TZID=Europe/Amsterdam:20270724T090000
 DTEND;TZID=Europe/Amsterdam:20270724T093000
 SUMMARY:Book by today: gamescom
@@ -4826,7 +4973,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rondom-ballonfiesta-barneveld-2027@rondom
-DTSTAMP:20261125T015950Z
+DTSTAMP:20261202T015437Z
 DTSTART;VALUE=DATE:20270825
 DTEND;VALUE=DATE:20270829
 SUMMARY:Ballonfiësta Barneveld 2027
@@ -4847,7 +4994,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rondom-ballonfiesta-barneveld-2027-planby@rondom
-DTSTAMP:20261125T015950Z
+DTSTAMP:20261202T015437Z
 DTSTART;TZID=Europe/Amsterdam:20270811T090000
 DTEND;TZID=Europe/Amsterdam:20270811T093000
 SUMMARY:Book by today: Ballonfiësta Barneveld 2027
@@ -4861,7 +5008,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rondom-mainzer-weinmarkt-2027@rondom
-DTSTAMP:20261125T015950Z
+DTSTAMP:20261202T015437Z
 DTSTART;VALUE=DATE:20270826
 DTEND;VALUE=DATE:20270906
 SUMMARY:Mainzer Weinmarkt
@@ -4880,7 +5027,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rondom-mainzer-weinmarkt-2027-planby@rondom
-DTSTAMP:20261125T015950Z
+DTSTAMP:20261202T015437Z
 DTSTART;TZID=Europe/Amsterdam:20270812T090000
 DTEND;TZID=Europe/Amsterdam:20270812T093000
 SUMMARY:Book by today: Mainzer Weinmarkt
@@ -4893,7 +5040,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rondom-preuvenemint-maastricht-2027@rondom
-DTSTAMP:20261125T015950Z
+DTSTAMP:20261202T015437Z
 DTSTART;VALUE=DATE:20270826
 DTEND;VALUE=DATE:20270830
 SUMMARY:'t Preuvenemint Maastricht
@@ -4912,7 +5059,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rondom-preuvenemint-maastricht-2027-planby@rondom
-DTSTAMP:20261125T015950Z
+DTSTAMP:20261202T015437Z
 DTSTART;TZID=Europe/Amsterdam:20270812T090000
 DTEND;TZID=Europe/Amsterdam:20270812T093000
 SUMMARY:Book by today: 't Preuvenemint Maastricht
@@ -4925,7 +5072,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rondom-cultura-nova-heerlen-2027@rondom
-DTSTAMP:20261125T015950Z
+DTSTAMP:20261202T015437Z
 DTSTART;VALUE=DATE:20270827
 DTEND;VALUE=DATE:20270906
 SUMMARY:Cultura Nova 2027
@@ -4946,7 +5093,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rondom-cultura-nova-heerlen-2027-planby@rondom
-DTSTAMP:20261125T015950Z
+DTSTAMP:20261202T015437Z
 DTSTART;TZID=Europe/Amsterdam:20270813T090000
 DTEND;TZID=Europe/Amsterdam:20270813T093000
 SUMMARY:Book by today: Cultura Nova 2027
@@ -4960,7 +5107,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rondom-soesterberg-zomeroffensief-2027@rondom
-DTSTAMP:20261125T015950Z
+DTSTAMP:20261202T015437Z
 DTSTART;VALUE=DATE:20270828
 DTEND;VALUE=DATE:20270830
 SUMMARY:Soesterberg Zomeroffensief 2027
@@ -4981,7 +5128,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rondom-soesterberg-zomeroffensief-2027-planby@rondom
-DTSTAMP:20261125T015950Z
+DTSTAMP:20261202T015437Z
 DTSTART;TZID=Europe/Amsterdam:20270814T090000
 DTEND;TZID=Europe/Amsterdam:20270814T093000
 SUMMARY:Book by today: Soesterberg Zomeroffensief 2027
@@ -4995,7 +5142,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rondom-weinfest-der-mittelmosel-2027@rondom
-DTSTAMP:20261125T015950Z
+DTSTAMP:20261202T015437Z
 DTSTART;VALUE=DATE:20270902
 DTEND;VALUE=DATE:20270907
 SUMMARY:Weinfest der Mittelmosel
@@ -5015,7 +5162,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rondom-weinfest-der-mittelmosel-2027-planby@rondom
-DTSTAMP:20261125T015950Z
+DTSTAMP:20261202T015437Z
 DTSTART;TZID=Europe/Amsterdam:20270819T090000
 DTEND;TZID=Europe/Amsterdam:20270819T093000
 SUMMARY:Book by today: Weinfest der Mittelmosel
@@ -5029,7 +5176,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rondom-belgian-beer-weekend-2027@rondom
-DTSTAMP:20261125T015950Z
+DTSTAMP:20261202T015437Z
 DTSTART;VALUE=DATE:20270903
 DTEND;VALUE=DATE:20270906
 SUMMARY:Belgian Beer Weekend
@@ -5049,7 +5196,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rondom-belgian-beer-weekend-2027-planby@rondom
-DTSTAMP:20261125T015950Z
+DTSTAMP:20261202T015437Z
 DTSTART;TZID=Europe/Amsterdam:20270820T090000
 DTEND;TZID=Europe/Amsterdam:20270820T093000
 SUMMARY:Book by today: Belgian Beer Weekend
@@ -5062,7 +5209,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rondom-vredefeesten-sint-niklaas-2027@rondom
-DTSTAMP:20261125T015950Z
+DTSTAMP:20261202T015437Z
 DTSTART;VALUE=DATE:20270903
 DTEND;VALUE=DATE:20270906
 SUMMARY:Vredefeesten Sint-Niklaas 2027 (balloon festival on the Grote Mar
@@ -5084,7 +5231,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rondom-vredefeesten-sint-niklaas-2027-planby@rondom
-DTSTAMP:20261125T015950Z
+DTSTAMP:20261202T015437Z
 DTSTART;TZID=Europe/Amsterdam:20270820T090000
 DTEND;TZID=Europe/Amsterdam:20270820T093000
 SUMMARY:Book by today: Vredefeesten Sint-Niklaas 2027 (balloon festival o
@@ -5099,7 +5246,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rondom-wereldhavendagen-rotterdam-2027@rondom
-DTSTAMP:20261125T015950Z
+DTSTAMP:20261202T015437Z
 DTSTART;VALUE=DATE:20270903
 DTEND;VALUE=DATE:20270906
 SUMMARY:Wereldhavendagen Rotterdam 2027 (50th World Port Days)
@@ -5121,7 +5268,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rondom-wereldhavendagen-rotterdam-2027-planby@rondom
-DTSTAMP:20261125T015950Z
+DTSTAMP:20261202T015437Z
 DTSTART;TZID=Europe/Amsterdam:20270820T090000
 DTEND;TZID=Europe/Amsterdam:20270820T093000
 SUMMARY:Book by today: Wereldhavendagen Rotterdam 2027 (50th World Port D
@@ -5137,7 +5284,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rondom-airborne-wandeltocht-oosterbeek-2027@rondom
-DTSTAMP:20261125T015950Z
+DTSTAMP:20261202T015437Z
 DTSTART;VALUE=DATE:20270904
 DTEND;VALUE=DATE:20270905
 SUMMARY:80th Airborne Wandeltocht Oosterbeek
@@ -5157,7 +5304,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rondom-airborne-wandeltocht-oosterbeek-2027-onsale@rondom
-DTSTAMP:20261125T015950Z
+DTSTAMP:20261202T015437Z
 DTSTART;TZID=Europe/Amsterdam:20270501T090000
 DTEND;TZID=Europe/Amsterdam:20270501T093000
 SUMMARY:Tickets on sale: 80th Airborne Wandeltocht Oosterbeek
@@ -5171,7 +5318,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rondom-braderie-de-lille-2027@rondom
-DTSTAMP:20261125T015950Z
+DTSTAMP:20261202T015437Z
 DTSTART;VALUE=DATE:20270904
 DTEND;VALUE=DATE:20270906
 SUMMARY:Braderie de Lille
@@ -5191,7 +5338,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rondom-braderie-de-lille-2027-planby@rondom
-DTSTAMP:20261125T015950Z
+DTSTAMP:20261202T015437Z
 DTSTART;TZID=Europe/Amsterdam:20270821T090000
 DTEND;TZID=Europe/Amsterdam:20270821T093000
 SUMMARY:Book by today: Braderie de Lille
@@ -5204,7 +5351,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rondom-tanks-in-town-mons-2027@rondom
-DTSTAMP:20261125T015950Z
+DTSTAMP:20261202T015437Z
 DTSTART;VALUE=DATE:20270904
 DTEND;VALUE=DATE:20270906
 SUMMARY:Tanks in Town Mons 2027
@@ -5223,7 +5370,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rondom-tanks-in-town-mons-2027-planby@rondom
-DTSTAMP:20261125T015950Z
+DTSTAMP:20261202T015437Z
 DTSTART;TZID=Europe/Amsterdam:20270821T090000
 DTEND;TZID=Europe/Amsterdam:20270821T093000
 SUMMARY:Book by today: Tanks in Town Mons 2027
@@ -5236,7 +5383,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rondom-corso-zundert-2027@rondom
-DTSTAMP:20261125T015950Z
+DTSTAMP:20261202T015437Z
 DTSTART;VALUE=DATE:20270905
 DTEND;VALUE=DATE:20270907
 SUMMARY:Corso Zundert 2027
@@ -5256,7 +5403,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rondom-corso-zundert-2027-planby@rondom
-DTSTAMP:20261125T015950Z
+DTSTAMP:20261202T015437Z
 DTSTART;TZID=Europe/Amsterdam:20270806T090000
 DTEND;TZID=Europe/Amsterdam:20270806T093000
 SUMMARY:Book by today: Corso Zundert 2027
@@ -5270,7 +5417,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rondom-nationale-taptoe-2027@rondom
-DTSTAMP:20261125T015950Z
+DTSTAMP:20261202T015437Z
 DTSTART;VALUE=DATE:20270909
 DTEND;VALUE=DATE:20270913
 SUMMARY:Nationale Taptoe 2027
@@ -5290,7 +5437,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rondom-nationale-taptoe-2027-planby@rondom
-DTSTAMP:20261125T015950Z
+DTSTAMP:20261202T015437Z
 DTSTART;TZID=Europe/Amsterdam:20270819T090000
 DTEND;TZID=Europe/Amsterdam:20270819T093000
 SUMMARY:Book by today: Nationale Taptoe 2027
@@ -5305,17 +5452,19 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rondom-duerkheimer-wurstmarkt-2027@rondom
-DTSTAMP:20261125T015950Z
+DTSTAMP:20261202T015437Z
 DTSTART;VALUE=DATE:20270910
 DTEND;VALUE=DATE:20270921
 SUMMARY:Dürkheimer Wurstmarkt
 LOCATION:Brühlwiesen / Wurstmarktplatz\, Bad Dürkheim\, DE
 DESCRIPTION:Two weekends of wine\, rides and fireworks at the largest win
  e festival on earth\, under three hours away in the Pfalz.\nDrive about 
- 185 min from Hoensbroek.\nlow sell-out risk.\nSource: https://www.duerkh
- eimer-wurstmarkt.de/\nOpen in Rondom: https://todonl.vercel.app/#e-duerk
- heimer-wurstmarkt-2027
-URL:https://www.duerkheimer-wurstmarkt.de/
+ 185 min from Hoensbroek.\nlow sell-out risk.\nSource: https://www.bad-du
+ erkheim.de/kultur-tourismus/veranstaltungen-feste/duerkheimer-wurstmarkt
+ /\nOpen in Rondom: https://todonl.vercel.app/#e-duerkheimer-wurstmarkt-2
+ 027
+URL:https://www.bad-duerkheim.de/kultur-tourismus/veranstaltungen-feste/d
+ uerkheimer-wurstmarkt/
 GEO:49.4625;8.1707
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -5325,11 +5474,12 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rondom-duerkheimer-wurstmarkt-2027-planby@rondom
-DTSTAMP:20261125T015950Z
+DTSTAMP:20261202T015437Z
 DTSTART;TZID=Europe/Amsterdam:20270827T090000
 DTEND;TZID=Europe/Amsterdam:20270827T093000
 SUMMARY:Book by today: Dürkheimer Wurstmarkt
-DESCRIPTION:low sell-out risk. https://www.duerkheimer-wurstmarkt.de/
+DESCRIPTION:low sell-out risk. https://www.bad-duerkheim.de/kultur-touris
+ mus/veranstaltungen-feste/duerkheimer-wurstmarkt/
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Book today: Dürkheimer Wurstmarkt
@@ -5338,7 +5488,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rondom-puetzchens-markt-bonn-2027@rondom
-DTSTAMP:20261125T015950Z
+DTSTAMP:20261202T015437Z
 DTSTART;VALUE=DATE:20270910
 DTEND;VALUE=DATE:20270915
 SUMMARY:Pützchens Markt Bonn 2027
@@ -5361,7 +5511,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rondom-puetzchens-markt-bonn-2027-planby@rondom
-DTSTAMP:20261125T015950Z
+DTSTAMP:20261202T015437Z
 DTSTART;TZID=Europe/Amsterdam:20270827T090000
 DTEND;TZID=Europe/Amsterdam:20270827T093000
 SUMMARY:Book by today: Pützchens Markt Bonn 2027
@@ -5377,7 +5527,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rondom-brugs-bierfestival-2027@rondom
-DTSTAMP:20261125T015950Z
+DTSTAMP:20261202T015437Z
 DTSTART;VALUE=DATE:20270911
 DTEND;VALUE=DATE:20270913
 SUMMARY:Brugs Bierfestival
@@ -5397,7 +5547,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rondom-brugs-bierfestival-2027-planby@rondom
-DTSTAMP:20261125T015950Z
+DTSTAMP:20261202T015437Z
 DTSTART;TZID=Europe/Amsterdam:20270821T090000
 DTEND;TZID=Europe/Amsterdam:20270821T093000
 SUMMARY:Book by today: Brugs Bierfestival
@@ -5410,7 +5560,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rondom-rhein-in-flammen-oberwesel-2027@rondom
-DTSTAMP:20261125T015950Z
+DTSTAMP:20261202T015437Z
 DTSTART;VALUE=DATE:20270911
 DTEND;VALUE=DATE:20270912
 SUMMARY:Rhein in Flammen Oberwesel 2027
@@ -5431,7 +5581,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rondom-rhein-in-flammen-oberwesel-2027-planby@rondom
-DTSTAMP:20261125T015950Z
+DTSTAMP:20261202T015437Z
 DTSTART;TZID=Europe/Amsterdam:20270828T090000
 DTEND;TZID=Europe/Amsterdam:20270828T093000
 SUMMARY:Book by today: Rhein in Flammen Oberwesel 2027
@@ -5446,7 +5596,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rondom-sanicole-airshow-2027@rondom
-DTSTAMP:20261125T015950Z
+DTSTAMP:20261202T015437Z
 DTSTART;VALUE=DATE:20270911
 DTEND;VALUE=DATE:20270913
 SUMMARY:International Sanicole Airshow 2027
@@ -5467,7 +5617,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rondom-sanicole-airshow-2027-planby@rondom
-DTSTAMP:20261125T015950Z
+DTSTAMP:20261202T015437Z
 DTSTART;TZID=Europe/Amsterdam:20270821T090000
 DTEND;TZID=Europe/Amsterdam:20270821T093000
 SUMMARY:Book by today: International Sanicole Airshow 2027
@@ -5481,7 +5631,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rondom-bridge-to-liberation-arnhem-2027@rondom
-DTSTAMP:20261125T015950Z
+DTSTAMP:20261202T015437Z
 DTSTART;VALUE=DATE:20270917
 DTEND;VALUE=DATE:20270918
 SUMMARY:Bridge to Liberation Experience 2027
@@ -5501,7 +5651,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rondom-bridge-to-liberation-arnhem-2027-planby@rondom
-DTSTAMP:20261125T015950Z
+DTSTAMP:20261202T015437Z
 DTSTART;TZID=Europe/Amsterdam:20270903T090000
 DTEND;TZID=Europe/Amsterdam:20270903T093000
 SUMMARY:Book by today: Bridge to Liberation Experience 2027
@@ -5514,7 +5664,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rondom-fetes-de-wallonie-namur-2027@rondom
-DTSTAMP:20261125T015950Z
+DTSTAMP:20261202T015437Z
 DTSTART;VALUE=DATE:20270917
 DTEND;VALUE=DATE:20270920
 SUMMARY:Fêtes de Wallonie Namur 2027
@@ -5534,7 +5684,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rondom-fetes-de-wallonie-namur-2027-planby@rondom
-DTSTAMP:20261125T015950Z
+DTSTAMP:20261202T015437Z
 DTSTART;TZID=Europe/Amsterdam:20270903T090000
 DTEND;TZID=Europe/Amsterdam:20270903T093000
 SUMMARY:Book by today: Fêtes de Wallonie Namur 2027
@@ -5548,7 +5698,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rondom-airborne-luchtlandingen-ginkelse-heide-2027@rondom
-DTSTAMP:20261125T015950Z
+DTSTAMP:20261202T015437Z
 DTSTART;VALUE=DATE:20270918
 DTEND;VALUE=DATE:20270919
 SUMMARY:Airborne Luchtlandingen en Herdenking Ginkelse Heide 2027
@@ -5569,7 +5719,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rondom-airborne-luchtlandingen-ginkelse-heide-2027-planby@rondom
-DTSTAMP:20261125T015950Z
+DTSTAMP:20261202T015437Z
 DTSTART;TZID=Europe/Amsterdam:20270904T090000
 DTEND;TZID=Europe/Amsterdam:20270904T093000
 SUMMARY:Book by today: Airborne Luchtlandingen en Herdenking Ginkelse Hei
@@ -5584,7 +5734,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rondom-lichtjesroute-eindhoven-2027@rondom
-DTSTAMP:20261125T015950Z
+DTSTAMP:20261202T015437Z
 DTSTART;VALUE=DATE:20270918
 DTEND;VALUE=DATE:20270919
 SUMMARY:Ongoing: Lichtjesroute Eindhoven 2027 (until Sun 10 Oct)
@@ -5599,7 +5749,7 @@ GEO:51.4416;5.4697
 END:VEVENT
 BEGIN:VEVENT
 UID:rondom-lichtjesroute-eindhoven-2027-planby@rondom
-DTSTAMP:20261125T015950Z
+DTSTAMP:20261202T015437Z
 DTSTART;TZID=Europe/Amsterdam:20270904T090000
 DTEND;TZID=Europe/Amsterdam:20270904T093000
 SUMMARY:Book by today: Lichtjesroute Eindhoven 2027
@@ -5613,7 +5763,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rondom-rhein-in-flammen-st-goar-2027@rondom
-DTSTAMP:20261125T015950Z
+DTSTAMP:20261202T015437Z
 DTSTART;VALUE=DATE:20270918
 DTEND;VALUE=DATE:20270919
 SUMMARY:Rhein in Flammen St. Goar/St. Goarshausen 2027
@@ -5635,7 +5785,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rondom-rhein-in-flammen-st-goar-2027-planby@rondom
-DTSTAMP:20261125T015950Z
+DTSTAMP:20261202T015437Z
 DTSTART;TZID=Europe/Amsterdam:20270904T090000
 DTEND;TZID=Europe/Amsterdam:20270904T093000
 SUMMARY:Book by today: Rhein in Flammen St. Goar/St. Goarshausen 2027
@@ -5650,7 +5800,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rondom-prinsjesdag-2027@rondom
-DTSTAMP:20261125T015950Z
+DTSTAMP:20261202T015437Z
 DTSTART;VALUE=DATE:20270921
 DTEND;VALUE=DATE:20270922
 SUMMARY:Prinsjesdag
@@ -5670,7 +5820,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rondom-prinsjesdag-2027-planby@rondom
-DTSTAMP:20261125T015950Z
+DTSTAMP:20261202T015437Z
 DTSTART;TZID=Europe/Amsterdam:20270907T090000
 DTEND;TZID=Europe/Amsterdam:20270907T093000
 SUMMARY:Book by today: Prinsjesdag
@@ -5684,7 +5834,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rondom-weekend-van-de-wetenschap-maastricht-2027@rondom
-DTSTAMP:20261125T015950Z
+DTSTAMP:20261202T015437Z
 DTSTART;VALUE=DATE:20271002
 DTEND;VALUE=DATE:20271003
 SUMMARY:Weekend van de Wetenschap 2027\, Maastricht University
@@ -5707,7 +5857,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rondom-weekend-van-de-wetenschap-maastricht-2027-planby@rondom
-DTSTAMP:20261125T015950Z
+DTSTAMP:20261202T015437Z
 DTSTART;TZID=Europe/Amsterdam:20270918T090000
 DTEND;TZID=Europe/Amsterdam:20270918T093000
 SUMMARY:Book by today: Weekend van de Wetenschap 2027\, Maastricht Univer
@@ -5723,7 +5873,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rondom-frankfurter-buchmesse-2027@rondom
-DTSTAMP:20261125T015950Z
+DTSTAMP:20261202T015437Z
 DTSTART;VALUE=DATE:20271009
 DTEND;VALUE=DATE:20271011
 SUMMARY:Frankfurter Buchmesse 2027\, public weekend (Guest of Honour Chil
@@ -5745,7 +5895,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rondom-frankfurter-buchmesse-2027-planby@rondom
-DTSTAMP:20261125T015950Z
+DTSTAMP:20261202T015437Z
 DTSTART;TZID=Europe/Amsterdam:20270925T090000
 DTEND;TZID=Europe/Amsterdam:20270925T093000
 SUMMARY:Book by today: Frankfurter Buchmesse 2027\, public weekend (Guest
@@ -5761,7 +5911,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rondom-kmska-rubens-and-the-world-2027@rondom
-DTSTAMP:20261125T015950Z
+DTSTAMP:20261202T015437Z
 DTSTART;VALUE=DATE:20271009
 DTEND;VALUE=DATE:20271010
 SUMMARY:Ongoing: Rubens and the World (KMSKA\, Rubens 450) (until Sun 16 
@@ -5776,7 +5926,7 @@ GEO:51.2093;4.394
 END:VEVENT
 BEGIN:VEVENT
 UID:rondom-kmska-rubens-and-the-world-2027-planby@rondom
-DTSTAMP:20261125T015950Z
+DTSTAMP:20261202T015437Z
 DTSTART;TZID=Europe/Amsterdam:20270918T090000
 DTEND;TZID=Europe/Amsterdam:20270918T093000
 SUMMARY:Book by today: Rubens and the World (KMSKA\, Rubens 450)
@@ -5790,7 +5940,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rondom-motocross-of-nations-assen-2027@rondom
-DTSTAMP:20261125T015950Z
+DTSTAMP:20261202T015437Z
 DTSTART;VALUE=DATE:20271009
 DTEND;VALUE=DATE:20271011
 SUMMARY:Monster Energy FIM Motocross of Nations 2027 Assen
@@ -5811,7 +5961,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rondom-motocross-of-nations-assen-2027-planby@rondom
-DTSTAMP:20261125T015950Z
+DTSTAMP:20261202T015437Z
 DTSTART;TZID=Europe/Amsterdam:20270918T090000
 DTEND;TZID=Europe/Amsterdam:20270918T093000
 SUMMARY:Book by today: Monster Energy FIM Motocross of Nations 2027 Assen
@@ -5827,7 +5977,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rondom-festival-film-italien-villerupt-2027@rondom
-DTSTAMP:20261125T015950Z
+DTSTAMP:20261202T015437Z
 DTSTART;VALUE=DATE:20271022
 DTEND;VALUE=DATE:20271108
 SUMMARY:Festival du Film Italien de Villerupt
@@ -5848,7 +5998,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rondom-festival-film-italien-villerupt-2027-planby@rondom
-DTSTAMP:20261125T015950Z
+DTSTAMP:20261202T015437Z
 DTSTART;TZID=Europe/Amsterdam:20271008T090000
 DTEND;TZID=Europe/Amsterdam:20271008T093000
 SUMMARY:Book by today: Festival du Film Italien de Villerupt
@@ -5862,7 +6012,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rondom-jan-van-eyck-open-studios-2027@rondom
-DTSTAMP:20261125T015950Z
+DTSTAMP:20261202T015437Z
 DTSTART;VALUE=DATE:20271022
 DTEND;VALUE=DATE:20271025
 SUMMARY:Jan van Eyck Academie Open Studios 2027
@@ -5882,7 +6032,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rondom-jan-van-eyck-open-studios-2027-planby@rondom
-DTSTAMP:20261125T015950Z
+DTSTAMP:20261202T015437Z
 DTSTART;TZID=Europe/Amsterdam:20271008T090000
 DTEND;TZID=Europe/Amsterdam:20271008T093000
 SUMMARY:Book by today: Jan van Eyck Academie Open Studios 2027
@@ -5897,7 +6047,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rondom-kunstsammlung-atelier-fernand-leger-2027@rondom
-DTSTAMP:20261125T015950Z
+DTSTAMP:20261202T015437Z
 DTSTART;VALUE=DATE:20271023
 DTEND;VALUE=DATE:20271024
 SUMMARY:Ongoing: Atelier Fernand Léger (Kunstsammlung NRW) (until Sat 25 
@@ -5912,7 +6062,7 @@ GEO:51.227;6.7733
 END:VEVENT
 BEGIN:VEVENT
 UID:rondom-kunstsammlung-atelier-fernand-leger-2027-planby@rondom
-DTSTAMP:20261125T015950Z
+DTSTAMP:20261202T015437Z
 DTSTART;TZID=Europe/Amsterdam:20271008T090000
 DTEND;TZID=Europe/Amsterdam:20271008T093000
 SUMMARY:Book by today: Atelier Fernand Léger (Kunstsammlung NRW)
@@ -5926,7 +6076,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rondom-dae-graduation-show-2027@rondom
-DTSTAMP:20261125T015950Z
+DTSTAMP:20261202T015437Z
 DTSTART;VALUE=DATE:20271023
 DTEND;VALUE=DATE:20271101
 SUMMARY:Design Academy Eindhoven Graduation Show 2027 (Dutch Design Week)
@@ -5946,7 +6096,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rondom-dae-graduation-show-2027-planby@rondom
-DTSTAMP:20261125T015950Z
+DTSTAMP:20261202T015437Z
 DTSTART;TZID=Europe/Amsterdam:20271009T090000
 DTEND;TZID=Europe/Amsterdam:20271009T093000
 SUMMARY:Book by today: Design Academy Eindhoven Graduation Show 2027 (Dut
@@ -5962,7 +6112,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rondom-dutch-design-week-2027@rondom
-DTSTAMP:20261125T015950Z
+DTSTAMP:20261202T015437Z
 DTSTART;VALUE=DATE:20271023
 DTEND;VALUE=DATE:20271101
 SUMMARY:Dutch Design Week
@@ -5982,7 +6132,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rondom-dutch-design-week-2027-planby@rondom
-DTSTAMP:20261125T015950Z
+DTSTAMP:20261202T015437Z
 DTSTART;TZID=Europe/Amsterdam:20271009T090000
 DTEND;TZID=Europe/Amsterdam:20271009T093000
 SUMMARY:Book by today: Dutch Design Week
@@ -5996,7 +6146,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rondom-facts-gent-fall-2027@rondom
-DTSTAMP:20261125T015950Z
+DTSTAMP:20261202T015437Z
 DTSTART;VALUE=DATE:20271030
 DTEND;VALUE=DATE:20271101
 SUMMARY:FACTS Convention Gent (fall edition)
@@ -6016,7 +6166,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rondom-facts-gent-fall-2027-planby@rondom
-DTSTAMP:20261125T015950Z
+DTSTAMP:20261202T015437Z
 DTSTART;TZID=Europe/Amsterdam:20271009T090000
 DTEND;TZID=Europe/Amsterdam:20271009T093000
 SUMMARY:Book by today: FACTS Convention Gent (fall edition)
@@ -6030,7 +6180,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rondom-museumnacht-amsterdam-2027@rondom
-DTSTAMP:20261125T015950Z
+DTSTAMP:20261202T015437Z
 DTSTART;VALUE=DATE:20271106
 DTEND;VALUE=DATE:20271107
 SUMMARY:Museumnacht Amsterdam
@@ -6050,7 +6200,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rondom-museumnacht-amsterdam-2027-planby@rondom
-DTSTAMP:20261125T015950Z
+DTSTAMP:20261202T015437Z
 DTSTART;TZID=Europe/Amsterdam:20271007T090000
 DTEND;TZID=Europe/Amsterdam:20271007T093000
 SUMMARY:Book by today: Museumnacht Amsterdam
@@ -6064,7 +6214,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rondom-nuts-weekend-bastogne-2027@rondom
-DTSTAMP:20261125T015950Z
+DTSTAMP:20261202T015437Z
 DTSTART;VALUE=DATE:20271210
 DTEND;VALUE=DATE:20271213
 SUMMARY:Nuts Weekend Bastogne 2027 (Battle of the Bulge commemoration)
@@ -6085,7 +6235,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rondom-nuts-weekend-bastogne-2027-planby@rondom
-DTSTAMP:20261125T015950Z
+DTSTAMP:20261202T015437Z
 DTSTART;TZID=Europe/Amsterdam:20271126T090000
 DTEND;TZID=Europe/Amsterdam:20271126T093000
 SUMMARY:Book by today: Nuts Weekend Bastogne 2027 (Battle of the Bulge co
@@ -6100,150 +6250,8 @@ TRIGGER:PT0M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:rondom-muse-psd-bank-dome-2026-11-25@rondom
-DTSTAMP:20261125T015950Z
-DTSTART;VALUE=DATE:20261125
-DTEND;VALUE=DATE:20261126
-SUMMARY:Muse
-LOCATION:PSD Bank Dome\, Düsseldorf\, DE
-DESCRIPTION:The Wow! Signal Europa Tour at PSD Bank Dome\, Düsseldorf.\nD
- rive about 70 min from Hoensbroek.\nhigh sell-out risk.\nTickets: https:
- //www.psd-bank-dome.de/event/muse-25-11-2026\nSource: https://www.psd-ba
- nk-dome.de/event/muse-25-11-2026\nOpen in Rondom: https://todonl.vercel.
- app/#c-muse-psd-bank-dome-2026-11-25
-URL:https://www.psd-bank-dome.de/event/muse-25-11-2026
-GEO:51.2668;6.7983
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Tomorrow: Muse
-TRIGGER:-P1D
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:rondom-westlife-lanxess-2026-11-25@rondom
-DTSTAMP:20261125T015950Z
-DTSTART;VALUE=DATE:20261125
-DTEND;VALUE=DATE:20261126
-SUMMARY:Westlife
-LOCATION:Lanxess Arena\, Köln\, DE
-DESCRIPTION:25 The Anniversary World Tour at Lanxess Arena\, Köln.\nDrive
-  about 65 min from Hoensbroek.\nmedium sell-out risk.\nTickets: https://
- www.lanxess-arena.de/eventdetail/1281\nSource: https://www.lanxess-arena
- .de/events-tickets/eventkalender\nOpen in Rondom: https://todonl.vercel.
- app/#c-westlife-lanxess-2026-11-25
-URL:https://www.lanxess-arena.de/eventdetail/1281
-GEO:50.9384;6.9831
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Tomorrow: Westlife
-TRIGGER:-P1D
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:rondom-noah-kahan-lanxess-2026-11-26@rondom
-DTSTAMP:20261125T015950Z
-DTSTART;VALUE=DATE:20261126
-DTEND;VALUE=DATE:20261127
-SUMMARY:Noah Kahan
-LOCATION:Lanxess Arena\, Köln\, DE
-DESCRIPTION:The Great Divide Tour at Lanxess Arena\, Köln.\nDrive about 6
- 5 min from Hoensbroek.\nhigh sell-out risk.\nTickets: https://www.lanxes
- s-arena.de/eventdetail/1374\nSource: https://www.lanxess-arena.de/events
- -tickets/eventkalender\nOpen in Rondom: https://todonl.vercel.app/#c-noa
- h-kahan-lanxess-2026-11-26
-URL:https://www.lanxess-arena.de/eventdetail/1374
-GEO:50.9384;6.9831
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Tomorrow: Noah Kahan
-TRIGGER:-P1D
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:rondom-the-script-ziggo-2026-11-26@rondom
-DTSTAMP:20261125T015950Z
-DTSTART;VALUE=DATE:20261126
-DTEND;VALUE=DATE:20261127
-SUMMARY:The Script
-LOCATION:Ziggo Dome\, Amsterdam\, NL
-DESCRIPTION:Man In The Arena Tour at Ziggo Dome\, Amsterdam.\nDrive about
-  155 min from Hoensbroek.\nmedium sell-out risk.\nTickets: https://www.t
- icketmaster.nl/event/1516159579\nSource: https://www.ziggodome.nl/events
- /23e6b9b3-2f23-4da5-a9c8-b97a86215688\nOpen in Rondom: https://todonl.ve
- rcel.app/#c-the-script-ziggo-2026-11-26
-URL:https://www.ticketmaster.nl/event/1516159579
-GEO:52.3134;4.937
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Tomorrow: The Script
-TRIGGER:-P1D
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:rondom-the-script-ziggo-2026-11-27@rondom
-DTSTAMP:20261125T015950Z
-DTSTART;VALUE=DATE:20261127
-DTEND;VALUE=DATE:20261128
-SUMMARY:The Script
-LOCATION:Ziggo Dome\, Amsterdam\, NL
-DESCRIPTION:Second Amsterdam night of The Script Man In The Arena Tour at
-  Ziggo Dome.\nDrive about 155 min from Hoensbroek.\nmedium sell-out risk
- .\nTickets: https://www.ticketmaster.nl/artist/the-script-tickets/41090\
- nSource: https://www.ziggodome.nl/events/5687e05e-6ce9-41c5-a72c-d51ec21
- 5e7a0\nOpen in Rondom: https://todonl.vercel.app/#c-the-script-ziggo-202
- 6-11-27
-URL:https://www.ticketmaster.nl/artist/the-script-tickets/41090
-GEO:52.3134;4.937
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Tomorrow: The Script
-TRIGGER:-P1D
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:rondom-the-script-lotto-arena-2026-11-28@rondom
-DTSTAMP:20261125T015950Z
-DTSTART;VALUE=DATE:20261128
-DTEND;VALUE=DATE:20261129
-SUMMARY:The Script
-LOCATION:Lotto Arena\, Antwerp\, BE
-DESCRIPTION:Man In The Arena Tour at Lotto Arena\, Antwerp.\nDrive about 
- 80 min from Hoensbroek.\nmedium sell-out risk.\nTickets: https://www.tic
- ketmaster.be/event/386926456?language=nl-be&brand=lottoarena\nSource: ht
- tps://www.lotto-arena.be/evenement/the-script-37c5d001\nOpen in Rondom: 
- https://todonl.vercel.app/#c-the-script-lotto-arena-2026-11-28
-URL:https://www.ticketmaster.be/event/386926456?language=nl-be&brand=lott
- oarena
-GEO:51.2293;4.4406
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Tomorrow: The Script
-TRIGGER:-P1D
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:rondom-noah-kahan-ziggo-2026-12-01@rondom
-DTSTAMP:20261125T015950Z
-DTSTART;VALUE=DATE:20261201
-DTEND;VALUE=DATE:20261202
-SUMMARY:Noah Kahan
-LOCATION:Ziggo Dome\, Amsterdam\, NL
-DESCRIPTION:The Great Divide Tour at Ziggo Dome\, Amsterdam.\nDrive about
-  155 min from Hoensbroek.\nhigh sell-out risk.\nTickets: https://www.eve
- ntim.nl/noapp/eventseries/2122382?affiliate=2FF\nSource: https://www.zig
- godome.nl/events/d59932a2-1b08-455d-9620-ecbedf045354\nOpen in Rondom: h
- ttps://todonl.vercel.app/#c-noah-kahan-ziggo-2026-12-01
-URL:https://www.eventim.nl/noapp/eventseries/2122382?affiliate=2FF
-GEO:52.3134;4.937
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Tomorrow: Noah Kahan
-TRIGGER:-P1D
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:rondom-noah-kahan-ziggo-2026-12-02@rondom
-DTSTAMP:20261125T015950Z
+DTSTAMP:20261202T015437Z
 DTSTART;VALUE=DATE:20261202
 DTEND;VALUE=DATE:20261203
 SUMMARY:Noah Kahan
@@ -6263,7 +6271,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rondom-night-of-the-proms-lanxess-2026-12-04@rondom
-DTSTAMP:20261125T015950Z
+DTSTAMP:20261202T015437Z
 DTSTART;VALUE=DATE:20261204
 DTEND;VALUE=DATE:20261205
 SUMMARY:Night of the Proms
@@ -6283,7 +6291,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rondom-andre-rieu-kerst-mecc-2026-12-11@rondom
-DTSTAMP:20261125T015950Z
+DTSTAMP:20261202T015437Z
 DTSTART;VALUE=DATE:20261211
 DTEND;VALUE=DATE:20261212
 SUMMARY:André Rieu
@@ -6303,7 +6311,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rondom-andre-rieu-kerst-mecc-2026-12-12@rondom
-DTSTAMP:20261125T015950Z
+DTSTAMP:20261202T015437Z
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20261213
 SUMMARY:André Rieu
@@ -6323,7 +6331,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rondom-andre-rieu-kerst-mecc-2026-12-13@rondom
-DTSTAMP:20261125T015950Z
+DTSTAMP:20261202T015437Z
 DTSTART;VALUE=DATE:20261213
 DTEND;VALUE=DATE:20261214
 SUMMARY:André Rieu
@@ -6343,7 +6351,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rondom-andre-rieu-kerst-mecc-2026-12-18@rondom
-DTSTAMP:20261125T015950Z
+DTSTAMP:20261202T015437Z
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261219
 SUMMARY:André Rieu
@@ -6362,23 +6370,8 @@ TRIGGER:-P1D
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:rondom-andre-rieu-kerst-mecc-2026-12-18-planby@rondom
-DTSTAMP:20261125T015950Z
-DTSTART;TZID=Europe/Amsterdam:20261127T090000
-DTEND;TZID=Europe/Amsterdam:20261127T093000
-SUMMARY:Book by today: André Rieu
-DESCRIPTION:medium sell-out risk. https://www.andrerieu.com/nl/christmas-
- in-maastricht-2026
-URL:https://www.andrerieu.com/nl/christmas-in-maastricht-2026
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Book today: André Rieu
-TRIGGER:PT0M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:rondom-andre-rieu-kerst-mecc-2026-12-19@rondom
-DTSTAMP:20261125T015950Z
+DTSTAMP:20261202T015437Z
 DTSTART;VALUE=DATE:20261219
 DTEND;VALUE=DATE:20261220
 SUMMARY:André Rieu
@@ -6398,7 +6391,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rondom-lord-of-the-rings-in-concert-forest-national-2026-12-19@rondom
-DTSTAMP:20261125T015950Z
+DTSTAMP:20261202T015437Z
 DTSTART;VALUE=DATE:20261219
 DTEND;VALUE=DATE:20261220
 SUMMARY:The Lord of the Rings: The Fellowship of the Ring in Concert
@@ -6420,27 +6413,8 @@ TRIGGER:-P1D
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:rondom-lord-of-the-rings-in-concert-forest-national-2026-12-19-planby
- @rondom
-DTSTAMP:20261125T015950Z
-DTSTART;TZID=Europe/Amsterdam:20261128T090000
-DTEND;TZID=Europe/Amsterdam:20261128T093000
-SUMMARY:Book by today: The Lord of the Rings: The Fellowship of the Ring 
- in Concert
-DESCRIPTION:medium sell-out risk. https://www.ticketmaster.be/event/13146
- 43610?language=fr-be&brand=forestnational
-URL:https://www.ticketmaster.be/event/1314643610?language=fr-be&brand=for
- estnational
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Book today: The Lord of the Rings: The Fellowship of the Ring
-  in Concert
-TRIGGER:PT0M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:rondom-andre-rieu-kerst-mecc-2026-12-20@rondom
-DTSTAMP:20261125T015950Z
+DTSTAMP:20261202T015437Z
 DTSTART;VALUE=DATE:20261220
 DTEND;VALUE=DATE:20261221
 SUMMARY:André Rieu
@@ -6459,23 +6433,8 @@ TRIGGER:-P1D
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:rondom-andre-rieu-kerst-mecc-2026-12-20-planby@rondom
-DTSTAMP:20261125T015950Z
-DTSTART;TZID=Europe/Amsterdam:20261129T090000
-DTEND;TZID=Europe/Amsterdam:20261129T093000
-SUMMARY:Book by today: André Rieu
-DESCRIPTION:medium sell-out risk. https://www.andrerieu.com/nl/christmas-
- in-maastricht-2026
-URL:https://www.andrerieu.com/nl/christmas-in-maastricht-2026
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Book today: André Rieu
-TRIGGER:PT0M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:rondom-andre-rieu-ziggo-2027-01-08@rondom
-DTSTAMP:20261125T015950Z
+DTSTAMP:20261202T015437Z
 DTSTART;VALUE=DATE:20270108
 DTEND;VALUE=DATE:20270109
 SUMMARY:André Rieu
@@ -6495,7 +6454,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rondom-andre-rieu-ziggo-2027-01-08-planby@rondom
-DTSTAMP:20261125T015950Z
+DTSTAMP:20261202T015437Z
 DTSTART;TZID=Europe/Amsterdam:20261209T090000
 DTEND;TZID=Europe/Amsterdam:20261209T093000
 SUMMARY:Book by today: André Rieu
@@ -6509,7 +6468,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rondom-andre-rieu-ziggo-2027-01-09@rondom
-DTSTAMP:20261125T015950Z
+DTSTAMP:20261202T015437Z
 DTSTART;VALUE=DATE:20270109
 DTEND;VALUE=DATE:20270110
 SUMMARY:André Rieu
@@ -6529,7 +6488,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rondom-andre-rieu-ziggo-2027-01-09-planby@rondom
-DTSTAMP:20261125T015950Z
+DTSTAMP:20261202T015437Z
 DTSTART;TZID=Europe/Amsterdam:20261219T090000
 DTEND;TZID=Europe/Amsterdam:20261219T093000
 SUMMARY:Book by today: André Rieu
@@ -6544,7 +6503,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rondom-andre-rieu-sportpaleis-2027-01-10@rondom
-DTSTAMP:20261125T015950Z
+DTSTAMP:20261202T015437Z
 DTSTART;VALUE=DATE:20270110
 DTEND;VALUE=DATE:20270111
 SUMMARY:André Rieu
@@ -6566,7 +6525,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rondom-andre-rieu-sportpaleis-2027-01-10-planby@rondom
-DTSTAMP:20261125T015950Z
+DTSTAMP:20261202T015437Z
 DTSTART;TZID=Europe/Amsterdam:20261220T090000
 DTEND;TZID=Europe/Amsterdam:20261220T093000
 SUMMARY:Book by today: André Rieu
@@ -6582,7 +6541,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rondom-afterhours-melkweg-2027-01-12@rondom
-DTSTAMP:20261125T015950Z
+DTSTAMP:20261202T015437Z
 DTSTART;VALUE=DATE:20270112
 DTEND;VALUE=DATE:20270113
 SUMMARY:Afterhours
@@ -6603,7 +6562,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rondom-afterhours-melkweg-2027-01-12-planby@rondom
-DTSTAMP:20261125T015950Z
+DTSTAMP:20261202T015437Z
 DTSTART;TZID=Europe/Amsterdam:20261222T090000
 DTEND;TZID=Europe/Amsterdam:20261222T093000
 SUMMARY:Book by today: Afterhours
@@ -6618,7 +6577,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rondom-afterhours-madeleine-2027-01-13@rondom
-DTSTAMP:20261125T015950Z
+DTSTAMP:20261202T015437Z
 DTSTART;VALUE=DATE:20270113
 DTEND;VALUE=DATE:20270114
 SUMMARY:Afterhours
@@ -6640,7 +6599,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rondom-afterhours-madeleine-2027-01-13-planby@rondom
-DTSTAMP:20261125T015950Z
+DTSTAMP:20261202T015437Z
 DTSTART;TZID=Europe/Amsterdam:20261223T090000
 DTEND;TZID=Europe/Amsterdam:20261223T093000
 SUMMARY:Book by today: Afterhours
@@ -6656,7 +6615,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rondom-ludovico-einaudi-grand-palais-2027-01-14@rondom
-DTSTAMP:20261125T015950Z
+DTSTAMP:20261202T015437Z
 DTSTART;VALUE=DATE:20270114
 DTEND;VALUE=DATE:20270115
 SUMMARY:Ludovico Einaudi
@@ -6675,7 +6634,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rondom-ludovico-einaudi-grand-palais-2027-01-14-planby@rondom
-DTSTAMP:20261125T015950Z
+DTSTAMP:20261202T015437Z
 DTSTART;TZID=Europe/Amsterdam:20261215T090000
 DTEND;TZID=Europe/Amsterdam:20261215T093000
 SUMMARY:Book by today: Ludovico Einaudi
@@ -6689,7 +6648,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rondom-afterhours-paris-2027-01-17@rondom
-DTSTAMP:20261125T015950Z
+DTSTAMP:20261202T015437Z
 DTSTART;VALUE=DATE:20270117
 DTEND;VALUE=DATE:20270118
 SUMMARY:Afterhours
@@ -6708,7 +6667,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rondom-afterhours-paris-2027-01-17-planby@rondom
-DTSTAMP:20261125T015950Z
+DTSTAMP:20261202T015437Z
 DTSTART;TZID=Europe/Amsterdam:20261227T090000
 DTEND;TZID=Europe/Amsterdam:20261227T093000
 SUMMARY:Book by today: Afterhours
@@ -6722,7 +6681,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rondom-kyle-alessandro-melkweg-2027-01-22@rondom
-DTSTAMP:20261125T015950Z
+DTSTAMP:20261202T015437Z
 DTSTART;VALUE=DATE:20270122
 DTEND;VALUE=DATE:20270123
 SUMMARY:Kyle Alessandro
@@ -6743,7 +6702,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rondom-kyle-alessandro-melkweg-2027-01-22-planby@rondom
-DTSTAMP:20261125T015950Z
+DTSTAMP:20261202T015437Z
 DTSTART;TZID=Europe/Amsterdam:20261223T090000
 DTEND;TZID=Europe/Amsterdam:20261223T093000
 SUMMARY:Book by today: Kyle Alessandro
@@ -6758,7 +6717,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rondom-disney-descendants-zombies-lanxess-2027-02-18@rondom
-DTSTAMP:20261125T015950Z
+DTSTAMP:20261202T015437Z
 DTSTART;VALUE=DATE:20270218
 DTEND;VALUE=DATE:20270219
 SUMMARY:Disney Descendants\, ZOMBIES & Camp Rock
@@ -6778,7 +6737,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rondom-disney-descendants-zombies-lanxess-2027-02-18-planby@rondom
-DTSTAMP:20261125T015950Z
+DTSTAMP:20261202T015437Z
 DTSTART;TZID=Europe/Amsterdam:20270128T090000
 DTEND;TZID=Europe/Amsterdam:20270128T093000
 SUMMARY:Book by today: Disney Descendants\, ZOMBIES & Camp Rock
@@ -6793,7 +6752,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rondom-disney-descendants-zombies-ziggo-2027-02-19@rondom
-DTSTAMP:20261125T015950Z
+DTSTAMP:20261202T015437Z
 DTSTART;VALUE=DATE:20270219
 DTEND;VALUE=DATE:20270220
 SUMMARY:Disney Descendants\, ZOMBIES & Camp Rock
@@ -6813,7 +6772,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rondom-disney-descendants-zombies-ziggo-2027-02-19-planby@rondom
-DTSTAMP:20261125T015950Z
+DTSTAMP:20261202T015437Z
 DTSTART;TZID=Europe/Amsterdam:20270129T090000
 DTEND;TZID=Europe/Amsterdam:20270129T093000
 SUMMARY:Book by today: Disney Descendants\, ZOMBIES & Camp Rock
@@ -6828,7 +6787,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rondom-james-blunt-forest-national-2027-02-19@rondom
-DTSTAMP:20261125T015950Z
+DTSTAMP:20261202T015437Z
 DTSTART;VALUE=DATE:20270219
 DTEND;VALUE=DATE:20270220
 SUMMARY:James Blunt
@@ -6850,7 +6809,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rondom-james-blunt-forest-national-2027-02-19-planby@rondom
-DTSTAMP:20261125T015950Z
+DTSTAMP:20261202T015437Z
 DTSTART;TZID=Europe/Amsterdam:20270129T090000
 DTEND;TZID=Europe/Amsterdam:20270129T093000
 SUMMARY:Book by today: James Blunt
@@ -6866,7 +6825,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rondom-james-blunt-ziggo-2027-02-20@rondom
-DTSTAMP:20261125T015950Z
+DTSTAMP:20261202T015437Z
 DTSTART;VALUE=DATE:20270220
 DTEND;VALUE=DATE:20270221
 SUMMARY:James Blunt
@@ -6886,7 +6845,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rondom-james-blunt-ziggo-2027-02-20-planby@rondom
-DTSTAMP:20261125T015950Z
+DTSTAMP:20261202T015437Z
 DTSTART;TZID=Europe/Amsterdam:20270130T090000
 DTEND;TZID=Europe/Amsterdam:20270130T093000
 SUMMARY:Book by today: James Blunt
@@ -6901,7 +6860,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rondom-italia-2027-sanremo-accor-2027-02-23@rondom
-DTSTAMP:20261125T015950Z
+DTSTAMP:20261202T015437Z
 DTSTART;VALUE=DATE:20270223
 DTEND;VALUE=DATE:20270224
 SUMMARY:Italia 2027: Sanremo 2027 winners
@@ -6923,7 +6882,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rondom-italia-2027-sanremo-accor-2027-02-23-planby@rondom
-DTSTAMP:20261125T015950Z
+DTSTAMP:20261202T015437Z
 DTSTART;TZID=Europe/Amsterdam:20270202T090000
 DTEND;TZID=Europe/Amsterdam:20270202T093000
 SUMMARY:Book by today: Italia 2027: Sanremo 2027 winners
@@ -6937,7 +6896,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rondom-james-blunt-psd-bank-dome-2027-03-13@rondom
-DTSTAMP:20261125T015950Z
+DTSTAMP:20261202T015437Z
 DTSTART;VALUE=DATE:20270313
 DTEND;VALUE=DATE:20270314
 SUMMARY:James Blunt
@@ -6957,7 +6916,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rondom-james-blunt-psd-bank-dome-2027-03-13-planby@rondom
-DTSTAMP:20261125T015950Z
+DTSTAMP:20261202T015437Z
 DTSTART;TZID=Europe/Amsterdam:20270220T090000
 DTEND;TZID=Europe/Amsterdam:20270220T093000
 SUMMARY:Book by today: James Blunt
@@ -6972,7 +6931,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rondom-teddy-swims-lanxess-2027-03-13@rondom
-DTSTAMP:20261125T015950Z
+DTSTAMP:20261202T015437Z
 DTSTART;VALUE=DATE:20270313
 DTEND;VALUE=DATE:20270314
 SUMMARY:Teddy Swims
@@ -6992,7 +6951,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rondom-teddy-swims-lanxess-2027-03-13-planby@rondom
-DTSTAMP:20261125T015950Z
+DTSTAMP:20261202T015437Z
 DTSTART;TZID=Europe/Amsterdam:20270211T090000
 DTEND;TZID=Europe/Amsterdam:20270211T093000
 SUMMARY:Book by today: Teddy Swims
@@ -7007,7 +6966,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rondom-teddy-swims-lanxess-2027-03-14@rondom
-DTSTAMP:20261125T015950Z
+DTSTAMP:20261202T015437Z
 DTSTART;VALUE=DATE:20270314
 DTEND;VALUE=DATE:20270315
 SUMMARY:Teddy Swims
@@ -7027,7 +6986,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rondom-teddy-swims-lanxess-2027-03-14-planby@rondom
-DTSTAMP:20261125T015950Z
+DTSTAMP:20261202T015437Z
 DTSTART;TZID=Europe/Amsterdam:20270221T090000
 DTEND;TZID=Europe/Amsterdam:20270221T093000
 SUMMARY:Book by today: Teddy Swims
@@ -7042,7 +7001,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rondom-teddy-swims-ziggo-2027-03-16@rondom
-DTSTAMP:20261125T015950Z
+DTSTAMP:20261202T015437Z
 DTSTART;VALUE=DATE:20270316
 DTEND;VALUE=DATE:20270317
 SUMMARY:Teddy Swims
@@ -7062,7 +7021,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rondom-teddy-swims-ziggo-2027-03-16-planby@rondom
-DTSTAMP:20261125T015950Z
+DTSTAMP:20261202T015437Z
 DTSTART;TZID=Europe/Amsterdam:20270223T090000
 DTEND;TZID=Europe/Amsterdam:20270223T093000
 SUMMARY:Book by today: Teddy Swims
@@ -7077,7 +7036,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rondom-teddy-swims-ziggo-2027-03-17@rondom
-DTSTAMP:20261125T015950Z
+DTSTAMP:20261202T015437Z
 DTSTART;VALUE=DATE:20270317
 DTEND;VALUE=DATE:20270318
 SUMMARY:Teddy Swims
@@ -7097,7 +7056,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rondom-teddy-swims-ziggo-2027-03-17-planby@rondom
-DTSTAMP:20261125T015950Z
+DTSTAMP:20261202T015437Z
 DTSTART;TZID=Europe/Amsterdam:20270224T090000
 DTEND;TZID=Europe/Amsterdam:20270224T093000
 SUMMARY:Book by today: Teddy Swims
@@ -7112,7 +7071,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rondom-teddy-swims-ziggo-2027-03-18@rondom
-DTSTAMP:20261125T015950Z
+DTSTAMP:20261202T015437Z
 DTSTART;VALUE=DATE:20270318
 DTEND;VALUE=DATE:20270319
 SUMMARY:Teddy Swims
@@ -7132,7 +7091,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rondom-teddy-swims-ziggo-2027-03-18-planby@rondom
-DTSTAMP:20261125T015950Z
+DTSTAMP:20261202T015437Z
 DTSTART;TZID=Europe/Amsterdam:20270225T090000
 DTEND;TZID=Europe/Amsterdam:20270225T093000
 SUMMARY:Book by today: Teddy Swims
@@ -7147,7 +7106,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rondom-angele-palais-12-2027-03-20@rondom
-DTSTAMP:20261125T015950Z
+DTSTAMP:20261202T015437Z
 DTSTART;VALUE=DATE:20270320
 DTEND;VALUE=DATE:20270321
 SUMMARY:Angèle
@@ -7167,7 +7126,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rondom-angele-palais-12-2027-03-20-planby@rondom
-DTSTAMP:20261125T015950Z
+DTSTAMP:20261202T015437Z
 DTSTART;TZID=Europe/Amsterdam:20270218T090000
 DTEND;TZID=Europe/Amsterdam:20270218T093000
 SUMMARY:Book by today: Angèle
@@ -7182,7 +7141,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rondom-angele-palais-12-2027-03-21@rondom
-DTSTAMP:20261125T015950Z
+DTSTAMP:20261202T015437Z
 DTSTART;VALUE=DATE:20270321
 DTEND;VALUE=DATE:20270322
 SUMMARY:Angèle
@@ -7202,7 +7161,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rondom-angele-palais-12-2027-03-21-planby@rondom
-DTSTAMP:20261125T015950Z
+DTSTAMP:20261202T015437Z
 DTSTART;TZID=Europe/Amsterdam:20270219T090000
 DTEND;TZID=Europe/Amsterdam:20270219T093000
 SUMMARY:Book by today: Angèle
@@ -7217,7 +7176,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rondom-teddy-swims-sportpaleis-2027-03-26@rondom
-DTSTAMP:20261125T015950Z
+DTSTAMP:20261202T015437Z
 DTSTART;VALUE=DATE:20270326
 DTEND;VALUE=DATE:20270327
 SUMMARY:Teddy Swims
@@ -7238,7 +7197,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rondom-teddy-swims-sportpaleis-2027-03-26-planby@rondom
-DTSTAMP:20261125T015950Z
+DTSTAMP:20261202T015437Z
 DTSTART;TZID=Europe/Amsterdam:20270224T090000
 DTEND;TZID=Europe/Amsterdam:20270224T093000
 SUMMARY:Book by today: Teddy Swims
@@ -7254,7 +7213,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rondom-suzan-freek-sportpaleis-2027-04-02@rondom
-DTSTAMP:20261125T015950Z
+DTSTAMP:20261202T015437Z
 DTSTART;VALUE=DATE:20270402
 DTEND;VALUE=DATE:20270403
 SUMMARY:Suzan & Freek
@@ -7276,7 +7235,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rondom-suzan-freek-sportpaleis-2027-04-02-planby@rondom
-DTSTAMP:20261125T015950Z
+DTSTAMP:20261202T015437Z
 DTSTART;TZID=Europe/Amsterdam:20270303T090000
 DTEND;TZID=Europe/Amsterdam:20270303T093000
 SUMMARY:Book by today: Suzan & Freek
@@ -7292,7 +7251,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rondom-suzan-freek-sportpaleis-2027-04-03@rondom
-DTSTAMP:20261125T015950Z
+DTSTAMP:20261202T015437Z
 DTSTART;VALUE=DATE:20270403
 DTEND;VALUE=DATE:20270404
 SUMMARY:Suzan & Freek
@@ -7312,7 +7271,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rondom-suzan-freek-sportpaleis-2027-04-03-planby@rondom
-DTSTAMP:20261125T015950Z
+DTSTAMP:20261202T015437Z
 DTSTART;TZID=Europe/Amsterdam:20270313T090000
 DTEND;TZID=Europe/Amsterdam:20270313T093000
 SUMMARY:Book by today: Suzan & Freek
@@ -7327,7 +7286,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rondom-suzan-freek-sportpaleis-2027-04-04@rondom
-DTSTAMP:20261125T015950Z
+DTSTAMP:20261202T015437Z
 DTSTART;VALUE=DATE:20270404
 DTEND;VALUE=DATE:20270405
 SUMMARY:Suzan & Freek
@@ -7349,7 +7308,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rondom-suzan-freek-sportpaleis-2027-04-04-planby@rondom
-DTSTAMP:20261125T015950Z
+DTSTAMP:20261202T015437Z
 DTSTART;TZID=Europe/Amsterdam:20270305T090000
 DTEND;TZID=Europe/Amsterdam:20270305T093000
 SUMMARY:Book by today: Suzan & Freek
@@ -7365,7 +7324,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rondom-roxy-dekker-jca-2027-04-24@rondom
-DTSTAMP:20261125T015950Z
+DTSTAMP:20261202T015437Z
 DTSTART;VALUE=DATE:20270424
 DTEND;VALUE=DATE:20270425
 SUMMARY:Roxy Dekker
@@ -7385,7 +7344,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rondom-roxy-dekker-jca-2027-04-24-planby@rondom
-DTSTAMP:20261125T015950Z
+DTSTAMP:20261202T015437Z
 DTSTART;TZID=Europe/Amsterdam:20270325T090000
 DTEND;TZID=Europe/Amsterdam:20270325T093000
 SUMMARY:Book by today: Roxy Dekker
@@ -7400,7 +7359,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rondom-world-of-hans-zimmer-sportpaleis-2027-04-29@rondom
-DTSTAMP:20261125T015950Z
+DTSTAMP:20261202T015437Z
 DTSTART;VALUE=DATE:20270429
 DTEND;VALUE=DATE:20270430
 SUMMARY:The World of Hans Zimmer
@@ -7422,7 +7381,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rondom-world-of-hans-zimmer-sportpaleis-2027-04-29-planby@rondom
-DTSTAMP:20261125T015950Z
+DTSTAMP:20261202T015437Z
 DTSTART;TZID=Europe/Amsterdam:20270408T090000
 DTEND;TZID=Europe/Amsterdam:20270408T093000
 SUMMARY:Book by today: The World of Hans Zimmer
@@ -7438,7 +7397,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rondom-the-world-of-hans-zimmer-rwa-2027-04-30@rondom
-DTSTAMP:20261125T015950Z
+DTSTAMP:20261202T015437Z
 DTSTART;VALUE=DATE:20270430
 DTEND;VALUE=DATE:20270501
 SUMMARY:The World of Hans Zimmer
@@ -7460,7 +7419,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rondom-the-world-of-hans-zimmer-rwa-2027-04-30-planby@rondom
-DTSTAMP:20261125T015950Z
+DTSTAMP:20261202T015437Z
 DTSTART;TZID=Europe/Amsterdam:20270409T090000
 DTEND;TZID=Europe/Amsterdam:20270409T093000
 SUMMARY:Book by today: The World of Hans Zimmer
@@ -7476,7 +7435,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rondom-celine-dion-pldefense-2027-05-08@rondom
-DTSTAMP:20261125T015950Z
+DTSTAMP:20261202T015437Z
 DTSTART;VALUE=DATE:20270508
 DTEND;VALUE=DATE:20270509
 SUMMARY:Céline Dion
@@ -7497,7 +7456,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rondom-celine-dion-pldefense-2027-05-08-planby@rondom
-DTSTAMP:20261125T015950Z
+DTSTAMP:20261202T015437Z
 DTSTART;TZID=Europe/Amsterdam:20270408T090000
 DTEND;TZID=Europe/Amsterdam:20270408T093000
 SUMMARY:Book by today: Céline Dion
@@ -7512,7 +7471,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rondom-enrique-iglesias-gelredome-2027-05-08@rondom
-DTSTAMP:20261125T015950Z
+DTSTAMP:20261202T015437Z
 DTSTART;VALUE=DATE:20270508
 DTEND;VALUE=DATE:20270509
 SUMMARY:Enrique Iglesias
@@ -7533,7 +7492,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rondom-enrique-iglesias-gelredome-2027-05-08-planby@rondom
-DTSTAMP:20261125T015950Z
+DTSTAMP:20261202T015437Z
 DTSTART;TZID=Europe/Amsterdam:20270408T090000
 DTEND;TZID=Europe/Amsterdam:20270408T093000
 SUMMARY:Book by today: Enrique Iglesias
@@ -7548,7 +7507,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rondom-angele-afas-live-2027-05-11@rondom
-DTSTAMP:20261125T015950Z
+DTSTAMP:20261202T015437Z
 DTSTART;VALUE=DATE:20270511
 DTEND;VALUE=DATE:20270512
 SUMMARY:Angèle
@@ -7567,7 +7526,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rondom-angele-afas-live-2027-05-11-planby@rondom
-DTSTAMP:20261125T015950Z
+DTSTAMP:20261202T015437Z
 DTSTART;TZID=Europe/Amsterdam:20270420T090000
 DTEND;TZID=Europe/Amsterdam:20270420T093000
 SUMMARY:Book by today: Angèle
@@ -7581,7 +7540,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rondom-suzan-freek-ziggo-2027-05-14@rondom
-DTSTAMP:20261125T015950Z
+DTSTAMP:20261202T015437Z
 DTSTART;VALUE=DATE:20270514
 DTEND;VALUE=DATE:20270515
 SUMMARY:Suzan & Freek
@@ -7601,7 +7560,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rondom-suzan-freek-ziggo-2027-05-14-planby@rondom
-DTSTAMP:20261125T015950Z
+DTSTAMP:20261202T015437Z
 DTSTART;TZID=Europe/Amsterdam:20270423T090000
 DTEND;TZID=Europe/Amsterdam:20270423T093000
 SUMMARY:Book by today: Suzan & Freek
@@ -7616,7 +7575,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rondom-andrea-bocelli-lanxess-2027-05-20@rondom
-DTSTAMP:20261125T015950Z
+DTSTAMP:20261202T015437Z
 DTSTART;VALUE=DATE:20270520
 DTEND;VALUE=DATE:20270521
 SUMMARY:Andrea Bocelli
@@ -7636,7 +7595,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rondom-andrea-bocelli-lanxess-2027-05-20-planby@rondom
-DTSTAMP:20261125T015950Z
+DTSTAMP:20261202T015437Z
 DTSTART;TZID=Europe/Amsterdam:20270429T090000
 DTEND;TZID=Europe/Amsterdam:20270429T093000
 SUMMARY:Book by today: Andrea Bocelli
@@ -7651,7 +7610,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rondom-toppers-jca-2027-05-28@rondom
-DTSTAMP:20261125T015950Z
+DTSTAMP:20261202T015437Z
 DTSTART;VALUE=DATE:20270528
 DTEND;VALUE=DATE:20270529
 SUMMARY:De Toppers
@@ -7673,7 +7632,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rondom-toppers-jca-2027-05-28-planby@rondom
-DTSTAMP:20261125T015950Z
+DTSTAMP:20261202T015437Z
 DTSTART;TZID=Europe/Amsterdam:20270507T090000
 DTEND;TZID=Europe/Amsterdam:20270507T093000
 SUMMARY:Book by today: De Toppers
@@ -7689,7 +7648,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rondom-toppers-jca-2027-05-29@rondom
-DTSTAMP:20261125T015950Z
+DTSTAMP:20261202T015437Z
 DTSTART;VALUE=DATE:20270529
 DTEND;VALUE=DATE:20270530
 SUMMARY:De Toppers
@@ -7711,7 +7670,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rondom-toppers-jca-2027-05-29-planby@rondom
-DTSTAMP:20261125T015950Z
+DTSTAMP:20261202T015437Z
 DTSTART;TZID=Europe/Amsterdam:20270508T090000
 DTEND;TZID=Europe/Amsterdam:20270508T093000
 SUMMARY:Book by today: De Toppers
@@ -7727,7 +7686,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rondom-herbert-gronemeyer-westfalenhalle-2027-06-04@rondom
-DTSTAMP:20261125T015950Z
+DTSTAMP:20261202T015437Z
 DTSTART;VALUE=DATE:20270604
 DTEND;VALUE=DATE:20270605
 SUMMARY:Herbert Grönemeyer
@@ -7749,7 +7708,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rondom-herbert-gronemeyer-westfalenhalle-2027-06-04-planby@rondom
-DTSTAMP:20261125T015950Z
+DTSTAMP:20261202T015437Z
 DTSTART;TZID=Europe/Amsterdam:20270505T090000
 DTEND;TZID=Europe/Amsterdam:20270505T093000
 SUMMARY:Book by today: Herbert Grönemeyer
@@ -7765,7 +7724,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rondom-u2-jca-2027-06-05@rondom
-DTSTAMP:20261125T015950Z
+DTSTAMP:20261202T015437Z
 DTSTART;VALUE=DATE:20270605
 DTEND;VALUE=DATE:20270606
 SUMMARY:U2
@@ -7785,7 +7744,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rondom-u2-jca-2027-06-05-planby@rondom
-DTSTAMP:20261125T015950Z
+DTSTAMP:20261202T015437Z
 DTSTART;TZID=Europe/Amsterdam:20270506T090000
 DTEND;TZID=Europe/Amsterdam:20270506T093000
 SUMMARY:Book by today: U2
@@ -7800,7 +7759,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rondom-u2-jca-2027-06-06@rondom
-DTSTAMP:20261125T015950Z
+DTSTAMP:20261202T015437Z
 DTSTART;VALUE=DATE:20270606
 DTEND;VALUE=DATE:20270607
 SUMMARY:U2
@@ -7820,7 +7779,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rondom-u2-jca-2027-06-06-planby@rondom
-DTSTAMP:20261125T015950Z
+DTSTAMP:20261202T015437Z
 DTSTART;TZID=Europe/Amsterdam:20270507T090000
 DTEND;TZID=Europe/Amsterdam:20270507T093000
 SUMMARY:Book by today: U2
@@ -7835,7 +7794,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rondom-u2-jca-2027-06-09@rondom
-DTSTAMP:20261125T015950Z
+DTSTAMP:20261202T015437Z
 DTSTART;VALUE=DATE:20270609
 DTEND;VALUE=DATE:20270610
 SUMMARY:U2
@@ -7855,7 +7814,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rondom-u2-jca-2027-06-09-planby@rondom
-DTSTAMP:20261125T015950Z
+DTSTAMP:20261202T015437Z
 DTSTART;TZID=Europe/Amsterdam:20270510T090000
 DTEND;TZID=Europe/Amsterdam:20270510T093000
 SUMMARY:Book by today: U2
@@ -7870,7 +7829,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rondom-u2-jca-2027-06-11@rondom
-DTSTAMP:20261125T015950Z
+DTSTAMP:20261202T015437Z
 DTSTART;VALUE=DATE:20270611
 DTEND;VALUE=DATE:20270612
 SUMMARY:U2
@@ -7890,7 +7849,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rondom-u2-jca-2027-06-11-planby@rondom
-DTSTAMP:20261125T015950Z
+DTSTAMP:20261202T015437Z
 DTSTART;TZID=Europe/Amsterdam:20270512T090000
 DTEND;TZID=Europe/Amsterdam:20270512T093000
 SUMMARY:Book by today: U2
@@ -7905,7 +7864,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rondom-querbeat-rheinenergie-2027-06-12@rondom
-DTSTAMP:20261125T015950Z
+DTSTAMP:20261202T015437Z
 DTSTART;VALUE=DATE:20270612
 DTEND;VALUE=DATE:20270613
 SUMMARY:Querbeat
@@ -7925,7 +7884,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rondom-querbeat-rheinenergie-2027-06-12-planby@rondom
-DTSTAMP:20261125T015950Z
+DTSTAMP:20261202T015437Z
 DTSTART;TZID=Europe/Amsterdam:20270522T090000
 DTEND;TZID=Europe/Amsterdam:20270522T093000
 SUMMARY:Book by today: Querbeat
@@ -7940,7 +7899,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rondom-sting-rockhal-2027-06-15@rondom
-DTSTAMP:20261125T015950Z
+DTSTAMP:20261202T015437Z
 DTSTART;VALUE=DATE:20270615
 DTEND;VALUE=DATE:20270616
 SUMMARY:Sting
@@ -7959,7 +7918,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rondom-sting-rockhal-2027-06-15-planby@rondom
-DTSTAMP:20261125T015950Z
+DTSTAMP:20261202T015437Z
 DTSTART;TZID=Europe/Amsterdam:20270525T090000
 DTEND;TZID=Europe/Amsterdam:20270525T093000
 SUMMARY:Book by today: Sting
@@ -7973,7 +7932,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rondom-qmusic-foute-party-gelredome-2027-06-19@rondom
-DTSTAMP:20261125T015950Z
+DTSTAMP:20261202T015437Z
 DTSTART;VALUE=DATE:20270619
 DTEND;VALUE=DATE:20270620
 SUMMARY:Qmusic Foute Party - The Big One
@@ -7992,7 +7951,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rondom-qmusic-foute-party-gelredome-2027-06-19-planby@rondom
-DTSTAMP:20261125T015950Z
+DTSTAMP:20261202T015437Z
 DTSTART;TZID=Europe/Amsterdam:20270529T090000
 DTEND;TZID=Europe/Amsterdam:20270529T093000
 SUMMARY:Book by today: Qmusic Foute Party - The Big One
@@ -8006,7 +7965,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rondom-angele-rockhal-2027-06-20@rondom
-DTSTAMP:20261125T015950Z
+DTSTAMP:20261202T015437Z
 DTSTART;VALUE=DATE:20270620
 DTEND;VALUE=DATE:20270621
 SUMMARY:Angèle
@@ -8025,7 +7984,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rondom-angele-rockhal-2027-06-20-planby@rondom
-DTSTAMP:20261125T015950Z
+DTSTAMP:20261202T015437Z
 DTSTART;TZID=Europe/Amsterdam:20270521T090000
 DTEND;TZID=Europe/Amsterdam:20270521T093000
 SUMMARY:Book by today: Angèle
@@ -8039,7 +7998,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rondom-simply-red-sportpaleis-2027-06-22@rondom
-DTSTAMP:20261125T015950Z
+DTSTAMP:20261202T015437Z
 DTSTART;VALUE=DATE:20270622
 DTEND;VALUE=DATE:20270623
 SUMMARY:Simply Red
@@ -8060,7 +8019,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rondom-simply-red-sportpaleis-2027-06-22-planby@rondom
-DTSTAMP:20261125T015950Z
+DTSTAMP:20261202T015437Z
 DTSTART;TZID=Europe/Amsterdam:20270601T090000
 DTEND;TZID=Europe/Amsterdam:20270601T093000
 SUMMARY:Book by today: Simply Red
@@ -8076,7 +8035,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rondom-jack-johnson-forest-national-2027-06-26@rondom
-DTSTAMP:20261125T015950Z
+DTSTAMP:20261202T015437Z
 DTSTART;VALUE=DATE:20270626
 DTEND;VALUE=DATE:20270627
 SUMMARY:Jack Johnson
@@ -8098,7 +8057,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rondom-jack-johnson-forest-national-2027-06-26-planby@rondom
-DTSTAMP:20261125T015950Z
+DTSTAMP:20261202T015437Z
 DTSTART;TZID=Europe/Amsterdam:20270605T090000
 DTEND;TZID=Europe/Amsterdam:20270605T093000
 SUMMARY:Book by today: Jack Johnson
@@ -8114,7 +8073,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rondom-take-that-afas-live-2027-06-27@rondom
-DTSTAMP:20261125T015950Z
+DTSTAMP:20261202T015437Z
 DTSTART;VALUE=DATE:20270627
 DTEND;VALUE=DATE:20270628
 SUMMARY:Take That
@@ -8133,7 +8092,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rondom-take-that-afas-live-2027-06-27-planby@rondom
-DTSTAMP:20261125T015950Z
+DTSTAMP:20261202T015437Z
 DTSTART;TZID=Europe/Amsterdam:20270606T090000
 DTEND;TZID=Europe/Amsterdam:20270606T093000
 SUMMARY:Book by today: Take That
@@ -8148,7 +8107,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rondom-karol-g-pldefense-2027-07-01@rondom
-DTSTAMP:20261125T015950Z
+DTSTAMP:20261202T015437Z
 DTSTART;VALUE=DATE:20270701
 DTEND;VALUE=DATE:20270702
 SUMMARY:Karol G
@@ -8170,7 +8129,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rondom-karol-g-pldefense-2027-07-01-planby@rondom
-DTSTAMP:20261125T015950Z
+DTSTAMP:20261202T015437Z
 DTSTART;TZID=Europe/Amsterdam:20270601T090000
 DTEND;TZID=Europe/Amsterdam:20270601T093000
 SUMMARY:Book by today: Karol G
@@ -8185,8 +8144,42 @@ TRIGGER:PT0M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:rondom-backstreet-boys-jca-2027-07-02@rondom
+DTSTAMP:20261202T015437Z
+DTSTART;VALUE=DATE:20270702
+DTEND;VALUE=DATE:20270703
+SUMMARY:Backstreet Boys
+LOCATION:Johan Cruijff ArenA\, Amsterdam\, NL
+DESCRIPTION:The best-selling boy band brings its Millennium hits show to 
+ a stadium.\nDrive about 155 min from Hoensbroek.\nhigh sell-out risk.\nT
+ ickets: https://mojo.nl/backstreetboys\nSource: https://www.johancruijff
+ arena.nl/kalender/468050-backstreet-boys/\nOpen in Rondom: https://todon
+ l.vercel.app/#c-backstreet-boys-jca-2027-07-02
+URL:https://mojo.nl/backstreetboys
+GEO:52.3143;4.9419
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tomorrow: Backstreet Boys
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:rondom-backstreet-boys-jca-2027-07-02-onsale@rondom
+DTSTAMP:20261202T015437Z
+DTSTART;TZID=Europe/Amsterdam:20261204T090000
+DTEND;TZID=Europe/Amsterdam:20261204T093000
+SUMMARY:Tickets on sale: Backstreet Boys
+DESCRIPTION:high sell-out risk. https://mojo.nl/backstreetboys
+URL:https://mojo.nl/backstreetboys
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tickets on sale now: Backstreet Boys
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:rondom-karol-g-jca-2027-07-10@rondom
-DTSTAMP:20261125T015950Z
+DTSTAMP:20261202T015437Z
 DTSTART;VALUE=DATE:20270710
 DTEND;VALUE=DATE:20270711
 SUMMARY:KAROL G
@@ -8208,7 +8201,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rondom-karol-g-jca-2027-07-10-planby@rondom
-DTSTAMP:20261125T015950Z
+DTSTAMP:20261202T015437Z
 DTSTART;TZID=Europe/Amsterdam:20270619T090000
 DTEND;TZID=Europe/Amsterdam:20270619T093000
 SUMMARY:Book by today: KAROL G
@@ -8224,7 +8217,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rondom-karol-g-merkur-2027-07-17@rondom
-DTSTAMP:20261125T015950Z
+DTSTAMP:20261202T015437Z
 DTSTART;VALUE=DATE:20270717
 DTEND;VALUE=DATE:20270718
 SUMMARY:Karol G
@@ -8244,7 +8237,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rondom-karol-g-merkur-2027-07-17-planby@rondom
-DTSTAMP:20261125T015950Z
+DTSTAMP:20261202T015437Z
 DTSTART;TZID=Europe/Amsterdam:20270617T090000
 DTEND;TZID=Europe/Amsterdam:20270617T093000
 SUMMARY:Book by today: Karol G
@@ -8259,7 +8252,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rondom-clouseau-king-baudouin-2027-08-04@rondom
-DTSTAMP:20261125T015950Z
+DTSTAMP:20261202T015437Z
 DTSTART;VALUE=DATE:20270804
 DTEND;VALUE=DATE:20270805
 SUMMARY:Clouseau
@@ -8279,7 +8272,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rondom-clouseau-king-baudouin-2027-08-04-planby@rondom
-DTSTAMP:20261125T015950Z
+DTSTAMP:20261202T015437Z
 DTSTART;TZID=Europe/Amsterdam:20270705T090000
 DTEND;TZID=Europe/Amsterdam:20270705T093000
 SUMMARY:Book by today: Clouseau
@@ -8294,7 +8287,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rondom-clouseau-king-baudouin-2027-08-06@rondom
-DTSTAMP:20261125T015950Z
+DTSTAMP:20261202T015437Z
 DTSTART;VALUE=DATE:20270806
 DTEND;VALUE=DATE:20270807
 SUMMARY:Clouseau
@@ -8314,7 +8307,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rondom-clouseau-king-baudouin-2027-08-06-planby@rondom
-DTSTAMP:20261125T015950Z
+DTSTAMP:20261202T015437Z
 DTSTART;TZID=Europe/Amsterdam:20270707T090000
 DTEND;TZID=Europe/Amsterdam:20270707T093000
 SUMMARY:Book by today: Clouseau
@@ -8329,7 +8322,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rondom-clouseau-king-baudouin-2027-08-07@rondom
-DTSTAMP:20261125T015950Z
+DTSTAMP:20261202T015437Z
 DTSTART;VALUE=DATE:20270807
 DTEND;VALUE=DATE:20270808
 SUMMARY:Clouseau
@@ -8349,7 +8342,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rondom-clouseau-king-baudouin-2027-08-07-planby@rondom
-DTSTAMP:20261125T015950Z
+DTSTAMP:20261202T015437Z
 DTSTART;TZID=Europe/Amsterdam:20270708T090000
 DTEND;TZID=Europe/Amsterdam:20270708T093000
 SUMMARY:Book by today: Clouseau
@@ -8364,7 +8357,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rondom-kpop-demon-hunters-ziggo-2027-09-08@rondom
-DTSTAMP:20261125T015950Z
+DTSTAMP:20261202T015437Z
 DTSTART;VALUE=DATE:20270908
 DTEND;VALUE=DATE:20270909
 SUMMARY:KPop Demon Hunters
@@ -8385,7 +8378,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rondom-kpop-demon-hunters-ziggo-2027-09-08-planby@rondom
-DTSTAMP:20261125T015950Z
+DTSTAMP:20261202T015437Z
 DTSTART;TZID=Europe/Amsterdam:20270809T090000
 DTEND;TZID=Europe/Amsterdam:20270809T093000
 SUMMARY:Book by today: KPop Demon Hunters
@@ -8399,7 +8392,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rondom-kpop-demon-hunters-ziggo-2027-09-09@rondom
-DTSTAMP:20261125T015950Z
+DTSTAMP:20261202T015437Z
 DTSTART;VALUE=DATE:20270909
 DTEND;VALUE=DATE:20270910
 SUMMARY:KPop Demon Hunters
@@ -8420,7 +8413,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rondom-kpop-demon-hunters-ziggo-2027-09-09-planby@rondom
-DTSTAMP:20261125T015950Z
+DTSTAMP:20261202T015437Z
 DTSTART;TZID=Europe/Amsterdam:20270810T090000
 DTEND;TZID=Europe/Amsterdam:20270810T093000
 SUMMARY:Book by today: KPop Demon Hunters
@@ -8434,7 +8427,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rondom-kpop-demon-hunters-lanxess-2027-09-29@rondom
-DTSTAMP:20261125T015950Z
+DTSTAMP:20261202T015437Z
 DTSTART;VALUE=DATE:20270929
 DTEND;VALUE=DATE:20270930
 SUMMARY:KPop Demon Hunters
@@ -8455,7 +8448,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rondom-kpop-demon-hunters-lanxess-2027-09-29-planby@rondom
-DTSTAMP:20261125T015950Z
+DTSTAMP:20261202T015437Z
 DTSTART;TZID=Europe/Amsterdam:20270830T090000
 DTEND;TZID=Europe/Amsterdam:20270830T093000
 SUMMARY:Book by today: KPop Demon Hunters
@@ -8470,7 +8463,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rondom-kpop-demon-hunters-palais-12-2027-10-02-14@rondom
-DTSTAMP:20261125T015950Z
+DTSTAMP:20261202T015437Z
 DTSTART;VALUE=DATE:20271002
 DTEND;VALUE=DATE:20271003
 SUMMARY:KPop Demon Hunters
@@ -8492,7 +8485,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rondom-kpop-demon-hunters-palais-12-2027-10-02-14-planby@rondom
-DTSTAMP:20261125T015950Z
+DTSTAMP:20261202T015437Z
 DTSTART;TZID=Europe/Amsterdam:20270902T090000
 DTEND;TZID=Europe/Amsterdam:20270902T093000
 SUMMARY:Book by today: KPop Demon Hunters
@@ -8508,7 +8501,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rondom-kpop-demon-hunters-palais-12-2027-10-02-19@rondom
-DTSTAMP:20261125T015950Z
+DTSTAMP:20261202T015437Z
 DTSTART;VALUE=DATE:20271002
 DTEND;VALUE=DATE:20271003
 SUMMARY:KPop Demon Hunters
@@ -8517,8 +8510,8 @@ DESCRIPTION:The Saturday evening KPop Demon Hunters Golden World Tour sho
  w in Brussels\, promoted by GreenHouse Talent.\nDrive about 90 min from 
  Hoensbroek.\nhigh sell-out risk.\nTickets: https://www.ticketmaster.be/a
  rtist/kpop-demon-hunters/1471084?venueId=17\nSource: https://ing.arena.b
- russels/show/kpop-demon-hunters-2/\nOpen in Rondom: https://todonl.verce
- l.app/#c-kpop-demon-hunters-palais-12-2027-10-02-19
+ russels/shows/\nOpen in Rondom: https://todonl.vercel.app/#c-kpop-demon-
+ hunters-palais-12-2027-10-02-19
 URL:https://www.ticketmaster.be/artist/kpop-demon-hunters/1471084?venueId
  =17
 GEO:50.9006;4.3395
@@ -8530,7 +8523,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rondom-kpop-demon-hunters-palais-12-2027-10-02-19-planby@rondom
-DTSTAMP:20261125T015950Z
+DTSTAMP:20261202T015437Z
 DTSTART;TZID=Europe/Amsterdam:20270902T090000
 DTEND;TZID=Europe/Amsterdam:20270902T093000
 SUMMARY:Book by today: KPop Demon Hunters
@@ -8546,7 +8539,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rondom-ole-auf-schalke-veltins-2027-10-02@rondom
-DTSTAMP:20261125T015950Z
+DTSTAMP:20261202T015437Z
 DTSTART;VALUE=DATE:20271002
 DTEND;VALUE=DATE:20271003
 SUMMARY:Olé auf Schalke 2027
@@ -8566,7 +8559,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rondom-ole-auf-schalke-veltins-2027-10-02-planby@rondom
-DTSTAMP:20261125T015950Z
+DTSTAMP:20261202T015437Z
 DTSTART;TZID=Europe/Amsterdam:20270918T090000
 DTEND;TZID=Europe/Amsterdam:20270918T093000
 SUMMARY:Book by today: Olé auf Schalke 2027
@@ -8581,7 +8574,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rondom-kpop-demon-hunters-pldefense-2027-10-05@rondom
-DTSTAMP:20261125T015950Z
+DTSTAMP:20261202T015437Z
 DTSTART;VALUE=DATE:20271005
 DTEND;VALUE=DATE:20271006
 SUMMARY:KPop Demon Hunters
@@ -8602,7 +8595,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rondom-kpop-demon-hunters-pldefense-2027-10-05-planby@rondom
-DTSTAMP:20261125T015950Z
+DTSTAMP:20261202T015437Z
 DTSTART;TZID=Europe/Amsterdam:20270905T090000
 DTEND;TZID=Europe/Amsterdam:20270905T093000
 SUMMARY:Book by today: KPop Demon Hunters
@@ -8617,7 +8610,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rondom-il-volo-forest-national-2027-10-10@rondom
-DTSTAMP:20261125T015950Z
+DTSTAMP:20261202T015437Z
 DTSTART;VALUE=DATE:20271010
 DTEND;VALUE=DATE:20271011
 SUMMARY:Il Volo
@@ -8637,7 +8630,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rondom-il-volo-forest-national-2027-10-10-planby@rondom
-DTSTAMP:20261125T015950Z
+DTSTAMP:20261202T015437Z
 DTSTART;TZID=Europe/Amsterdam:20270919T090000
 DTEND;TZID=Europe/Amsterdam:20270919T093000
 SUMMARY:Book by today: Il Volo
@@ -8652,7 +8645,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rondom-il-volo-psd-bank-dome-2027-10-13@rondom
-DTSTAMP:20261125T015950Z
+DTSTAMP:20261202T015437Z
 DTSTART;VALUE=DATE:20271013
 DTEND;VALUE=DATE:20271014
 SUMMARY:Il Volo
@@ -8672,7 +8665,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rondom-il-volo-psd-bank-dome-2027-10-13-planby@rondom
-DTSTAMP:20261125T015950Z
+DTSTAMP:20261202T015437Z
 DTSTART;TZID=Europe/Amsterdam:20270922T090000
 DTEND;TZID=Europe/Amsterdam:20270922T093000
 SUMMARY:Book by today: Il Volo
@@ -8686,7 +8679,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rondom-il-volo-festhalle-2027-10-20@rondom
-DTSTAMP:20261125T015950Z
+DTSTAMP:20261202T015437Z
 DTSTART;VALUE=DATE:20271020
 DTEND;VALUE=DATE:20271021
 SUMMARY:Il Volo
@@ -8705,7 +8698,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rondom-il-volo-festhalle-2027-10-20-planby@rondom
-DTSTAMP:20261125T015950Z
+DTSTAMP:20261202T015437Z
 DTSTART;TZID=Europe/Amsterdam:20270929T090000
 DTEND;TZID=Europe/Amsterdam:20270929T093000
 SUMMARY:Book by today: Il Volo
@@ -8718,8 +8711,78 @@ TRIGGER:PT0M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:rondom-loic-nottet-forest-2027-10-22@rondom
+DTSTAMP:20261202T015437Z
+DTSTART;VALUE=DATE:20271022
+DTEND;VALUE=DATE:20271023
+SUMMARY:Loïc Nottet
+LOCATION:Forest National\, Brussels\, BE
+DESCRIPTION:Belgium's 2015 Eurovision star\, fourth with Rhythm Inside\, 
+ headlines Forest National.\nDrive about 100 min from Hoensbroek.\nmedium
+  sell-out risk.\nTickets: https://www.vorst-nationaal.be/evenement/loic-
+ nottet-61d1f413\nSource: https://www.vorst-nationaal.be/evenement/loic-n
+ ottet-61d1f413\nOpen in Rondom: https://todonl.vercel.app/#c-loic-nottet
+ -forest-2027-10-22
+URL:https://www.vorst-nationaal.be/evenement/loic-nottet-61d1f413
+GEO:50.8092;4.323
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tomorrow: Loïc Nottet
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:rondom-loic-nottet-forest-2027-10-22-planby@rondom
+DTSTAMP:20261202T015437Z
+DTSTART;TZID=Europe/Amsterdam:20271001T090000
+DTEND;TZID=Europe/Amsterdam:20271001T093000
+SUMMARY:Book by today: Loïc Nottet
+DESCRIPTION:medium sell-out risk. https://www.vorst-nationaal.be/evenemen
+ t/loic-nottet-61d1f413
+URL:https://www.vorst-nationaal.be/evenement/loic-nottet-61d1f413
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Book today: Loïc Nottet
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:rondom-mika-rockhal-2027-10-28@rondom
+DTSTAMP:20261202T015437Z
+DTSTART;VALUE=DATE:20271028
+DTEND;VALUE=DATE:20271029
+SUMMARY:MIKA
+LOCATION:Rockhal\, Esch-sur-Alzette\, LU
+DESCRIPTION:MIKA celebrates 20 years of Life in Cartoon Motion with Grace
+  Kelly and Relax.\nDrive about 160 min from Hoensbroek.\nmedium sell-out
+  risk.\nTickets: https://rockhal.lu/shows/mika-7/\nSource: https://rockh
+ al.lu/shows/mika-7/\nOpen in Rondom: https://todonl.vercel.app/#c-mika-r
+ ockhal-2027-10-28
+URL:https://rockhal.lu/shows/mika-7/
+GEO:49.502;5.946
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tomorrow: MIKA
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:rondom-mika-rockhal-2027-10-28-planby@rondom
+DTSTAMP:20261202T015437Z
+DTSTART;TZID=Europe/Amsterdam:20271007T090000
+DTEND;TZID=Europe/Amsterdam:20271007T093000
+SUMMARY:Book by today: MIKA
+DESCRIPTION:medium sell-out risk. https://rockhal.lu/shows/mika-7/
+URL:https://rockhal.lu/shows/mika-7/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Book today: MIKA
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:rondom-laura-pausini-accor-2027-11-14@rondom
-DTSTAMP:20261125T015950Z
+DTSTAMP:20261202T015437Z
 DTSTART;VALUE=DATE:20271114
 DTEND;VALUE=DATE:20271115
 SUMMARY:Laura Pausini
@@ -8740,7 +8803,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rondom-laura-pausini-accor-2027-11-14-planby@rondom
-DTSTAMP:20261125T015950Z
+DTSTAMP:20261202T015437Z
 DTSTART;TZID=Europe/Amsterdam:20271024T090000
 DTEND;TZID=Europe/Amsterdam:20271024T093000
 SUMMARY:Book by today: Laura Pausini
@@ -8755,7 +8818,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rondom-laura-pausini-forest-national-2027-11-18@rondom
-DTSTAMP:20261125T015950Z
+DTSTAMP:20261202T015437Z
 DTSTART;VALUE=DATE:20271118
 DTEND;VALUE=DATE:20271119
 SUMMARY:Laura Pausini
@@ -8777,7 +8840,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rondom-laura-pausini-forest-national-2027-11-18-planby@rondom
-DTSTAMP:20261125T015950Z
+DTSTAMP:20261202T015437Z
 DTSTART;TZID=Europe/Amsterdam:20271028T090000
 DTEND;TZID=Europe/Amsterdam:20271028T093000
 SUMMARY:Book by today: Laura Pausini
@@ -8793,7 +8856,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rondom-night-of-the-proms-sportpaleis-2027-11-19@rondom
-DTSTAMP:20261125T015950Z
+DTSTAMP:20261202T015437Z
 DTSTART;VALUE=DATE:20271119
 DTEND;VALUE=DATE:20271120
 SUMMARY:Night of the Proms 2027
@@ -8815,7 +8878,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rondom-night-of-the-proms-sportpaleis-2027-11-19-planby@rondom
-DTSTAMP:20261125T015950Z
+DTSTAMP:20261202T015437Z
 DTSTART;TZID=Europe/Amsterdam:20271029T090000
 DTEND;TZID=Europe/Amsterdam:20271029T093000
 SUMMARY:Book by today: Night of the Proms 2027
@@ -8831,7 +8894,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rondom-andre-rieu-lanxess-2027-11-20@rondom
-DTSTAMP:20261125T015950Z
+DTSTAMP:20261202T015437Z
 DTSTART;VALUE=DATE:20271120
 DTEND;VALUE=DATE:20271121
 SUMMARY:André Rieu
@@ -8851,7 +8914,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rondom-andre-rieu-lanxess-2027-11-20-planby@rondom
-DTSTAMP:20261125T015950Z
+DTSTAMP:20261202T015437Z
 DTSTART;TZID=Europe/Amsterdam:20271030T090000
 DTEND;TZID=Europe/Amsterdam:20271030T093000
 SUMMARY:Book by today: André Rieu
@@ -8865,8 +8928,79 @@ TRIGGER:PT0M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:rondom-mika-ziggo-2027-11-22@rondom
+DTSTAMP:20261202T015437Z
+DTSTART;VALUE=DATE:20271122
+DTEND;VALUE=DATE:20271123
+SUMMARY:MIKA
+LOCATION:Ziggo Dome\, Amsterdam\, NL
+DESCRIPTION:MIKA plays his debut album Life in Cartoon Motion in a colour
+ ful arena show the whole family can sing along to.\nDrive about 155 min 
+ from Hoensbroek.\nmedium sell-out risk.\nTickets: https://www.ticketmast
+ er.nl/artist/mika-tickets/34222\nSource: https://www.ziggodome.nl/events
+ /93ab0b14-59c6-4d01-b162-961159cc2def\nOpen in Rondom: https://todonl.ve
+ rcel.app/#c-mika-ziggo-2027-11-22
+URL:https://www.ticketmaster.nl/artist/mika-tickets/34222
+GEO:52.3134;4.937
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tomorrow: MIKA
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:rondom-mika-ziggo-2027-11-22-onsale@rondom
+DTSTAMP:20261202T015437Z
+DTSTART;TZID=Europe/Amsterdam:20261204T090000
+DTEND;TZID=Europe/Amsterdam:20261204T093000
+SUMMARY:Tickets on sale: MIKA
+DESCRIPTION:medium sell-out risk. https://www.ticketmaster.nl/artist/mika
+ -tickets/34222
+URL:https://www.ticketmaster.nl/artist/mika-tickets/34222
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tickets on sale now: MIKA
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:rondom-mika-antwerp-2027-11-23@rondom
+DTSTAMP:20261202T015437Z
+DTSTART;VALUE=DATE:20271123
+DTEND;VALUE=DATE:20271124
+SUMMARY:MIKA
+LOCATION:AFAS Dome (Sportpaleis)\, Antwerp\, BE
+DESCRIPTION:MIKA plays his debut album Life in Cartoon Motion at the AFAS
+  Dome the night after Amsterdam.\nDrive about 80 min from Hoensbroek.\nm
+ edium sell-out risk.\nTickets: https://www.afas-dome.be/evenement/mika-6
+ dfdb8da\nSource: https://www.afas-dome.be/evenement/mika-6dfdb8da\nOpen 
+ in Rondom: https://todonl.vercel.app/#c-mika-antwerp-2027-11-23
+URL:https://www.afas-dome.be/evenement/mika-6dfdb8da
+GEO:51.2301;4.442
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tomorrow: MIKA
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:rondom-mika-antwerp-2027-11-23-planby@rondom
+DTSTAMP:20261202T015437Z
+DTSTART;TZID=Europe/Amsterdam:20271102T090000
+DTEND;TZID=Europe/Amsterdam:20271102T093000
+SUMMARY:Book by today: MIKA
+DESCRIPTION:medium sell-out risk. https://www.afas-dome.be/evenement/mika
+ -6dfdb8da
+URL:https://www.afas-dome.be/evenement/mika-6dfdb8da
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Book today: MIKA
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:rondom-laura-pausini-ziggo-2027-11-24@rondom
-DTSTAMP:20261125T015950Z
+DTSTAMP:20261202T015437Z
 DTSTART;VALUE=DATE:20271124
 DTEND;VALUE=DATE:20271125
 SUMMARY:Laura Pausini
@@ -8886,7 +9020,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rondom-laura-pausini-ziggo-2027-11-24-planby@rondom
-DTSTAMP:20261125T015950Z
+DTSTAMP:20261202T015437Z
 DTSTART;TZID=Europe/Amsterdam:20271103T090000
 DTEND;TZID=Europe/Amsterdam:20271103T093000
 SUMMARY:Book by today: Laura Pausini
@@ -8901,7 +9035,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rondom-eros-ramazzotti-psd-bank-dome-2028-04-01@rondom
-DTSTAMP:20261125T015950Z
+DTSTAMP:20261202T015437Z
 DTSTART;VALUE=DATE:20280401
 DTEND;VALUE=DATE:20280402
 SUMMARY:Eros Ramazzotti
@@ -8921,7 +9055,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rondom-eros-ramazzotti-psd-bank-dome-2028-04-01-planby@rondom
-DTSTAMP:20261125T015950Z
+DTSTAMP:20261202T015437Z
 DTSTART;TZID=Europe/Amsterdam:20280311T090000
 DTEND;TZID=Europe/Amsterdam:20280311T093000
 SUMMARY:Book by today: Eros Ramazzotti
@@ -8936,7 +9070,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rondom-eros-ramazzotti-ziggo-2028-04-05@rondom
-DTSTAMP:20261125T015950Z
+DTSTAMP:20261202T015437Z
 DTSTART;VALUE=DATE:20280405
 DTEND;VALUE=DATE:20280406
 SUMMARY:Eros Ramazzotti
@@ -8958,7 +9092,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rondom-eros-ramazzotti-ziggo-2028-04-05-planby@rondom
-DTSTAMP:20261125T015950Z
+DTSTAMP:20261202T015437Z
 DTSTART;TZID=Europe/Amsterdam:20280315T090000
 DTEND;TZID=Europe/Amsterdam:20280315T093000
 SUMMARY:Book by today: Eros Ramazzotti
@@ -8974,7 +9108,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rondom-eros-ramazzotti-rockhal-2028-04-08@rondom
-DTSTAMP:20261125T015950Z
+DTSTAMP:20261202T015437Z
 DTSTART;VALUE=DATE:20280408
 DTEND;VALUE=DATE:20280409
 SUMMARY:Eros Ramazzotti
@@ -8994,7 +9128,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rondom-eros-ramazzotti-rockhal-2028-04-08-planby@rondom
-DTSTAMP:20261125T015950Z
+DTSTAMP:20261202T015437Z
 DTSTART;TZID=Europe/Amsterdam:20280309T090000
 DTEND;TZID=Europe/Amsterdam:20280309T093000
 SUMMARY:Book by today: Eros Ramazzotti
@@ -9008,7 +9142,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rondom-eros-ramazzotti-forest-national-2028-04-14@rondom
-DTSTAMP:20261125T015950Z
+DTSTAMP:20261202T015437Z
 DTSTART;VALUE=DATE:20280414
 DTEND;VALUE=DATE:20280415
 SUMMARY:Eros Ramazzotti
@@ -9029,7 +9163,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rondom-eros-ramazzotti-forest-national-2028-04-14-planby@rondom
-DTSTAMP:20261125T015950Z
+DTSTAMP:20261202T015437Z
 DTSTART;TZID=Europe/Amsterdam:20280315T090000
 DTEND;TZID=Europe/Amsterdam:20280315T093000
 SUMMARY:Book by today: Eros Ramazzotti
