@@ -3582,6 +3582,30 @@
         "venue": "Marvel Stadium"
       },
       {
+        "city": "Nijmegen",
+        "country": "NL",
+        "date": "2027-06-01",
+        "venue": "Goffertpark"
+      },
+      {
+        "city": "Dusseldorf",
+        "country": "DE",
+        "date": "2027-06-08",
+        "venue": "Merkur Spiel-Arena"
+      },
+      {
+        "city": "Vienna",
+        "country": "AT",
+        "date": "2027-06-11",
+        "venue": "Ernst Happel Stadium"
+      },
+      {
+        "city": "Munich",
+        "country": "DE",
+        "date": "2027-06-16",
+        "venue": "Allianz Arena"
+      },
+      {
         "city": "London",
         "country": "GB",
         "date": "2027-06-24",
@@ -3609,8 +3633,8 @@
       "anne",
       "nick"
     ],
-    "reason": "Classic stadium rock that both parents know; the London Hyde Park show is the only European date.",
-    "note": "Official site not read; dates from Billboard."
+    "reason": "Bon Jovi's comeback stadium run, with dates in Nijmegen and Düsseldorf within reach of home.",
+    "note": "Official site not read; dates from Billboard. Nijmegen 1 Jun and Düsseldorf 8 Jun 2027 reported by Far Out Magazine on 1 Dec; not yet on an official page."
   },
   {
     "id": "sam-fender-proper-massive-stadium-tour-2027",
@@ -4038,5 +4062,233 @@
     ],
     "reason": null,
     "note": "Stadium and dome run, two nights in most cities. Announced at midnight KST on 23 Nov 2026; more dates and cities to follow. Venues from the Soompi 2027 masterlist; official tour title and ticket dates not yet published."
+  },
+  {
+    "id": "chase-atlantic-dont-look-down-tour-2027",
+    "artist": "Chase Atlantic",
+    "group": "recommended",
+    "tour": "Don't Look Down Tour",
+    "announcedOn": "2026-11-27",
+    "firstDate": "2027-04-13",
+    "lastDate": "2027-05-14",
+    "regions": [
+      "Europe"
+    ],
+    "stops": [
+      {
+        "city": "Milan",
+        "country": "IT",
+        "date": "2027-04-13",
+        "venue": "Unipol Dome"
+      },
+      {
+        "city": "Munich",
+        "country": "DE",
+        "date": "2027-04-15",
+        "venue": "Olympiahalle"
+      },
+      {
+        "city": "Cologne",
+        "country": "DE",
+        "date": "2027-04-16",
+        "venue": "Lanxess Arena"
+      },
+      {
+        "city": "Berlin",
+        "country": "DE",
+        "date": "2027-04-22",
+        "venue": "Uber Arena"
+      },
+      {
+        "city": "Frankfurt",
+        "country": "DE",
+        "date": "2027-04-23",
+        "venue": "Festhalle"
+      },
+      {
+        "city": "Hamburg",
+        "country": "DE",
+        "date": "2027-04-26",
+        "venue": "Barclays Arena"
+      },
+      {
+        "city": "Zurich",
+        "country": "CH",
+        "date": "2027-05-02",
+        "venue": "AG Hallenstadion"
+      },
+      {
+        "city": "Paris",
+        "country": "FR",
+        "date": "2027-05-03",
+        "venue": "Accor Arena"
+      },
+      {
+        "city": "Amsterdam",
+        "country": "NL",
+        "date": "2027-05-05",
+        "venue": "Ziggo Dome"
+      },
+      {
+        "city": "Antwerp",
+        "country": "BE",
+        "date": "2027-05-06",
+        "venue": "AFAS Dome"
+      },
+      {
+        "city": "London",
+        "country": "GB",
+        "date": "2027-05-13",
+        "venue": "The O2"
+      },
+      {
+        "city": "Manchester",
+        "country": "GB",
+        "date": "2027-05-14",
+        "venue": "Co-op Live"
+      }
+    ],
+    "europe": true,
+    "status": "announced",
+    "onSale": "2026-12-04",
+    "source": "https://www.chaseatlantic.com/tour",
+    "confidence": "confirmed",
+    "for": [
+      "alma"
+    ],
+    "reason": "Arena-sized alt-pop act with a big teen following, playing Cologne, Amsterdam and Antwerp within reach.",
+    "note": "21 UK and European arena dates with Isabel LaRosa as guest; 12 listed here. Artist presale 2 Dec 2026, general sale 4 Dec 2026 at 10:00 local. Other stops: Krakow, Vienna, Prague, Copenhagen, Oslo, Stockholm, Dublin, Glasgow, Birmingham."
+  },
+  {
+    "id": "marracash-palasport-tour-2027",
+    "artist": "Marracash",
+    "group": "italian",
+    "tour": "Palasport Tour 2027",
+    "announcedOn": "2026-11-30",
+    "firstDate": "2027-09-28",
+    "lastDate": "2027-10-21",
+    "regions": [
+      "Europe"
+    ],
+    "stops": [
+      {
+        "city": "Jesolo",
+        "country": "IT",
+        "date": "2027-09-28",
+        "venue": "Palazzo del Turismo"
+      },
+      {
+        "city": "Florence",
+        "country": "IT",
+        "date": "2027-10-01",
+        "venue": "Nelson Mandela Forum"
+      },
+      {
+        "city": "Turin",
+        "country": "IT",
+        "date": "2027-10-05",
+        "venue": "Inalpi Arena"
+      },
+      {
+        "city": "Milan",
+        "country": "IT",
+        "date": "2027-10-08",
+        "venue": "Unipol Dome"
+      },
+      {
+        "city": "Rome",
+        "country": "IT",
+        "date": "2027-10-15",
+        "venue": "Palazzo dello Sport"
+      },
+      {
+        "city": "Bologna",
+        "country": "IT",
+        "date": "2027-10-21",
+        "venue": "Unipol Arena"
+      }
+    ],
+    "europe": true,
+    "status": "onsale",
+    "onSale": "2026-12-01",
+    "source": "https://www.friendsandpartners.it/news/marracash-annuncia-il-ritorno-sui-palchi-con-palasport-tour-2027-e-stadium-tour-2028",
+    "confidence": "confirmed",
+    "for": [
+      "nick"
+    ],
+    "reason": null,
+    "note": "Italy only. Tickets on TicketOne from 1 Dec 2026 at 16:00. A 2028 stadium tour follows; its dates are due 15 Apr 2027."
+  },
+  {
+    "id": "super-junior-d-e-destival-the-15-15-2027",
+    "artist": "SUPER JUNIOR-D&E",
+    "group": "kpop",
+    "tour": "D&ESTIVAL: THE 15/15",
+    "announcedOn": "2026-11-27",
+    "firstDate": "2027-01-09",
+    "lastDate": "2027-04-04",
+    "regions": [
+      "Asia"
+    ],
+    "stops": [
+      {
+        "city": "Incheon",
+        "country": "KR",
+        "date": "2027-01-09",
+        "venue": "NAVER ARENA at INSPIRE"
+      },
+      {
+        "city": "Taipei",
+        "country": "TW",
+        "date": "2027-02-13",
+        "venue": null
+      },
+      {
+        "city": "Yokohama",
+        "country": "JP",
+        "date": "2027-02-19",
+        "venue": null
+      },
+      {
+        "city": "Bangkok",
+        "country": "TH",
+        "date": "2027-02-27",
+        "venue": null
+      },
+      {
+        "city": "Macau",
+        "country": "MO",
+        "date": "2027-03-06",
+        "venue": null
+      },
+      {
+        "city": "Kobe",
+        "country": "JP",
+        "date": "2027-03-13",
+        "venue": null
+      },
+      {
+        "city": "Kaohsiung",
+        "country": "TW",
+        "date": "2027-03-20",
+        "venue": null
+      },
+      {
+        "city": "Hong Kong",
+        "country": "HK",
+        "date": "2027-04-03",
+        "venue": null
+      }
+    ],
+    "europe": false,
+    "status": "announced",
+    "onSale": null,
+    "source": "https://www.soompi.com/article/1891251wpp/super-junior-de-announces-2027-live-tour-destival-the-15-15",
+    "confidence": "projected",
+    "for": [
+      "alma"
+    ],
+    "reason": null,
+    "note": "Announced on the duo's official X account; dates after Incheon from the Soompi 2027 tour masterlist. Most shows run two nights; first night listed. More stops to be announced."
   }
 ]

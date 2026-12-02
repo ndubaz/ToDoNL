@@ -90,6 +90,8 @@ Bugs, shortcuts and unverified items. Fixed in one batch when Nick says "execute
 - Skipped by choice: Powerwolf at Rockhal 27 Oct 2027 and The World of Hans Zimmer at Rockhal 15 and 16 Apr 2028 (acts already listed nearer); Paris dates for MIKA, Chase Atlantic and Airbourne.
 - Belgian Air Force Days look biennial (last 27 to 28 Jun 2026); confirm that no 2027 edition is planned.
 - Blocked or failing: Ahoy (403 again), hollandfestival.nl and atelier.lu (Cloudflare 403), museumnacht.amsterdam (429), mosseldagyerseke.nl (502), Ticketmaster and Eventim (403 or 502). Accor Arena agenda URL for Italia 2027 returns 404. Deutsche Bank Park agenda shows December 2026 only. ING Arena show pages hit a bot check after a few reads; its WordPress API (/wp-json/wp/v2/show) lists all shows. MECC agenda reads through /wp-json/wp/v2/ajde_events.
+- Bon Jovi Nijmegen (Goffertpark) 1 Jun and Düsseldorf 8 Jun 2027: Far Out Magazine only; add as concerts once Mojo or the venue lists them.
+- TXT and ENHYPEN 2027 tours are not on the Tour radar (announced before it was seeded); their European dates are in concerts.json.
 - Watch scan failures: la-madeleine (navigation during read), Nemo (403), Eurovision in Concert (503). Clara Ysé at AB matched the act Clara; exclusion added.
 
 ## Code
